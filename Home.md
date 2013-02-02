@@ -27,3 +27,4 @@ You need to follow these steps if you see the error: `libwebsockets.h: No such f
     ./configure --without-testapps --without-client --without-daemonize --without-extensions
     make
     sudo make install
+    sudo ldconfig /usr/local/lib/

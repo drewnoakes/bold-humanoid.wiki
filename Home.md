@@ -4,7 +4,14 @@ This repo holds the code hurriedly put together for the qualification. It contin
 
 # compiling
 
+## parallel builds
 When compiling on the Darwin, use `make -j 2` to use both cores. There's a mesage saying `jobserver unavailable` which you can ignore. On your own computer use a higher number if you have more than two cores.
+
+Set the default via:
+
+    setenv MAKEFLAGS '-j8'
+
+## dependencies
 
 You will need the following packages in order to compile:
 
@@ -12,7 +19,7 @@ You will need the following packages in order to compile:
 
 Please update this list if you discover more.
 
-# libwebsockets
+## libwebsockets
 
 I'm not sure of the best way to build this library, but this approach works.
 

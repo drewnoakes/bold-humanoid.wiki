@@ -2,6 +2,10 @@
 
 This repo holds the code hurriedly put together for the qualification. It continues to be developed until a grander design is agreed upon.
 
+# compiling
+
+When compiling on the Darwin, use `make -j 2` to use both cores. There's a mesage saying `jobserver unavailable` which you can ignore. On your own computer use a higher number if you have more than two cores.
+
 # libwebsockets
 
 I'm not sure of the best way to build this library, but this approach works.

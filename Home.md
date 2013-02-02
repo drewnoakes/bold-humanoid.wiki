@@ -36,9 +36,4 @@ You need to follow these steps if you see the error: `libwebsockets.h: No such f
     sudo make install
     sudo ldconfig /usr/local/lib/
 
-Given that we cannot commit to the `libwebsockets` repository, you may like to edit your `.gitmodules` file to suppress messages about untracked content:
-
-    [submodule "libwebsockets"]
-    	path = libwebsockets
-    	url = git://git.libwebsockets.org/libwebsockets
-    	ignore = untracked    <--- add this line!
+Note that the `.gitmodules` file has been edited to suppress messages about untracked content in this submodule, given that we cannot commit to the `libwebsockets` repository.

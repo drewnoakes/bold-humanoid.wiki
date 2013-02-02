@@ -1,42 +1,20 @@
-# Welcome
+# Bold Hearts - Kid Size League
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+This repo holds the code hurriedly put together for the qualification. It continues to be developed until a grander design is agreed upon.
 
-## Wiki features
+# libwebsockets
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
+I'm not sure of the best way to build this library, but this approach works.
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+Note, you may have to install `autoconf` and `libtool` packages on Darwin.
 
-Go ahead and try:
+You need to follow these steps if you see the error: `libwebsockets.h: No such file or directory`
 
-```
-$ git clone https://bitbucket.org/boldhearts/qualification.git/wiki
-```
+    git submodule init
+    git submodule update
+    cd libwebsockets
+    ./autogen.sh
+    ./configure --without-testapps --without-client --without-daemonize --without-extensions
+    make
+    sudo make install
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
-
-## Syntax highlighting
-
-
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://www.pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!

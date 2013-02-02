@@ -15,7 +15,7 @@ Set the default via:
 
 You will need the following packages in order to compile:
 
-    sudo apt-get install libeigen3-dev libopencv-dev
+    sudo apt-get install libeigen3-dev libopencv-dev libsigc++-2.0-dev
 
 Please update this list if you discover more.
 

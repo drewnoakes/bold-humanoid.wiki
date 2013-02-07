@@ -9,7 +9,7 @@ When compiling on the Darwin, use `make -j 2` to use both cores. There's a mesag
 
 Set the default via:
 
-    setenv MAKEFLAGS '-j8'
+    setenv MAKEFLAGS '-j2'
 
 ## dependencies
 
@@ -30,7 +30,7 @@ You need to follow these steps if you see the error: `libwebsockets.h: No such f
     git submodule init
     git submodule update
     cd libwebsockets
-    sudo apt-get install automake autoconf
+    sudo apt-get install automake autoconf libtool
     ./autogen.sh
     ./configure --without-testapps --without-client --without-daemonize --without-extensions
     make

@@ -30,6 +30,7 @@ You need to follow these steps if you see the error: `libwebsockets.h: No such f
     git submodule init
     git submodule update
     cd libwebsockets
+    sudo apt-get install automake autoconf
     ./autogen.sh
     ./configure --without-testapps --without-client --without-daemonize --without-extensions
     make

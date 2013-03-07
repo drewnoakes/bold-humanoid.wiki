@@ -4,6 +4,13 @@ This repo holds the code hurriedly put together for the qualification. It contin
 
 # compiling
 
+`bold-humanoid` uses `cmake`. To build, type:
+
+    cmake .
+    make
+
+If you add a `.cc` file, you will need to add it to the `CMakeLists.txt` file as well.
+
 ## parallel builds
 When compiling on the Darwin, use `make -j 2` to use both cores. There's a mesage saying `jobserver unavailable` which you can ignore. On your own computer use a higher number if you have more than two cores.
 

@@ -22,10 +22,11 @@ Set the default via:
 
 You will need the following packages in order to compile:
 
-    sudo apt-get install cmake libeigen3-dev libopencv-dev libsigc++-2.0-dev
+    sudo apt-get install cmake libeigen3-dev libopencv-dev libsigc++-2.0-dev libssl-dev
 
 Please update this list if you discover more.
 
+<!--
 ## libwebsockets
 
 I'm not sure of the best way to build this library, but this approach works.
@@ -45,3 +46,4 @@ You need to follow these steps if you see the error: `libwebsockets.h: No such f
     sudo ldconfig /usr/local/lib/
 
 Note that the `.gitmodules` file has been edited to suppress messages about untracked content in this submodule, given that we cannot commit to the `libwebsockets` repository.
+-->

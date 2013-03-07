@@ -26,8 +26,11 @@ You will need the following packages in order to compile:
 
 Please update this list if you discover more.
 
-<!--
+
+
 ## libwebsockets
+
+**These steps are no longer needed**
 
 I'm not sure of the best way to build this library, but this approach works.
 

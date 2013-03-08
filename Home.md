@@ -26,7 +26,28 @@ You will need the following packages in order to compile:
 
 Please update this list if you discover more.
 
+## round-table
 
+boldhumanoid supports a web-based interface. For performance, we run the web server `nginx` to serve static content, and boldhumanoid communicates data with the browser using web sockets.
+
+    sudo apt-get install nginx
+    sudo vim /etc/nginx/conf.d/bold-humanoid.conf
+
+Populate this new, empty config file with (change as necessary):
+
+    server
+    {
+      listen 80 default_server;
+
+      index index.html;
+      root /home/drew/bold-humanoid/www;
+    }
+
+Finally, start the web server.
+
+    sudo service nginx start
+
+Now point your browser at your robot and you should see the _Round Table_ app.
 
 ## libwebsockets
 

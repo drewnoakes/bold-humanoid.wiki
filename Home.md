@@ -2,6 +2,14 @@
 
 This repo holds the code hurriedly put together for the qualification. It continues to be developed until a grander design is agreed upon.
 
+# dependencies
+
+You will need the following packages in order to compile:
+
+    sudo apt-get install cmake cmake-curses-gui gdb libeigen3-dev libopencv-dev libsigc++-2.0-dev libssl-dev
+
+Please update this list if you discover more.
+
 # compiling
 
 `bold-humanoid` uses `cmake`. To build, type:
@@ -18,15 +26,7 @@ Set the default via:
 
     setenv MAKEFLAGS '-j2'
 
-## dependencies
-
-You will need the following packages in order to compile:
-
-    sudo apt-get install cmake libeigen3-dev libopencv-dev libsigc++-2.0-dev libssl-dev
-
-Please update this list if you discover more.
-
-## round-table
+# round-table
 
 boldhumanoid supports a web-based interface. For performance, we run the web server `nginx` to serve static content, and boldhumanoid communicates data with the browser using web sockets.
 

@@ -30,6 +30,7 @@ Set the default via:
 
 This can be a faster option for compilation as it reduces disk IO.
 
+    rm CMakeCache.txt && rm -rf CMakeFiles
     mkdir build
     sudo mount -t tmpfs -o size=800m tmpfs build
     cd build
@@ -37,6 +38,10 @@ This can be a faster option for compilation as it reduces disk IO.
     make
 
 800MB is enough to hold precompiled headers without debug info.
+
+## internal header precompilation
+
+This can be turned on and off via `ccmake .`
 
 # round-table
 

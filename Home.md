@@ -26,6 +26,18 @@ Set the default via:
 
     setenv MAKEFLAGS '-j2'
 
+## in-memory build
+
+This can be a faster option for compilation as it reduces disk IO.
+
+    mkdir build
+    sudo mount -t tmpfs -o size=800m tmpfs build
+    cd build
+    cmake .
+    make
+
+800MB is enough to hold precompiled headers without debug info.
+
 # round-table
 
 boldhumanoid supports a web-based interface. For performance, we run the web server `nginx` to serve static content, and boldhumanoid communicates data with the browser using web sockets.
@@ -48,26 +60,3 @@ Finally, start the web server.
     sudo service nginx start
 
 Now point your browser at your robot and you should see the _Round Table_ app.
-
-## libwebsockets
-
-**These steps are no longer needed**
-
-I'm not sure of the best way to build this library, but this approach works.
-
-Note, you may have to install `autoconf` and `libtool` packages on Darwin.
-
-You need to follow these steps if you see the error: `libwebsockets.h: No such file or directory`
-
-    git submodule init
-    git submodule update
-    cd libwebsockets
-    sudo apt-get install automake autoconf libtool
-    ./autogen.sh
-    ./configure --without-testapps --without-client --without-daemonize --without-extensions
-    make
-    sudo make install
-    sudo ldconfig /usr/local/lib/
-
-Note that the `.gitmodules` file has been edited to suppress messages about untracked content in this submodule, given that we cannot commit to the `libwebsockets` repository.
--->

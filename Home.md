@@ -34,6 +34,7 @@ This can be a faster option for compilation as it reduces disk IO.
     mkdir build
     sudo mount -t tmpfs -o size=800m tmpfs build
     cd build
+    ccmake ..      # use this to toggle the precompilation setting
     cmake ..
     make
 

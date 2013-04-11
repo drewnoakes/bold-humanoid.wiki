@@ -40,6 +40,10 @@ This can be a faster option for compilation as it reduces disk IO.
 
 800MB is enough to hold precompiled headers without debug info.
 
+If you are disabling precompilation, you may like to clean up the files from disk:
+
+    find . -name *.gch | xargs rm -rf
+
 ## internal header precompilation
 
 This can be turned on and off via `ccmake .`

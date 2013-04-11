@@ -26,14 +26,14 @@ Set the default via:
 
     setenv MAKEFLAGS '-j2'
 
-## in-memory build
+## in-memory compile
 
 This can be a faster option for compilation as it reduces disk IO.
 
     mkdir build
     sudo mount -t tmpfs -o size=800m tmpfs build
     cd build
-    cmake .
+    cmake ..
     make
 
 800MB is enough to hold precompiled headers without debug info.

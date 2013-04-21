@@ -1,6 +1,10 @@
 # Bold Hearts - Kid Size League
 
-This repo holds the code hurriedly put together for the qualification. It continues to be developed until a grander design is agreed upon.
+This repo holds the code for the Bold Hearts agent in the RoboCup Humanoid Kid-Size League.
+
+See also:
+
+* [State Objects](State_Objects)
 
 # dependencies
 

@@ -11,7 +11,7 @@ See also:
 
 You will need the following packages in order to compile:
 
-    sudo apt-get install cmake cmake-curses-gui gdb libeigen3-dev libopencv-dev libsigc++-2.0-dev libssl-dev
+    sudo apt-get install cmake cmake-curses-gui gdb libeigen3-dev libopencv-dev libsigc++-2.0-dev libssl-dev swig
 
 Please update this list if you discover more.
 

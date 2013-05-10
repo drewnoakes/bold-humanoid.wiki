@@ -1,3 +1,5 @@
+[TOC]
+
 # Bold Hearts - Kid Size League
 
 This repo holds the code for the Bold Hearts agent in the RoboCup Humanoid Kid-Size League.
@@ -75,3 +77,6 @@ Finally, start the web server.
     sudo service nginx start
 
 Now point your browser at your robot and you should see the _Round Table_ app.
+
+# Python Interface
+[Python Interface](Python Interface)

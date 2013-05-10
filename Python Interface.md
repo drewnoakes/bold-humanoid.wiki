@@ -1,5 +1,3 @@
-# Python Interface #
-
 ## Exposing a Class to Python ##
 
 To be able to use a class in Python, it must be exposed. This is done by [SWIG](http://www.swig.org/), which parses special interface files (extension `.i`) during the build process and creates wrapper code based on these. This wrapper code is compiled and added to a shared library (`_bold.so`), along with all other object files compiled from the C++ source. Finally a Python module is created (in `bold.py`), which can be imported to load all stuff.

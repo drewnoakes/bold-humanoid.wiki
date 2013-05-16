@@ -1,12 +1,12 @@
 # Build Tools & Compilation
 
-Your build environment should ideally be a 32-bit Ubuntu system running 12.10. You may find it easiest to run a virtual machine such as VirtualBox, especially if on a 64 bit platform.
+Your build environment should ideally be a 32-bit Ubuntu system running 13.04. You may find it easiest to run a virtual machine such as VirtualBox, especially if on a 64 bit platform.
 
 ## Package Dependencies
 
 You will need the following packages in order to compile:
 
-    sudo apt-get install cmake cmake-curses-gui gdb libeigen3-dev libopencv-dev libsigc++-2.0-dev libssl-dev swig git gitk
+    sudo apt-get install cmake cmake-curses-gui gdb libeigen3-dev libopencv-dev libsigc++-2.0-dev libssl-dev swig git gitk libpython3-dev
 
 Please update this list if you discover more.
 

@@ -9,6 +9,6 @@
 #Accept fingerprints? "yes"
 #"cd"
 #"cd bold-humaniod"
-#To see the code - "gitk-all"
+#To see the code - "gitk"
 #To compile the code - "ccmake ."
 #Select the "Rel With Dev Info"

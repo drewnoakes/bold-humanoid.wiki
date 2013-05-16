@@ -6,7 +6,7 @@ Your build environment should ideally be a 32-bit Ubuntu system running 12.10. Y
 
 You will need the following packages in order to compile:
 
-    sudo apt-get install cmake cmake-curses-gui gdb libeigen3-dev libopencv-dev libsigc++-2.0-dev libssl-dev swig
+    sudo apt-get install cmake cmake-curses-gui gdb libeigen3-dev libopencv-dev libsigc++-2.0-dev libssl-dev swig git gitk
 
 Please update this list if you discover more.
 

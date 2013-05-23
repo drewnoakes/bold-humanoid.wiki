@@ -1,0 +1,8 @@
+|=Name|=Full Name|=DNS Name|=IP Address|
+|Gareth|Sir Gareth Goodhands|gareth|192.168.*.1|
+|Oberon|Sir Oberon, King of Shadows and Fairies|oberon||
+|Nimue|Nimue, Lady of the lake|nimue||
+|Dagonet|Sir Dagonet, the Court Jester|dagonet||
+|Tor|Sir Tor, Son of Ars|tor||
+|Ywain|Sir Ywain the Adventurous/Bastard|ywain||
+|Bors|Sir Bors the Younger|bors||

@@ -5,6 +5,7 @@ This repo holds the code for the Bold Hearts agent in the RoboCup Humanoid Kid-S
 * [Build environment and configuration](Building) (Skip this; much easier to use virtual machine)
 * [Virtual Machine](Virtual Machine)
 * [Connecting to a robot](Connectivity)
+* [Robot Names](Robot_Names)
 * [Round Table](RoundTable)
 * [Python Interface](Python Interface)
 * [State Objects](State_Objects)

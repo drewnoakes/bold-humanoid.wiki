@@ -11,6 +11,17 @@ You will need the following packages in order to compile:
 
 Please update this list if you discover more.
 
+## Configure Git
+
+In order to have your commits be correctly attributed:
+
+    git config --global user.name "Your name"
+    git config --global user.email "your@email.com"
+
+If you want coloured output from Git in your console:
+
+    git config --global color.ui auto
+
 ## Getting the code on your machine
 
 You will need a public key in order to pull/push code between your PC and Bitbucket. If you don't already have one (in `~/.ssh/id_rsa.pub`) then you can create one:

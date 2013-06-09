@@ -11,12 +11,43 @@ You will need the following packages in order to compile:
 
 Please update this list if you discover more.
 
+## Getting the code on your machine
+
+You will need a public key in order to pull/push code between your PC and Bitbucket. If you don't already have one (in `~/.ssh/id_rsa.pub`) then you can create one:
+
+    $ ssh-keygen
+    $ cat ~/.ssh/id_rsa.pub
+
+Copy the public key to the clipboard and paste it into your Bitbucket account's keys.
+
+Then clone the source code to your local disk, and init/update all submodules:
+
+    $ git clone git@bitbucket.org:boldhearts/bold-humanoid.git
+    $ cd bold-humanoid
+    $ git submodule init
+    $ git submodule update
+
+You should now have all the source code within your `bold-humanoid` folder.
+
 ## Compiling
 
-`bold-humanoid` uses `cmake`. To build, type:
+Use `ccmake` to configure the build:
 
-    cmake .
-    make
+    $ ccmake .
+
+There's a UI that lets you set some options such as whether to precompile headers, and what kind of build to perform (such as `Debug`, `Release`, `RelWithDebInfo`, ...).
+
+Then use `cmake` to build your `Makefile`:
+
+    $ cmake . 
+
+Note `cmake` is distinct from `ccmake`.
+
+Finally, perform the build:
+
+    $ make
+
+From now on you can just use `make` to run a build.
 
 If you add a `.cc` file, you will need to add it to the `CMakeLists.txt` file as well.
 

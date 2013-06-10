@@ -2,7 +2,7 @@
 
 Your build environment should ideally be a 32-bit Ubuntu system running 13.04. You may find it easiest to run a virtual machine such as VirtualBox, especially if on a 64 bit platform.
 
-## Package Dependencies
+## Dependencies
 
 You will need the following packages in order to compile:
 
@@ -10,6 +10,22 @@ You will need the following packages in order to compile:
     libsigc++-2.0-dev libssl-dev swig git gitk libpython3-dev python3-scipy
 
 Please update this list if you discover more.
+
+## Install g++ 4.8
+
+Check your version of g++
+
+    g++ --version
+
+It should display version 4.8. If not, install via:
+
+    sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+    sudo apt-get update
+    sudo apt-get install g++-4.8
+
+Note, if you receive an error saying that `add-apt-repository` does not exist, you can install it via:
+
+    sudo apt-get install software-properties-common
 
 ## Configure Git
 

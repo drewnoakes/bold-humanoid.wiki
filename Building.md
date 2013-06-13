@@ -106,3 +106,11 @@ If you are disabling precompilation, you may like to clean up the files from dis
 ## Internal header precompilation
 
 This can be turned on and off via `ccmake .`
+
+## Ubuntu Release Upgrades
+
+To update to a non-LTS version, you need to edit `/etc/update-manager/release-upgrades` and ensure `Prompt=normal`. By default is is set to `lts`.
+
+Perform a release upgrade in `screen` in case you need to reconnect. The command to initiate it is `do-release-upgrade`.
+
+If a bot keeps claiming that an upgrade exists even though it doesn't, you can delete the file `/var/lib/ubuntu-release-upgrader/release-upgrade-available`.

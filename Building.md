@@ -34,6 +34,8 @@ You may need to update the `g++` symbolic link:
 
 This should now show version 4.8.
 
+After adding this new PPA, you should also do an update/upgrade to get newer packages for other libraries and versions of g++.
+
 ## Configure Git
 
 In order to have your commits be correctly attributed:

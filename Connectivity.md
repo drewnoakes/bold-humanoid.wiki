@@ -60,6 +60,16 @@ You'll have to enter your password during the ID copy, but once this is done you
 
 If the SSH session hangs, you can close the connection from the client by pressing `Enter`, `~`, `.`.
 
+## Using `sudo` without a password
+
+You can specify that the user `darwin` does not have to enter a password when using `sudo`. Be careful with this.
+
+    sudo visudo
+
+At the *end* of the file, include the line:
+
+    darwin ALL = NOPASSWD: ALL
+
 ## Detailed explanation
 
 To configure your SSH so that you don't need to worry about the IP address and who you are logging as do the following:

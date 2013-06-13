@@ -3,7 +3,7 @@
 This repo holds the code for the Bold Hearts agent in the RoboCup Humanoid Kid-Size League.
 
 * [Virtual Machine](VirtualMachine) a pre-packaged build environment (recommended)
-* [Build environment and configuration](Building) for setting up your build environment
+* [Build Tools & Compilation](Building) for setting up your build environment
 
 * [Connecting to a robot](Connectivity)
 * [Per Robot Information](Robots)

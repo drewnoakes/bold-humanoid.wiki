@@ -1,4 +1,6 @@
-|=Name|=Full Name|=DNS Name|=IP Address|
+= Names
+
+|=|=Full Name|=DNS Name|=IP Address|
 |Nimue|Nimue, Lady of the lake|nimue|192.168.*.1|
 |Gareth|Sir Gareth Goodhands|gareth|192.168.*.2|
 |Oberon|Sir Oberon, King of Shadows and Fairies|oberon|192.168.*.3|
@@ -6,3 +8,14 @@
 |Dagonet|Sir Dagonet, the Court Jester|dagonet|192.168.*.5|
 |Ywain|Sir Ywain the Adventurous/Bastard|ywain|192.168.*.6|
 |Tor|Sir Tor, Son of Ars|tor|192.168.*.7|
+
+= Software
+
+|=|=Ubuntu Server|=g++|=USB shield/loctite|
+|Nimue|13.04|4.8|NO|
+|Gareth|||NO|
+|Oberon|13.04|4.7.3|NO|
+|Bors|||NO|
+|Dagonet|||NO|
+|Ywain|13.04|4.8|YES|
+|Tor|||NO|

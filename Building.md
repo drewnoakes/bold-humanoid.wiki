@@ -20,8 +20,7 @@ Check your version of g++
 It should display version 4.8. If not, install via:
 
     sudo add-apt-repository ppa:ubuntu-toolchain-r/test
-    sudo apt-get update
-    sudo apt-get install g++-4.8
+    sudo apt-get update && sudo apt-get install g++-4.8
 
 Note, if you receive an error saying that `add-apt-repository` does not exist, you can install it via:
 

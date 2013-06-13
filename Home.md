@@ -12,3 +12,4 @@ This repo holds the code for the Bold Hearts agent in the RoboCup Humanoid Kid-S
 * [State Objects](StateObjects)
 * [CM730](CM730)
 * [Git Tips](Git)
+* [Router WAN Settings](RouterWanSettings)

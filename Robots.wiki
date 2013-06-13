@@ -14,7 +14,7 @@
 |=|=Ubuntu Server|=g++|=USB shield/loctite|
 |Nimue|13.04|4.8|NO|
 |Gareth|||NO|
-|Oberon|13.04|4.7.3|NO|
+|Oberon|13.04|4.8.1|NO|
 |Bors|||NO|
 |Dagonet|||NO|
 |Ywain|13.04|4.8|YES|

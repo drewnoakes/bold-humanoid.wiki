@@ -70,6 +70,8 @@ At the *end* of the file, include the line:
 
     darwin ALL = NOPASSWD: ALL
 
+If, after saving the file and exiting, you're asked _What now?_ then there was a problem with your edit. Do NOT save the file or you may lock yourself out of the machine.
+
 ## Detailed explanation
 
 To configure your SSH so that you don't need to worry about the IP address and who you are logging as do the following:

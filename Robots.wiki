@@ -11,11 +11,11 @@
 
 = Software
 
-|=|=Ubuntu Server|=g++|=USB shield/loctite|
-|Nimue|13.04|4.8|NO|
-|Gareth|||NO|
-|Oberon|13.04|4.8.1|NO|
-|Bors|||NO|
-|Dagonet|||NO|
-|Ywain|13.04|4.8|YES|
-|Tor|||NO|
+|=|=Ubuntu Server|=g++|=numpy+libpyton|=USB shield/loctite|
+|Nimue|13.04|4.8|NO|NO|
+|Gareth|||NO|NO|
+|Oberon|13.04|4.8.1|NO|NO|
+|Bors|||NO|NO|
+|Dagonet|||NO|NO|
+|Ywain|13.04|4.8|YES|YES|
+|Tor|||NO|NO|

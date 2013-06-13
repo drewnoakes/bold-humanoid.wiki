@@ -56,6 +56,10 @@ You'll have to enter your password during the ID copy, but once this is done you
 
     ssh <darwin-name>
 
+## Disconnecting from a hung SSH session
+
+If the SSH session hangs, you can close the connection from the client by pressing `Enter`, `~`, `.`.
+
 ## Detailed explanation
 
 To configure your SSH so that you don't need to worry about the IP address and who you are logging as do the following:

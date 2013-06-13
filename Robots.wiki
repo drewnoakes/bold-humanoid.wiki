@@ -19,3 +19,8 @@
 |Dagonet|13.04|4.8.1|NO|NO|
 |Ywain|13.04|4.8|YES|YES|
 |Tor|13.04|4.8|NO|NO|
+
+= Reserved IPs
+
+* 36 - Drew's laptop
+* 62 - Dan's laptop

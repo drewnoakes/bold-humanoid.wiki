@@ -12,10 +12,10 @@
 = Software
 
 |=|=Ubuntu Server|=g++|=numpy+libpyton|=USB shield/loctite|
-|Nimue|13.04|4.8|NO|NO|
+|Nimue|13.04|4.8.1|NO|NO|
 |Gareth|||NO|NO|
 |Oberon|13.04|4.8.1|NO|NO|
 |Bors|13.04|4.8.1|NO|NO|
-|Dagonet|12.10|4.7.2|NO|NO|
+|Dagonet|13.04|4.8.1|NO|NO|
 |Ywain|13.04|4.8|YES|YES|
 |Tor|13.04|4.8|NO|NO|

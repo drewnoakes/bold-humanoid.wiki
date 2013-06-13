@@ -26,6 +26,14 @@ Note, if you receive an error saying that `add-apt-repository` does not exist, y
 
     sudo apt-get install software-properties-common
 
+You may need to update the `g++` symbolic link:
+
+    sudo rm /usr/bin/g++
+    sudo ln -s /usr/bin/g++-4.8 /usr/bin/g++
+    g++ --version
+
+This should now show version 4.8.
+
 ## Configure Git
 
 In order to have your commits be correctly attributed:

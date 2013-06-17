@@ -11,7 +11,7 @@
 
 = Software
 
-|=|=Ubuntu Server|Kernel|=g++|=numpy+libpyton|=USB shield/loctite|
+|=|=Ubuntu Server|=Kernel|=g++|=numpy+libpyton|=USB shield/loctite|
 |Nimue|13.04||4.8.1|NO|NO|
 |Gareth|12.10||4.7.2|NO|NO|
 |Oberon|13.04||4.8.1|NO|NO|

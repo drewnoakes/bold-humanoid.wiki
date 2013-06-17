@@ -4,7 +4,7 @@
 
 Run the executable using GDB:
 
-    $ gdb boldhumanoid
+    $ sudo gdb boldhumanoid
     (gdb) r -u 2
 
 Process runs. At a segfault, you'll be presented with a prompt:
@@ -21,5 +21,5 @@ Type `help` for more GDB commands.
 
 When debugging the Python script:
 
-    $ gdb python3
+    $ sudo gdb python3
     (gdb) r ./boldhumanoid.py -u 2

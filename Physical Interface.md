@@ -6,7 +6,7 @@ Once running, the robot provides a basic physical interface for simple control a
 
 As shown, left-to-right:
 
-* _Green_ unknown
+* _Green_
 * _Orange_ 
 * _Red_ the ball is seen
 * _Blue_ a message was received from the game controller

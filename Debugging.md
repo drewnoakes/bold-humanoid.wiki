@@ -15,7 +15,7 @@ Process runs. At a segfault, you'll be presented with a prompt:
 
 Type `bt` to see the current stack backtrace.
 
-Type `help` for general info.
+Type `help` for more GDB commands.
 
 ## Python
 

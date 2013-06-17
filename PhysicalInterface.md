@@ -1,0 +1,1 @@
+![Robot back plate](back-plate.jpg)

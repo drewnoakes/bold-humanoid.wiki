@@ -18,7 +18,7 @@
 |Bors|13.04||4.8.1|NO|NO|
 |Dagonet|13.04||4.8.1|NO|NO|
 |Ywain|13.04||4.8|YES|YES|
-|Tor|13.04|3.8.0-25|4.8|NO|NO|
+|Tor|13.04|3.8.0-25|4.8.1|NO|NO|
 
 = Reserved IPs
 

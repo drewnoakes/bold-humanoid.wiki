@@ -2,6 +2,10 @@
 
 Feel free to add any additional links to this page that you find useful.
 
+### Team
+
+* [Mailing List Archive](https://groups.google.com/forum/#!forum/boldhearts)
+
 ### DARwIn-OP
 
 * [Robot Source](http://robotsource.org/)

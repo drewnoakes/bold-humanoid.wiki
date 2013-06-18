@@ -4,7 +4,7 @@ This repo holds the code for the Bold Hearts agent in the RoboCup Humanoid Kid-S
 
 ## Planning
 
-We use [Trello](https://trello.com/board/eindhoven-2013/5081ef911f69769a1a00b102) for collaborative planning. If you cannot view that private board, ask on the mailing list.
+We use [Trello](https://trello.com/board/eindhoven-2013/5081ef911f69769a1a00b102) for collaborative planning. If you cannot view that private board, ask on the [mailing list](https://groups.google.com/forum/?hl=en&fromgroups#!forum/boldhearts).
 
 ## Read
 

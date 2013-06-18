@@ -24,3 +24,5 @@
 
 * 36 - Drew's laptop
 * 62 - Dan's laptop
+* 77 - Ismael's laptop
+* 93 - Ollie's laptop

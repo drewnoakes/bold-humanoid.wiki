@@ -11,7 +11,7 @@
 
 = Software
 
-|=|=Ubuntu Server|=Kernel|=g++|=USB shield/loctite|=Comments|
+|=|=Ubuntu Server|=Kernel|=g++|=USB shield removed/loctite|=Comments|
 |Nimue|13.04|3.8.0-23|4.8.1|NO|Connecting Issues over WiFi|
 |Gareth|13.04|3.8.0-25|4.8.1|YES|Bad right arm|
 |Oberon|13.04|3.8.0-21|4.8.1|YES||

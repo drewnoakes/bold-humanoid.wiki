@@ -1,6 +1,6 @@
 # Bold Hearts - Kid Size League
 
-![Bold Hearts Logo](/bold-hearts-logo-640x289.png)
+![Bold Hearts Logo](bold-hearts-logo-640x289.png)
 
 This repo holds the code for the Bold Hearts agent in the RoboCup Humanoid Kid-Size League.
 

@@ -13,7 +13,7 @@
 
 |=|=Ubuntu Server|=Kernel|=g++|=numpy+libpython|=USB shield/loctite|
 |Nimue|13.04||4.8.1|NO|NO|
-|Gareth|12.10||4.7.2|NO|NO|
+|Gareth|13.04|3.8.0-25|4.8.1|NO|NO|
 |Oberon|13.04||4.8.1|NO|NO|
 |Bors|13.04||4.8.1|NO|NO|
 |Dagonet|13.04||4.8.1|NO|NO|

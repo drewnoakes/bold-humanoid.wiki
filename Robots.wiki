@@ -11,14 +11,31 @@
 
 = Software
 
-|=|=Ubuntu Server|=Kernel|=g++|=USB shield removed/loctite|=Comments|
-|Nimue|13.04|3.8.0-23|4.8.1|NO|Connecting Issues over WiFi|
-|Gareth|13.04|3.8.0-25|4.8.1|YES|Bad right arm|
-|Oberon|13.04|3.8.0-21|4.8.1|YES||
-|Bors|13.04|3.8.0-23|4.8.1|YES|Head Tilt dynapixel possible need of repair (Clicking)|
-|Dagonet|13.04|3.8.0-23|4.8.1|YES|Running slow, WiFi antenna loose, needs to be pushed in occasionally|
-|Ywain|13.04|3.8.0-23|4.8|YES||
-|Tor|13.04|3.8.0-25|4.8.1|NO|Right Ankle pitch dynapixel [ID 15] possible encoder problem|
+|=|=Ubuntu Server|=Kernel|=g++|=USB shield removed/loctite|
+|Nimue|13.04|3.8.0-23|4.8.1|NO|
+|Gareth|13.04|3.8.0-25|4.8.1|YES|
+|Oberon|13.04|3.8.0-21|4.8.1|YES|
+|Bors|13.04|3.8.0-23|4.8.1|YES|
+|Dagonet|13.04|3.8.0-23|4.8.1|YES|
+|Ywain|13.04|3.8.0-23|4.8|YES|
+|Tor|13.04|3.8.0-25|4.8.1|NO|
+
+= Notes
+
+=== Nimue
+* Connecting Issues over WiFi
+
+=== Gareth
+* Bad right arm
+
+=== Bors
+* Head Tilt dynapixel possible need of repair (Clicking)
+
+=== Dagonet
+* Running slow, WiFi antenna loose, needs to be pushed in occasionally
+
+=== Tor
+* Right Ankle pitch dynapixel [ID 15] possible encoder problem
 
 = Reserved IPs
 

@@ -1,5 +1,7 @@
 # Robot DNS/IPs
 
+Over Wifi, the following addresses hold:
+
     192.168.176.1 darwin1 nimue
     192.168.176.2 darwin2 gareth
     192.168.176.3 darwin3 oberon
@@ -7,6 +9,8 @@
     192.168.176.5 darwin5 dagonet
     192.168.176.6 darwin6 ywain
     192.168.176.7 darwin7 tor
+
+For wired connections, the bots use the `192.168.123.*` subnet instead.
 
 # Router WAN Settings
 

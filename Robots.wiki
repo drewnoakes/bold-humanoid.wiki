@@ -23,7 +23,7 @@
 = Notes
 
 === Nimue
-* Connection Issues over WiFi
+* Connection Issues
 
 === Gareth
 * Right shoulder roll servo has a position at which it may become stuck

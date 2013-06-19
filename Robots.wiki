@@ -36,10 +36,3 @@
 
 === Tor
 * Right Ankle pitch dynapixel [ID 15] possible encoder problem
-
-= Reserved IPs
-
-* 36 - Drew's laptop
-* 62 - Dan's laptop
-* 77 - Ismael's laptop
-* 93 - Ollie's laptop

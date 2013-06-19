@@ -9,7 +9,7 @@
 |Ywain|Sir Ywain the Adventurous/Bastard|ywain|192.168.*.6|
 |Tor|Sir Tor, Son of Ars|tor|192.168.*.7|
 
-= Software
+= Status
 
 |=|=Ubuntu Server|=Kernel|=g++|=USB shield removed/loctite|
 |Nimue|13.04|3.8.0-23|4.8.1|NO|
@@ -23,16 +23,16 @@
 = Notes
 
 === Nimue
-* Connecting Issues over WiFi
+* Connection Issues over WiFi
 
 === Gareth
-* Bad right arm
+* Right shoulder roll servo has a position at which it may become stuck
 
 === Bors
-* Head Tilt dynapixel possible need of repair (Clicking)
+* Head tilt servo sounds problematic. Have observed it  dynapixel possible need of repair (Clicking)
 
 === Dagonet
-* Running slow, WiFi antenna loose, needs to be pushed in occasionally
+* Wifi connection very slow -- antenna loose, needs to be pushed in occasionally
 
 === Tor
-* Right Ankle pitch dynapixel [ID 15] possible encoder problem
+* Right ankle roll servo (ID 15) has possible encoder problem as rolls inwards occasionally (error in feedback loop?)

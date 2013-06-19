@@ -29,7 +29,7 @@
 * Right shoulder roll servo has a position at which it may become stuck
 
 === Oberon
-* Recently not booting, be wary
+* Booting issues, be wary
 
 === Bors
 * Head tilt servo sounds problematic. Have observed it  dynapixel possible need of repair (Clicking)

@@ -1,3 +1,13 @@
+# Robot DNS/IPs
+
+    192.168.176.1 darwin1 nimue
+    192.168.176.2 darwin2 gareth
+    192.168.176.3 darwin3 oberon
+    192.168.176.4 darwin4 bors
+    192.168.176.5 darwin5 dagonet
+    192.168.176.6 darwin6 ywain
+    192.168.176.7 darwin7 tor
+
 # Router WAN Settings
 
     IP 147.197.232.7

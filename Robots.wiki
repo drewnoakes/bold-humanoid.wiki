@@ -28,6 +28,9 @@
 === Gareth
 * Right shoulder roll servo has a position at which it may become stuck
 
+=== Oberon
+* Not booting, either faulty RAM or a bug with memtest, need to test with memtest on SD card
+
 === Bors
 * Head tilt servo sounds problematic. Have observed it  dynapixel possible need of repair (Clicking)
 

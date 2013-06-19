@@ -12,7 +12,7 @@
 = Status
 
 |=|=Ubuntu Server|=Kernel|=g++|=USB shield removed/loctite|
-|Nimue|13.04|3.8.0-23|4.8.1|YES|
+|Nimue|13.04|3.8.0-25|4.8.1|YES|
 |Gareth|13.04|3.8.0-25|4.8.1|YES|
 |Oberon|13.04|3.8.0-21|4.8.1|YES|
 |Bors|13.04|3.8.0-23|4.8.1|YES|

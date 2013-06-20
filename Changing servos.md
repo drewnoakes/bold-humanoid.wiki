@@ -2,7 +2,11 @@
 2. replace it with the new servo
 3. connect to the robot over ssh
 4. go to the dxl_monitor folder
-    cd /darwin/Linux/project/dxl_monitor/
+    
+  ```
+  cd /darwin/Linux/project/dxl_monitor/
+  ```
+
 5. start the Dynamixel monitor
     sudo ./dxl_monitor
   note: you may need to make the install; make

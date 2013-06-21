@@ -22,6 +22,6 @@ We use [Trello](https://trello.com/board/eindhoven-2013/5081ef911f69769a1a00b102
 * [Disk Space](DiskSpace) tips on freeing up disk space when needed
 * [Unit Tests](UnitTests) automated quality assurance and regression prevention
 * [Debugging](Debugging) some common debugging techniques
-* [Changing Servos](Changing%20Servos) how to change the servos and assign an ID
+* [Changing Servos](ChangingServos) how to change the servos and assign an ID
 * [Physical Interface](PhysicalInterface) what the lights mean, and what the buttons do
 * [Useful Links](Links) to miscellaneous relevant resouces

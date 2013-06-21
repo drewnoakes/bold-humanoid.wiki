@@ -15,14 +15,14 @@ As the in-built server is quite slow you may prefer to use an lightweight but in
     sudo apt-get install nginx
     sudo vim /etc/nginx/conf.d/bold-humanoid.conf
 
-Populate this new, empty config file with (change as necessary):
+Populate this new, empty config file with:
 
     server
     {
       listen 80 default_server;
 
       index index.html;
-      root /home/drew/bold-humanoid/www;
+      root /home/darwin/bold-humanoid/www;
     }
 
 Finally, start the web server.

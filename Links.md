@@ -7,6 +7,7 @@ Feel free to add any additional links to this page that you find useful.
 * [Mailing List Archive](https://groups.google.com/forum/#!forum/boldhearts)
 * [Blog](http://homepages.herts.ac.uk/~epics/boldhearts/)
 * [Photo Gallery](http://homepages.feis.herts.ac.uk/~epics/gallery2/main.php)
+* [Twitter](https://twitter.com/BoldHeartsUH)
 
 ### DARwIn-OP
 

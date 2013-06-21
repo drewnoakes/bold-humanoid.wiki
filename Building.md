@@ -71,13 +71,7 @@ Use `ccmake` to configure the build:
 
     $ ccmake .
 
-There's a UI that lets you set some options such as whether to precompile headers, and what kind of build to perform (such as `Debug`, `Release`, `RelWithDebInfo`, ...).
-
-Then use `cmake` to build your `Makefile`:
-
-    $ cmake . 
-
-Note `cmake` is distinct from `ccmake`.
+Press `c` to perform initial configuration. You may get a warning that some settings have not be set, you can ignore them by pressing `e`. Now, there's a UI that lets you set some options such as whether to precompile headers, and what kind of build to perform (such as `Debug`, `Release`, `RelWithDebInfo`, ...). If you make any changes, press `c` again to update the configuration. Finally, press `g` to generate your `Makefile`.
 
 Finally, perform the build:
 

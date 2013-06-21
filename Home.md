@@ -26,4 +26,5 @@ We use [Trello](https://trello.com/board/eindhoven-2013/5081ef911f69769a1a00b102
 * [Un-bootable Darwin fix](Un-bootable Darwin fix) trouble shooting for unbootbale Darwin
 * [Physical Interface](PhysicalInterface) what the lights mean, and what the buttons do
 * [Audio](Audio) configuring the robot for sound
+* [Batteries](Batteries)
 * [Useful Links](Links) to miscellaneous relevant resouces

@@ -69,3 +69,10 @@
 If all went well you now have a fully working robot!
 
 This website is useful for more information on what you are meant to be seeing: support.robotis.com/en/product/darwin-op/self-maintenance/replacing_dynamixel(s).htm
+
+You may need to update the firmware of the servos, you can do this with
+```
+    cd /darwin/Linux/project/firmware_installer
+    sudo ./firmware_installer
+```
+note: you may need to make the install; make

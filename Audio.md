@@ -6,6 +6,8 @@ Use the `alsamixer` tool to adjust audio levels so that they resemble:
 
 ![AlsaMixer](alsamixer-settings.png)
 
+Note that only the _Master_, _Surround_ and _Beep_ channels are un-muted. It seems that Darwin's chest speaker is wired to the surround channel. We don't use the microphones, so turn them off. Doing so may alleviate some of the interference we hear from wifi, etc.
+
 _Keys:_
 
 * left/right to change channel

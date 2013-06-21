@@ -1,47 +1,71 @@
-1. take the old servo out
-2. replace it with the new servo
-3. connect to the robot over ssh
-4. go to the dxl_monitor folder
-    
-  ```
-  cd /darwin/Linux/project/dxl_monitor/
-  ```
+* take the old servo out
+* replace it with the new servo
+* connect to the robot over ssh
+* go to the dxl_monitor folder
+```
+    cd /darwin/Linux/project/dxl_monitor/
+```
 
-5. start the Dynamixel monitor
+* start the Dynamixel monitor
+```
     sudo ./dxl_monitor
+```
   note: you may need to make the install; make
-6. copy the ID of servo 1 to another ID from 21 - 199, I use 39
+* copy the ID of servo 1 to another ID from 21 - 199, I use 39
+```
     id 1
     wr 3 39
-7. go back to the sub_board
+```
+* go back to the sub_board
+```
     id 200
-8. check that there is another "unknown" servo added to position 39 (or whichever number you used)
+```
+* check that there is another "unknown" servo added to position 39 (or whichever number you used)
+```
     scan
+```
   note: both ID 1 and the original failed ID should now say failed
-9. change the baud rate of the board to find the servo
+
+* change the baud rate of the board to find the servo
+```
     wr 4 34
-10. ID 1 should be the only servo with ok next to it, change its baud rate to the default rate of the board
+```
+* ID 1 should be the only servo with ok next to it, change its baud rate to the default rate of the board
+```
     id 1
     wr 4 1
-11. return to the sub_board and go back to the default baud rate
+```
+* return to the sub_board and go back to the default baud rate
+```
     id 200
     wr 4 1
-12. now copy the servo ID to the original failed one
+```
+* now copy the servo ID to the original failed one
+```
     id 1
     wr 3 "ID no. of the original failed servo"
-13. return to the sub_board and check the failed servo now works
+```
+* return to the sub_board and check the failed servo now works
+```
     id 200
     scan
-14. now copy the servo with ID 39 (or your custom number) back to ID 1
+```
+* now copy the servo with ID 39 (or your custom number) back to ID 1
+```
     id 39
     wr 3 1
-15. double check all servos say ok
+```
+* double check all servos say ok
+```
     id 200
     scan
-16. reset and reboot the robot
+```
+* reset and reboot the robot
+```
     reset all
     exit
     sudo shutdown -r now
-
+```
 If all went well you now have a fully working robot!
+
 This website is useful for more information on what you are meant to be seeing: support.robotis.com/en/product/darwin-op/self-maintenance/replacing_dynamixel(s).htm

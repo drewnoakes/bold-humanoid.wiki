@@ -39,3 +39,10 @@ To expose a class (here as example `MyClass`, follow these steps:
         %include "myclass.hh"
 
     Note again the use of `%`, not `#`. This has the benefit that any change in the class interface is automatically taken over in the Python module without having to adapt the interface file. However, any C++11 syntax will confuse SWIG, and it may expose a lot of things that are not very useful to expose to Python. So often it is more useful to use the first method.
+
+## Reading Material ##
+
+* [Python Tutorial](http://docs.python.org/3.3/tutorial/)
+* [Python Reference](http://docs.python.org/3.3/reference/)
+* [NumPy Tutorial](http://wiki.scipy.org/Tentative_NumPy_Tutorial) (Tentative)
+* [NumPy Reference](http://docs.scipy.org/doc/numpy/reference/)

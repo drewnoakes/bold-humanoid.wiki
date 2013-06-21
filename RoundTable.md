@@ -22,7 +22,7 @@ Populate this new, empty config file with:
       listen 80 default_server;
 
       index index.html;
-      root /home/darwin/bold-humanoid/www;
+      root /home/darwin/www;
     }
 
 Finally, start the web server.

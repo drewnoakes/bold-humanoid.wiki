@@ -23,6 +23,6 @@ We use [Trello](https://trello.com/board/eindhoven-2013/5081ef911f69769a1a00b102
 * [Unit Tests](UnitTests) automated quality assurance and regression prevention
 * [Debugging](Debugging) some common debugging techniques
 * [Changing Servos](ChangingServos) how to change the servos and assign an ID
-* [Un-bootable Darwin fix](UnbootableDarwinfix) trouble shooting for unbootbale Darwin
+* [Un-bootable Darwin fix](Un-bootable Darwin fix) trouble shooting for unbootbale Darwin
 * [Physical Interface](PhysicalInterface) what the lights mean, and what the buttons do
 * [Useful Links](Links) to miscellaneous relevant resouces

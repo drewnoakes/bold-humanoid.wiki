@@ -11,14 +11,14 @@
 
 = Status
 
-|=|=Ubuntu Server|=Kernel|=g++|=USB shield removed/loctite|=nginx|
-|Nimue|13.04|3.8.0-25|4.8.1|YES|NO|
-|Gareth|13.04|3.8.0-25|4.8.1|YES|1.2.6|
-|Oberon|13.04|3.8.0-21|4.8.1|YES|NO|
-|Bors|13.04|3.8.0-23|4.8.1|YES|NO|
-|Dagonet|13.04|3.8.0-25|4.8.1|YES|NO|
-|Ywain|13.04|3.8.0-25|4.8.1|YES|1.2.6|
-|Tor|13.04|3.8.0-25|4.8.1|NO|YES|
+|=|=Ubuntu Server|=Kernel|=g++|=USB shield removed/loctite|=nginx|=valgrind|
+|Nimue|13.04|3.8.0-25|4.8.1|YES|NO|NO|
+|Gareth|13.04|3.8.0-25|4.8.1|YES|1.2.6|NO|
+|Oberon|13.04|3.8.0-21|4.8.1|YES|NO|NO|
+|Bors|13.04|3.8.0-23|4.8.1|YES|NO|NO|
+|Dagonet|13.04|3.8.0-25|4.8.1|YES|NO|NO|
+|Ywain|13.04|3.8.0-25|4.8.1|YES|1.2.6|NO?|
+|Tor|13.04|3.8.0-25|4.8.1|NO|YES|YES|
 
 = Notes
 

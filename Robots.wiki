@@ -23,7 +23,6 @@
 = Notes
 
 === Nimue
-* Wired connection issues
 
 === Gareth
 * Right shoulder roll servo has a position at which it may become stuck
@@ -36,6 +35,7 @@
 
 === Dagonet
 * Wifi connection very slow -- antenna loose, needs to be pushed in occasionally
+* Does not seem to put up wired interface
 
 === Tor
 * Right ankle roll servo (ID 15) has possible encoder problem as rolls inwards occasionally (error in feedback loop?)

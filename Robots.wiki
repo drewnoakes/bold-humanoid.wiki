@@ -31,7 +31,7 @@
 * Booting issues, be wary
 
 === Bors
-* Head tilt servo replaced, dynamixel updated and tested, but servo not working properly
+* Head pan servo replaced - was causing issues with head tilt servo
 
 === Dagonet
 * Wifi connection very slow -- antenna loose, needs to be pushed in occasionally

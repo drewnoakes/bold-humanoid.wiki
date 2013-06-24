@@ -29,7 +29,7 @@ These assignments avoid conflicts with the robots.
 * 77 - Ismael's laptop
 * 93 - Ollie's laptop
 
-= MACs
+# MACs
 
 |=|=Robot|=Ethernet|=Wireless|
 |Nimue|-|-|

@@ -39,3 +39,14 @@ These assignments avoid conflicts with the robots.
 |dagonet|||
 |ywain|||
 |tor|||
+
+= Status
+
+|=|=Ubuntu Server|=Kernel|=g++|=USB shield removed/loctite|=nginx|=valgrind|
+|Nimue|13.04|3.8.0-25|4.8.1|YES|NO|NO|
+|Gareth|13.04|3.8.0-25|4.8.1|YES|1.2.6|YES|
+|Oberon|13.04|3.8.0-21|4.8.1|YES|NO|NO|
+|Bors|13.04|3.8.0-23|4.8.1|YES|NO|NO|
+|Dagonet|13.04|3.8.0-25|4.8.1|YES|NO|NO|
+|Ywain|13.04|3.8.0-25|4.8.1|YES|1.2.6|?|
+|Tor|13.04|3.8.0-25|4.8.1|NO|1.2.6|YES|

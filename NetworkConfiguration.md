@@ -28,3 +28,7 @@ These assignments avoid conflicts with the robots.
 * Dan's laptop - 62 wireless, 63 wired
 * 77 - Ismael's laptop
 * 93 - Ollie's laptop
+
+# Robot MAC addresses
+
+* Oberon eth0: 00:01:c0:0c:41:82, wlan0: 00:0d:f0:95:16:69 

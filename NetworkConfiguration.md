@@ -30,5 +30,11 @@ These assignments avoid conflicts with the robots.
 * 93 - Ollie's laptop
 
 # Robot MAC addresses
-
-* Oberon eth0: 00:01:c0:0c:41:82, wlan0: 00:0d:f0:95:16:69 
+|=Robot|=Ethernet|=Wireless|
+|Oberon|00:01:c0:0c:41:82|00:0d:f0:95:16:69|
+|nimue|||
+|gareth|00:01:c0:0c:41:87|00:0d:f0:8d:90:6b|
+|bors|00:01:c0:0c:41:9b|00:0d:f0:95:18:c5|
+|dagonet|||
+|ywain|||
+|tor|||

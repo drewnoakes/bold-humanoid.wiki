@@ -24,7 +24,7 @@ For wired connections, the bots use the `192.168.123.*` subnet instead.
 
 These assignments avoid conflicts with the robots.
 
-* 36 - Drew's laptop
-* 62 - Dan's laptop
+* Drew's laptop - 36 wireless, 37 wired
+* Dan's laptop - 62 wireless, 63 wired
 * 77 - Ismael's laptop
 * 93 - Ollie's laptop

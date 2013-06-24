@@ -40,6 +40,15 @@ These assignments avoid conflicts with the robots.
 |ywain|||
 |tor|||
 
+|=|=Robot|=Ethernet|=Wireless|
+|Nimue|13.04|3.8.0-25|
+|Gareth|13.04|3.8.0-25|
+|Oberon|13.04|3.8.0-21|
+|Bors|13.04|3.8.0-23|
+|Dagonet|13.04|3.8.0-25|
+|Ywain|13.04|3.8.0-25|
+|Tor|13.04|3.8.0-25|
+
 = Status
 
 |=|=Ubuntu Server|=Kernel|=g++|=USB shield removed/loctite|=nginx|=valgrind|

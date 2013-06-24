@@ -29,7 +29,7 @@ These assignments avoid conflicts with the robots.
 * 77 - Ismael's laptop
 * 93 - Ollie's laptop
 
-= Robot MAC addresses
+= MACs
 
 |=|=Robot|=Ethernet|=Wireless|
 |oberon|00:01:c0:0c:41:82|00:0d:f0:95:16:69|

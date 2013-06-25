@@ -31,7 +31,7 @@ These assignments avoid conflicts with the robots.
 
 # MACs
 
-|=|=Robot|=Ethernet|=Wireless|
+||Robot|Ethernet|Wireless|
 |Nimue|-|-|
 |Gareth|00:01:c0:0c:41:87|00:0d:f0:8d:90:6b|
 |Oberon|00:01:c0:0c:41:82|00:0d:f0:95:16:69|

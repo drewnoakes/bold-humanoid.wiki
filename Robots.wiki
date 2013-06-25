@@ -15,7 +15,7 @@
 |Nimue|13.04|3.8.0-25|4.8.1|YES|NO|NO|
 |Gareth|13.04|3.8.0-25|4.8.1|YES|1.2.6|YES|
 |Oberon|13.04|3.8.0-21|4.8.1|YES|NO|NO|
-|Bors|13.04|3.8.0-23|4.8.1|YES|NO|NO|
+|Bors|13.04|3.8.0-23|4.8.1|YES|1.2.6|NO|
 |Dagonet|13.04|3.8.0-25|4.8.1|YES|NO|NO|
 |Ywain|13.04|3.8.0-25|4.8.1|YES|1.2.6|?|
 |Tor|13.04|3.8.0-25|4.8.1|NO|1.2.6|YES|
@@ -30,11 +30,9 @@
 === Oberon
 
 === Bors
-* Head pan servo replaced - was causing issues with head tilt servo
+* Needs hats on neck and right ankle
 
 === Dagonet
 * Wifi connection very slow -- antenna loose, needs to be pushed in occasionally
-* Does not seem to put up wired interface
 
 === Tor
-* Right ankle roll servo (ID 15) has possible encoder problem as rolls inwards occasionally (error in feedback loop?)

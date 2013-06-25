@@ -28,7 +28,6 @@
 * Right shoulder roll servo has a position at which it may become stuck
 
 === Oberon
-* Booting issues, be wary
 
 === Bors
 * Head pan servo replaced - was causing issues with head tilt servo

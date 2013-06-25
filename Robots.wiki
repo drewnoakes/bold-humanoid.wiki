@@ -11,16 +11,20 @@
 
 = Status
 
-|=|=Ubuntu Server|=Kernel|=g++|=USB shield removed/loctite|=nginx|=valgrind|
-|Nimue|13.04|3.8.0-25|4.8.1|YES|NO|NO|
-|Gareth|13.04|3.8.0-25|4.8.1|YES|1.2.6|YES|
-|Oberon|13.04|3.8.0-21|4.8.1|YES|NO|NO|
-|Bors|13.04|3.8.0-23|4.8.1|YES|1.2.6|NO|
-|Dagonet|13.04|3.8.0-25|4.8.1|YES|NO|NO|
-|Ywain|13.04|3.8.0-25|4.8.1|YES|1.2.6|?|
-|Tor|13.04|3.8.0-25|4.8.1|YES|1.2.6|YES|
+|=|=Ubuntu Server|=Kernel|=nginx|=valgrind|
+|Nimue|13.04|3.8.0-25|NO|NO|
+|Gareth|13.04|3.8.0-25|1.2.6|YES|
+|Oberon|13.04|3.8.0-21|NO|NO|
+|Bors|13.04|3.8.0-23|1.2.6|NO|
+|Dagonet|13.04|3.8.0-25|NO|NO|
+|Ywain|13.04|3.8.0-25|1.2.6|?|
+|Tor|13.04|3.8.0-25|1.2.6|YES|
 
 = Notes
+
+* g++ v4.8.1 installed on darwin1->7
+* USB shield removed from darwin1->7
+* Motherboard screws fastened using loctite on darwin1->7
 
 === Nimue
 
@@ -30,9 +34,10 @@
 === Oberon
 
 === Bors
-* Needs hats on neck and right ankle
+* Needs harn on neck and right ankle
 
 === Dagonet
 * Wifi connection very slow -- antenna loose, needs to be pushed in occasionally
 
 === Tor
+* Replaced dodgy right foot roll joint (17) with that from Bors

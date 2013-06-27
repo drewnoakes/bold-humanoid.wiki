@@ -1,4 +1,4 @@
-Batteries require careful handling in order to get the most out of them. Of the original batch of batteries we received, many died and became useless because we did not exercise correct care in their handling. We currently have 9 batteries which are working
+Batteries require careful handling in order to get the most out of them. Of the original batch of batteries we received, many died and became useless because we did not exercise correct care in their handling. We currently have 9 working batteries.
 
 Thankfully the rules are very simple:
 

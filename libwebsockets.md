@@ -6,7 +6,7 @@ The library is hosted as a git submodule.
 
 ### Copying the library to the robot
 
-Build `libwebsockets` on a 32 bit machine, then copy `libwebsockets.a` and `libwebsockets.so.4.0.0` to the robot's `/lib` folder.
+Build `libwebsockets` on a 32 bit machine, then copy `libwebsockets.a` and `libwebsockets.so.4.0.0` from `bold-humanoid/libwebsockets/lib` to the robot's `/lib` folder.
 
 The end result will be this:
 

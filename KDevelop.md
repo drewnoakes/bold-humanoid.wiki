@@ -1,4 +1,4 @@
-Some tips on using the kdevelop IDE.
+Some tips on using the KDevelop IDE.
 
 # Project files
 

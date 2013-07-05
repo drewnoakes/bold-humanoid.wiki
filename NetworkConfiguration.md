@@ -38,4 +38,4 @@ These assignments avoid conflicts with the robots.
 |Bors|00:01:c0:0c:41:9b|00:0d:f0:95:18:c5|
 |Dagonet|-|-|
 |Ywain|-|-|
-|Tor|-|-|
+|Tor|00:01:c0:0c:44:be|00:0d:f0:95:0e:eb|

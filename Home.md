@@ -29,3 +29,4 @@ We use [Trello](https://trello.com/board/eindhoven-2013/5081ef911f69769a1a00b102
 * [Batteries](Batteries)
 * [Useful Links](Links) to miscellaneous relevant resouces
 * [KDevelop](KDevelop) some tips on using the KDevelop IDE
+* [libwebsockets](libwebsockets)

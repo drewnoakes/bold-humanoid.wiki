@@ -25,6 +25,7 @@ We use [Trello](https://trello.com/board/eindhoven-2013/5081ef911f69769a1a00b102
 * [Changing Servos](ChangingServos) how to change the servos and assign an ID
 * [Un-bootable Darwin fix](Un-bootable Darwin fix) troubleshooting an unbootable Darwin
 * [Physical Interface](PhysicalInterface) what the lights mean, and what the buttons do
+* [Motion Scripts](MotionScripts) scripted movements
 * [Audio](Audio) configuring the robot for sound
 * [Batteries](Batteries)
 * [Useful Links](Links) to miscellaneous relevant resouces

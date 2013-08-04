@@ -6,7 +6,7 @@ Here's a directed graph showing the pages in the file:
 
 ![Motion file pages and their relationships](motion_4096.png)
 
-Note that there's no constraint on pages having unique names, so their indices are shown in parenthesis.
+Note that there's no constraint on pages having unique names, so their indices are shown separately.
 
 These motions may be edited using the action editor program provided by Robotis.
 

@@ -34,7 +34,6 @@
 === Oberon
 
 === Bors
-* Needs harn on right ankle
 
 === Dagonet
 * Wifi connection very slow -- antenna loose, needs to be pushed in occasionally

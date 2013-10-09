@@ -38,6 +38,7 @@
 
 === Dagonet
 * Wifi connection very slow -- antenna loose, needs to be pushed in occasionally
+* Fan issue -- nasty sounding noises
 
 === Tor
 * Replaced dodgy right foot roll joint (17) with that from Bors

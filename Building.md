@@ -1,6 +1,6 @@
 # Build Tools & Compilation
 
-Your build environment should ideally be a 32-bit Ubuntu system running 13.04. You may find it easiest to run a virtual machine such as VirtualBox, especially if on a 64 bit platform.
+Your build environment should ideally be a 32-bit Ubuntu system running 13.04. You may find it easiest to run a virtual machine such as VirtualBox, especially if on a 64 bit platform. See below for notes about cross-compiling.
 
 ## Dependencies
 
@@ -118,3 +118,9 @@ To update to a non-LTS version, you need to edit `/etc/update-manager/release-up
 Perform a release upgrade in `screen` in case you need to reconnect. The command to initiate it is `do-release-upgrade`.
 
 If a bot keeps claiming that an upgrade exists even though it doesn't, you can delete the file `/var/lib/ubuntu-release-upgrader/release-upgrade-available`.
+
+## Cross-compiling 64 to 32 bit
+
+Setting the flags in `ccmake` (`CMAKE_CXX_FLAGS` and `CMAKE_C_FLAGS`) to include `-m32` appears to reliably compile 32 bit code on a 64 bit machine.
+
+There is some [discussion on Stack Overflow](http://stackoverflow.com/questions/1272357/how-to-compile-a-32-bit-binary-on-a-64-bit-linux-machine-with-gcc-cmake).

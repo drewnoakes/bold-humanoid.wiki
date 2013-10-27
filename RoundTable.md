@@ -4,9 +4,10 @@ _Round Table_ is our web-based diagnostics and real-time telemetry and debugging
 
 ## Viewing the web page
 
-You can serve the page directly from the robot:
+You can serve the page directly from the robot. There are two ways to do this:
 
-    http://robotname:8080
+1. Via the libwebsockets server (slow): `http://robotname:8080`
+2. Via nginx (fast, see below): `http://robotname`
 
 ## nginx
 
@@ -29,4 +30,4 @@ Finally, start the web server.
 
     sudo service nginx start
 
-Now point your browser at your robot and you should see the _Round Table_ app.
+Now point your browser at your robot and you should see the _Round Table_ app served on the default HTTP port (80).

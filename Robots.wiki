@@ -12,7 +12,7 @@
 = Status
 
 |=|=Ubuntu Server|=Kernel|=nginx|=valgrind|=libwebsockets|
-|Nimue|13.04|3.8.0-25|NO|NO|3.0.0|
+|Nimue|13.04|3.8.0-25|1.2.6|NO|3.0.0|
 |Gareth|13.04|3.8.0-25|1.2.6|YES|3.0.0|
 |Oberon|13.04|3.8.0-21|NO|NO|3.0.0|
 |Bors|13.04|3.8.0-23|1.2.6|NO|3.0.0|

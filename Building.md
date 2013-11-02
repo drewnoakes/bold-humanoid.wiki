@@ -11,6 +11,8 @@ You will need the following packages in order to compile:
 
 Please update this list if you discover more.
 
+If you wish to build the `action_editor` tool on the robot, you will also need the package `libncurses-dev`.
+
 ## Install g++ 4.8
 
 Check your version of g++

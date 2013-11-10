@@ -63,6 +63,12 @@ This module shows the paths taken through joint space over time by the twenty mo
 
 ----
 
+## Development
+
+When working on the Round Table code, it can be convenient to host the site locally (using something like `http-server`) and have the page connect to a specific robot. You can specify the target in the URL:
+
+    http://localhost:8080/?host=tor
+
 ## nginx
 
 As the in-built server is quite slow you may prefer to use an lightweight but industrial quality server to serve the files. This will be available even when the boldhumanoid process is not running.

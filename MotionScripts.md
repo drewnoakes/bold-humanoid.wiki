@@ -49,6 +49,28 @@ During the playback of the script, the time between key frames is divided into s
 
 ---
 
+## Valid JSON
+
+If after editing a JSON file you see errors when loading it, run it through `jsonlint` to verify it's a valid JSON document:
+
+    $ jsonlint -q motionscripts/flash-dance.json
+
+If you see no output, all's well. If you still have trouble, perhaps you're not setting a required field in the document.
+
+If `jsonlint` does detect an error, it'll tell you which line it's on:
+
+    $ jsonlint -q CMakeLists.txt
+    [Error: Parse error on line 1:
+    cmake_minimum_requir
+    ^
+    Expecting 'STRING', 'NUMBER', 'NULL', 'TRUE', 'FALSE', '{', '[', got 'undefined']
+
+`jsonlint` can be installed using `npm`:
+
+   $ sudo npm install -f jsonlint
+
+---
+
 # Legacy
 
 Our initial scripted motions came directly from the Robotis sample code. All motions were stored in a single fixed-size binary file, `motion_4096.bin`. This format was defined by Robotis, and many of the motions in this file came from Robotis.

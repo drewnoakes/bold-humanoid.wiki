@@ -67,7 +67,7 @@ If `jsonlint` does detect an error, it'll tell you which line it's on:
 
 `jsonlint` can be installed using `npm`:
 
-    $ sudo npm install -f jsonlint
+    $ sudo npm install -g jsonlint
 
 ---
 

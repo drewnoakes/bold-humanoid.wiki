@@ -7,7 +7,8 @@ Your build environment should ideally be a 32-bit Ubuntu system running 13.04. Y
 You will need the following packages in order to compile:
 
     sudo apt-get install cmake cmake-curses-gui gdb valgrind libeigen3-dev libopencv-dev\
-    libsigc++-2.0-dev libssl-dev swig git gitk libpython3-dev python3-scipy libespeak-dev
+    libsigc++-2.0-dev libssl-dev swig git gitk libpython3-dev python3-scipy libespeak-dev\
+    mbrola mbrola-en1
 
 Please update this list if you discover more.
 

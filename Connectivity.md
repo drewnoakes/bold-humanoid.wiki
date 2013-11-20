@@ -5,7 +5,7 @@ In Hatfield, the robots are configured to automatically connect to the Bold Hear
 ## Resolving host names
 
 Edit your `/etc/hosts` to include the following:
-
+    
     192.168.176.1 darwin1 nimue
     192.168.176.2 darwin2 gareth
     192.168.176.3 darwin3 oberon
@@ -13,6 +13,13 @@ Edit your `/etc/hosts` to include the following:
     192.168.176.5 darwin5 dagonet
     192.168.176.6 darwin6 ywain
     192.168.176.7 darwin7 tor
+    192.168.123.1 darwin1 nimue
+    192.168.123.2 darwin2 gareth
+    192.168.123.3 darwin3 oberon
+    192.168.123.4 darwin4 bors
+    192.168.123.5 darwin5 dagonet
+    192.168.123.6 darwin6 ywain
+    192.168.123.7 darwin7 tor
 
 ## Always connecting as the `darwin` user
 

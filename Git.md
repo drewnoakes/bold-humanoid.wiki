@@ -1,5 +1,7 @@
 Here's a cheat-sheet of some useful Git commands. It's meant more to jog your memory and is no substitute for the documentation.
 
+Atlassian has an [excellent Git tutorial here](https://www.atlassian.com/git/tutorial/git-basics).
+
 ## Branches
 
 List existing branches:

@@ -1,7 +1,9 @@
 Packages as of Thu Dec 12 18:29:33 GMT 2013 on darwin6
 
 Filesystem               Size  Used Avail Use% Mounted on
-/dev/mapper/darwin-root  2.5G  1.5G  919M  62% /
+/dev/mapper/darwin-root  2.5G  1.3G  1.1G  55% /
+
+118M	/home/darwin
 
   102891	linux-image-extra-3.11.0-14-generic
    60733	linux-headers-3.11.0-14

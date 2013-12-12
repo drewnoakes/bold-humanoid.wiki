@@ -10,7 +10,7 @@ We maintain lists of the packages installed on each robot as text files in this 
 * [darwin4](robot-details/darwin4.txt)
 * [darwin5](robot-details/darwin5.txt)
 * [darwin6](robot-details/darwin6.txt)
-* [darwin7](robot-details/darwin7.txt)
+* [darwin7](robot-details/darwin7.txt) (has a minimal set of packages that may be used for comparison with other bots)
 
 ## Updating these files
 

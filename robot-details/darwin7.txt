@@ -1,43 +1,25 @@
-Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
+Packages as of Thu Dec 12 16:49:56 GMT 2013 on darwin7
 
-  109085	nvidia-319-updates
-  102888	linux-image-extra-3.11.0-13-generic
-   60730	linux-headers-3.11.0-13
+  102891	linux-image-extra-3.11.0-14-generic
+   60733	linux-headers-3.11.0-14
    47622	linux-firmware
-   41203	smbclient
+   40948	valgrind
    34751	libpython3.3-dev
-   29636	linux-image-3.11.0-13-generic
+   29640	linux-image-3.11.0-14-generic
    28689	libc6-dbg
    25180	vim-runtime
-   23383	libllvm3.3
-   22064	samba
    21674	libicu48
    20639	libc6-dev
-   20267	libopencv-dev
-   17952	git
-   17732	samba-common-bin
-   17031	g++-4.8
-   16969	libgtk2.0-dev
-   15797	libgl1-mesa-dri
    14917	iso-codes
-   14577	gcc-4.8
    14082	perl-modules
-   13757	samba-doc
-   13438	cpp-4.8
    13233	libavcodec53
-   12577	winbind
-   12502	cmake
-   12310	linux-headers-3.11.0-13-generic
+   12311	linux-headers-3.11.0-14-generic
    11345	perl
    10792	binutils
-   10507	libstdc++-4.8-dev
     9233	libc6
     9012	locales
     8851	libpython3.3-stdlib
-    8806	libx11-doc
-    8780	libsane
     8512	python-bzrlib
-    8280	xfonts-base
     8267	libpython2.7-stdlib
     8038	libavcodec-dev
     7914	python3-numpy
@@ -45,13 +27,11 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
     7711	libglib2.0-dev
     6656	mbrola-en1
     6559	dpkg
-    6439	libgtk-3-0
     6278	libgtk2.0-0
     6057	python-twisted-core
     5988	coreutils
     5516	grub-common
     5381	gdb
-    5128	libgcc-4.8-dev
     5092	udev
     4844	libssl-dev
     4693	perl-base
@@ -59,38 +39,27 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
     4399	libxapian22
     4345	libglib2.0-0
     4176	aptitude-common
-    4111	nvidia-settings-319-updates
     3931	language-pack-en-base
     3852	libpython3.3
-    3772	xserver-xorg-core
     3761	python3.3-minimal
-    3739	cmake-curses-gui
     3718	libeigen3-dev
     3663	libopencv-core-dev
-    3361	linux-libc-dev
+    3363	linux-libc-dev
     3341	apt
     3309	libfreetype6-dev
     3308	gettext
     3294	libc-bin
     3283	libpython2.7
-    3228	libgphoto2-6
     3227	libopencv-imgproc-dev
     3211	python2.7-minimal
-    3116	libsane-common
-    3047	miscfiles
     3018	xkb-data
-    2972	python-gtk2
     2945	libpython3.3-minimal
     2883	fonts-dejavu-core
-    2824	libsvn1
-    2799	cmake-data
-    2798	libopencv-ocl-dev
     2771	libapt-pkg4.12
     2742	groff-base
     2694	libssl1.0.0
     2633	python-urwid
     2592	command-not-found-data
-    2567	libcairo2-dev
     2564	shared-mime-info
     2522	libavformat53
     2492	libpython2.7-minimal
@@ -101,7 +70,6 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
     2352	openssh-client
     2352	lynx-cur
     2290	libx11-dev
-    2278	libopencv-ocl2.4
     2252	language-selector-common
     2250	passwd
     2169	keyboard-configuration
@@ -111,14 +79,11 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
     2102	libopencv-imgproc2.4
     2086	update-notifier-common
     2048	alsa-utils
-    2047	libpam-smbpass
     2036	vim
     2006	libopencv-ts-dev
     1998	libdns99
     1938	libavformat-dev
     1938	isc-dhcp-client
-    1924	libopencv-legacy-dev
-    1888	autoconf
     1880	man-db
     1880	isc-dhcp-common
     1872	espeak-data
@@ -131,14 +96,11 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
     1748	libxml2
     1738	libfontconfig1-dev
     1735	libcairo2
-    1684	xserver-common
     1680	gnupg
     1653	wicd-daemon
     1637	libopenexr-dev
     1631	dpkg-dev
-    1608	libpango1.0-dev
     1603	libdb5.1
-    1589	libnss-winbind
     1580	libx11-data
     1576	upstart
     1545	util-linux
@@ -149,28 +111,22 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
     1520	krb5-locales
     1495	libx11-6
     1495	libsamplerate0
-    1484	automake
     1457	python-crypto
     1444	libdpkg-perl
     1430	libssl-doc
-    1427	libopencv-contrib-dev
     1413	hicolor-icon-theme
     1388	bash
-    1360	colord
     1347	gir1.2-gtk-2.0
     1336	lvm2
-    1326	bind9-doc
     1318	libopencv-gpu-dev
     1310	iptables
     1291	python-xapian
-    1287	libisl10
     1270	libsigc++-2.0-dev
     1260	sudo
     1244	apport
     1241	x11proto-kb-dev
     1239	libslang2
     1202	libglib2.0-bin
-    1202	git-man
     1201	libjpeg-turbo8-dev
     1194	rsyslog
     1179	libasound2
@@ -189,21 +145,17 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
     1074	libopencv-flann-dev
     1041	pciutils
     1014	landscape-common
-    1012	subversion
     1006	dbus
      992	libilmbase-dev
      992	debhelper
      983	libjasper-dev
      958	libkrb5-3
      952	kbd
-     936	sysstat
      933	x11proto-xext-dev
      929	tcpdump
      927	nginx-full
      927	libschroedinger-1.0-0
      924	systemd-services
-     917	dictionaries-common
-     910	bind9
      909	manpages
      908	libatk1.0-dev
      897	libopencv-calib3d-dev
@@ -223,17 +175,13 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      836	vim-tiny
      813	libsqlite3-0
      794	lshw
-     793	libopencv-objdetect-dev
      793	libasn1-8-heimdal
      777	openssh-server
      777	libtheora0
      770	libxcb1-dev
-     760	libmpfr4
      757	python-gi
      756	libopenexr6
      753	libpam-modules
-     737	samba-common
-     734	libarchive13
      731	libpixman-1-0
      724	libgtk2.0-common
      719	libswscale2
@@ -249,7 +197,6 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      675	libpcre3-dev
      671	python
      670	python3-gi
-     668	xfonts-encodings
      668	net-tools
      668	grep
      668	findutils
@@ -273,10 +220,8 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      604	libthai-data
      600	nano
      595	libcairo-gobject2
-     591	libopencv-highgui-dev
      591	liblzma-dev
      582	byobu
-     580	bind9utils
      578	python-chardet
      576	libcups2
      576	libblas3
@@ -306,7 +251,6 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      505	libpango-1.0-0
      502	alsa-base
      497	ncurses-bin
-     492	x11-common
      491	libdc1394-22-dev
      488	libfontconfig1
      484	libxslt1.1
@@ -315,23 +259,18 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      476	x11proto-input-dev
      472	libpcre3
      467	libgpgme11
-     464	libopencv-videostab-dev
-     459	x11-xkb-utils
      459	libgd3
      455	lsof
-     455	libxaw7
      454	libilmbase6
      447	libisc95
      443	po-debconf
      442	libavutil-dev
      439	plymouth
-     436	xfonts-utils
      436	gpgv
      434	libopencv-flann2.4
      434	base-files
      429	libtinfo5
      424	zlib1g-dev
-     422	libxt6
      420	python-serial
      420	accountsservice
      417	python-openssl
@@ -341,10 +280,8 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      400	python-dbus
      397	libdbus-1-3
      397	ca-certificates
-     396	libltdl7
      396	diffutils
      393	klibc-utils
-     387	liblcms2-2
      384	xz-utils
      384	policykit-1
      381	libgck-1-0
@@ -370,26 +307,18 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      348	fontconfig-config
      342	libgettextpo0
      341	libaccountsservice0
-     340	libgtk-3-common
-     340	dkms
-     339	mtools
      338	python2.7
      338	libcroco3
      336	libasound2-data
      336	apt-xapian-index
-     335	pm-utils
-     334	libnettle4
      334	fakeroot
      333	libopencv-gpu2.4
      332	gettext-base
      327	strace
-     327	libcolord1
      325	libgssapi-krb5-2
      323	libreadline5
      323	libespeak1
-     322	cgdb
      320	liblzma5
-     319	m4
      318	libevent-2.0-5
      316	libdevmapper1.02.1
      316	ethtool
@@ -399,7 +328,6 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      312	ubuntu-release-upgrader-core
      312	libopencv-highgui2.4
      312	cpio
-     310	libxkbcommon0
      310	libgssapi3-heimdal
      308	make
      304	sed
@@ -408,10 +336,9 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      302	libtbb2
      300	libpng12-0
      299	libpcap0.8
-     298	curl
+     299	curl
      297	libplymouth2
      296	libpam-runtime
-     296	libexif12
      294	libtinfo-dev
      294	libaudiofile1
      294	cron
@@ -421,7 +348,6 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      287	libfuse2
      285	python3.3
      285	libopencv-superres-dev
-     282	libxfont1
      279	libgeoip1
      278	python-launchpadlib
      278	less
@@ -431,36 +357,27 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      273	debianutils
      272	python-debian
      272	hdparm
-     271	dos2unix
      270	libgirepository-1.0-1
      266	libspeex1
      266	libopencv-videostab2.4
      261	libustr-1.0-1
      258	libxext-dev
-     257	libapt-pkg-perl
      256	python-simplejson
      256	libsemanage1
      256	libdc1394-22
-     253	libx86-1
      253	libblkid1
      253	install-info
      251	python-lazr.restfulclient
      251	libv4lconvert0
-     250	libapr1
      249	gir1.2-pango-1.0
      248	mountall
      248	libtimedate-perl
      248	libmount1
-     248	libgphoto2-port10
-     247	libaprutil1
-     246	libneon27-gnutls
      246	libflac8
-     243	cifs-utils
      241	resolvconf
      240	tasksel
      240	libopencv-photo-dev
      239	python3-update-manager
-     239	libtxc-dxtn-s2tc0
      236	ntpdate
      236	libxcb-render0-dev
      236	libk5crypto3
@@ -472,19 +389,16 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      230	espeak
      229	ucf
      228	libwind0-heimdal
-     227	cpufrequtils
      226	patch
      224	bc
      223	libedit2
      222	libvorbis0a
-     222	libice-dev
      221	libsasl2-modules
      220	sysv-rc
      220	pppconfig
      220	mlocate
      220	libdbus-glib-1-2
      220	ifupdown
-     218	libregexp-assemble-perl
      218	libportaudio2
      218	libpangoxft-1.0-0
      218	libpam0g
@@ -493,29 +407,21 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      216	psmisc
      215	ltrace
      215	libatk1.0-0
-     212	libasan0
      211	nginx-common
-     211	libpam-winbind
      210	python-wicd
      210	libpam-modules-bin
-     209	libatk-bridge2.0-0
      208	gcc-4.8-base
      205	python-pycurl
      203	dash
-     202	libatspi2.0-0
-     202	at-spi2-core
      201	libraw1394-dev
      199	dosfstools
      198	libxft-dev
      198	grub2-common
      196	kmod
      193	wicd-curses
-     193	python-cairo
      193	multiarch-support
-     193	libcloog-isl4
      193	libapparmor-perl
      192	python-requests
-     192	libxkbfile1
      189	libselinux1
      188	xml-core
      188	libdrm-intel1
@@ -523,11 +429,9 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      187	libxcb1
      186	mawk
      185	htop
-     185	autotools-dev
      184	software-properties-common
      184	libnewt0.52
      184	libgcr-3-common
-     184	acl
      182	parted
      182	libopencv-superres2.4
      182	insserv
@@ -536,17 +440,14 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      179	python-pkg-resources
      179	libpango1.0-0
      179	liblzo2-2
-     178	libwbclient0
      178	libpcrecpp0
      178	dmsetup
      177	libxml2-utils
      176	python-httplib2
-     175	libglapi-mesa
      175	at
      174	python-problem-report
      172	libp11-kit0
      172	libelfg0
-     171	liblist-moreutils-perl
      170	zlib1g
      170	python3-problem-report
      169	bind9-host
@@ -563,12 +464,10 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      157	libnl-3-200
      156	update-manager-core
      156	telnet
-     156	python-xkit
      156	libroken18-heimdal
      155	libpangox-1.0-0
      155	dmidecode
      154	libpolkit-gobject-1-0
-     154	libgtk-3-bin
      154	libgraphite2-3
      152	logrotate
      152	eject
@@ -576,11 +475,7 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      150	libgcc1
      150	fuse
      148	libisccfg90
-     147	libitm1
-     146	screen-resolution-extra
      146	libnih1
-     145	localepurge
-     145	libxmu6
      144	libbsd0
      143	mime-support
      143	madplay
@@ -589,34 +484,24 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      142	libxrandr-dev
      142	librtmp0
      142	libpolkit-backend-1-0
-     142	libice6
      142	libaudit1
      142	gir1.2-atk-1.0
      141	ftp
-     140	libserf1
      140	intltool-debian
      139	python3-minimal
      138	libmad0
-     138	keyutils
      137	python-gpgme
-     137	dconf-service
-     137	dbus-x11
-     137	apt-file
      136	tasksel-data
-     136	libsensors4
      136	libavahi-client3
      136	libalgorithm-diff-perl
      135	libxft2
      135	libtasn1-3
      135	libkmod2
      135	libfribidi0
-     135	emacsen-common
      133	python3-software-properties
-     133	libmpc3
      133	libklibc
      132	uuid-runtime
      132	pppoeconf
-     132	policykit-1-gnome
      131	libusb-1.0-0
      130	popularity-contest
      130	libva1
@@ -631,9 +516,7 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      125	makedev
      124	lsb-release
      124	libheimbase1-heimdal
-     124	iotop
      123	ureadahead
-     123	libtdb1
      123	libatm1
      122	libxcursor-dev
      121	libudev1
@@ -641,12 +524,10 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      120	mtr-tiny
      120	libxext6
      120	libwrap0
-     120	libsm-dev
      119	libxrender-dev
      119	libtiffxx5
      119	initramfs-tools-bin
      118	time
-     118	libvdpau1
      118	libpam-systemd
      117	ed
      116	mbrola
@@ -675,31 +556,24 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
      105	libassuan0
      104	libxdmcp-dev
      104	libdrm2
-     104	libcolorhug1
      104	libclass-accessor-perl
      102	libgsm1
      102	libbind9-90
      101	xorg-sgml-doctools
-     101	update-inetd
      101	python-twisted-bin
      101	bzr
      100	libthai0
      100	libmail-sendmail-perl
      100	libcomerr2
      100	iputils-tracepath
-     100	dconf-gsettings-backend
       99	python3
       99	libsystemd-login0
-      97	libdconf1
       96	linux-sound-base
       96	libgomp1
-      96	liberror-perl
       95	tcpd
       95	crda
-      93	tdb-tools
       93	libxtables10
       93	libxrandr2
-      93	libtevent0
       93	libraw1394-tools
       93	libheimntlm0-heimdal
       93	file
@@ -709,27 +583,20 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
       91	libxfixes-dev
       91	liblocale-gettext-perl
       91	libjbig0
-      91	libieee1284-3
       90	nginx
       89	libpcsclite1
       89	libiw30
-      89	libdrm-nouveau2
       88	x11proto-render-dev
       88	libgpg-error0
-      88	libfile-copy-recursive-perl
       87	libpipeline1
-      87	libgudev-1.0-0
       86	libnuma1
       86	libisccc90
       86	libfile-fcntllock-perl
       86	libdevmapper-event1.02.1
       86	libalgorithm-diff-xs-perl
       85	libtext-iconv-perl
-      85	libtalloc2
       85	dh-apparmor
-      85	cpp
       84	libsys-hostname-long-perl
-      84	libgusb2
       83	libxcb-render0
       83	libsigc++-2.0-0c2a
       83	libdatrie1
@@ -737,7 +604,6 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
       82	plymouth-theme-ubuntu-text
       82	lsb-base
       81	xauth
-      81	libsm6
       81	libjson-c2
       81	hostname
       80	x11proto-composite-dev
@@ -755,7 +621,6 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
       77	python-gdbm
       77	libsasl2-modules-db
       76	libxau-dev
-      76	libwayland-client0
       75	python-secretstorage
       75	libxinerama-dev
       75	libxcomposite-dev
@@ -776,12 +641,9 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
       68	x11proto-damage-dev
       68	lockfile-progs
       68	libtext-wrapi18n-perl
-      68	javascript-common
-      68	init-system-helpers
       67	python-pam
       67	friendly-recovery
       66	ttf-dejavu-core
-      66	libwayland-cursor0
       66	libnl-genl-3-200
       65	netbase
       65	libnih-dbus1
@@ -789,33 +651,25 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
       65	libasprintf0c2
       64	libxmuu1
       64	libpython3-dev
-      64	libgphoto2-l10n
-      64	libconfig-file-perl
       64	gir1.2-gdkpixbuf-2.0
       63	rfkill
       63	python-dbus-dev
-      63	libxtst6
       61	python3-commandnotfound
       61	powermgmt-base
-      61	libcv-dev
       60	x11proto-xinerama-dev
       60	watershed
       60	libnfnetlink0
       59	ubuntu-standard
       59	ubuntu-minimal
       59	libxdamage-dev
-      59	libfontenc1
       59	gir1.2-freedesktop
       59	fonts-ubuntu-font-family-console
-      58	libxxf86vm1
-      58	libcpufreq0
       58	libasyncns0
       57	libxfixes3
       57	libsystemd-daemon0
       57	libsonic0
       57	libpython-stdlib
       57	libjbig-dev
-      56	vbetool
       56	python-six
       56	libsigsegv2
       56	libsemanage-common
@@ -827,30 +681,23 @@ Packages as of Thu Dec 12 15:19:50 GMT 2013 on darwin7
       55	libattr1
       53	libclass-isa-perl
       53	libcap-ng0
-      53	libatomic1
-      53	colormake
       52	wireless-regdb
       52	libpython3-stdlib
       52	command-not-found
       51	libkeyutils1
       49	libxcb-shm0
-      49	libcvaux-dev
       48	libxinerama1
       47	libxcomposite1
       47	grub-gfxpayload-lists
       46	ubuntu-keyring
       46	libxdamage1
       46	libxau6
-      46	libhighgui-dev
       45	libharfbuzz-icu0
       42	lynx
       42	libaudit-common
-      41	gcc
       40	python-gobject
       40	libpthread-stubs0-dev
       40	iproute
-      37	build-essential
-      34	g++
       33	linux-image-generic-pae
       33	linux-image-generic
       33	linux-headers-generic

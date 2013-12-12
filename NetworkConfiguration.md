@@ -37,5 +37,5 @@ These assignments avoid conflicts with the robots.
 |Oberon|00:01:c0:0c:41:82|00:0d:f0:95:16:69|
 |Bors|00:01:c0:0c:41:9b|00:0d:f0:95:18:c5|
 |Dagonet|-|-|
-|Ywain|-|-|
+|Ywain|00:01:c0:0c:43:d8|00:0d:f0:95:0d:4d|
 |Tor|00:01:c0:0c:44:be|00:0d:f0:95:0e:eb|

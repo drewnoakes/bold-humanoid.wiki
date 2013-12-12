@@ -1,0 +1,21 @@
+id=$1
+
+res=0
+
+for i in ${@:1}
+do
+  echo Running commands on darwin$i
+
+  ssh darwin$i "echo Packages as of \`date\` on \`hostname\` && echo && dpkg-query -W -f='\${Installed-Size;8}\t\${Status;1}\t\${Package}\n' | grep -v \"\sd\s\" | sort -n -r | cut -f1,3-" > temp
+   
+  if [ $? -ne 0 ]
+  then
+    echo FAILED to deploy to darwin$i
+    res=1
+    rm temp
+  else
+    mv temp darwin$i.txt
+  fi
+done
+
+exit $res

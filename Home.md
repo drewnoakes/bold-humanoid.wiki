@@ -15,6 +15,7 @@ We use [Trello](https://trello.com/board/eindhoven-2013/5081ef911f69769a1a00b102
 * [Robots](Robots) information about each of the robots
 * [Round Table](RoundTable) our remote debugging application
 * [Python Interface](PythonInterface)
+* [Packages](Packages) What Ubuntu packages are installed on each bot
 * [Configuration and Settings](Config)
 * [State Objects](StateObjects)
 * [CM730](CM730) the interface to the robot's sensors and actuators

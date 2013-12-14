@@ -18,3 +18,7 @@ Feel free to add any additional links to this page that you find useful.
 ### C++
 
 * [C++ Annotations](http://www.icce.rug.nl/documents/cplusplus/)
+
+### Helpful YouTube videos
+
+* [Matrix Transformations](http://www.youtube.com/watch?v=vQ60rFwh2ig)

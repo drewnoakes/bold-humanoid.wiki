@@ -1,7 +1,7 @@
-Packages as of Wed Dec 18 11:40:57 GMT 2013 on darwin4
+Packages as of Wed Dec 18 11:59:53 GMT 2013 on darwin4
 
 Filesystem                Size  Used Avail Use% Mounted on
-/dev/mapper/darwin4-root  2.5G  1.6G  794M  67% /
+/dev/mapper/darwin4-root  2.5G  1.6G  782M  68% /
 
 123M	/home/darwin
 123M	/home
@@ -9,11 +9,11 @@ Filesystem                Size  Used Avail Use% Mounted on
    94168	linux-image-extra-3.8.0-23-generic
    58690	linux-headers-3.8.0-23
    40731	linux-firmware
-   35308	libpython3.3-dev
+   35303	libpython3.3-dev
    25805	linux-image-3.8.0-23-generic
    22376	vim-runtime
    21666	libicu48
-   20629	libc6-dev
+   20639	libc6-dev
    19893	python3-scipy
    19885	libopencv-dev
    17033	g++-4.8
@@ -21,7 +21,7 @@ Filesystem                Size  Used Avail Use% Mounted on
    15588	git
    15402	g++-4.7
    15219	gcc-4.6
-   15156	libavcodec53
+   15159	libavcodec53
    14992	iso-codes
    14556	gcc-4.8
    14082	perl-modules
@@ -34,9 +34,9 @@ Filesystem                Size  Used Avail Use% Mounted on
    10502	libstdc++-4.8-dev
    10121	libstdc++6-4.7-dev
     9393	libx11-doc
-    9216	libc6
+    9220	libc6
     9012	locales
-    9001	libavcodec-dev
+    9002	libavcodec-dev
     8804	libpython3.3-stdlib
     8161	liblapack3
     7914	python3-numpy
@@ -61,36 +61,36 @@ Filesystem                Size  Used Avail Use% Mounted on
     3684	libpython3.3
     3325	libopencv-core-dev
     3308	gettext
-    3306	libc-bin
+    3307	libc-bin
     3298	libeigen3-dev
+    3282	linux-libc-dev
     3282	apt
-    3269	python3.3-minimal
     3268	libfreetype6-dev
-    3255	linux-libc-dev
+    3265	python3.3-minimal
     3087	libpython2.7
     3018	xkb-data
-    2858	libpython3.3-minimal
+    2859	libpython3.3-minimal
     2830	ttf-dejavu-core
-    2818	libsvn1
+    2819	libsvn1
     2754	python2.7-minimal
     2735	groff-base
     2731	libapt-pkg4.12
     2692	libopencv-imgproc-dev
     2686	libssl1.0.0
-    2580	command-not-found-data
+    2568	command-not-found-data
     2552	shared-mime-info
     2541	openssh-client
     2490	libcairo2-dev
-    2483	libpython2.7-minimal
+    2484	libpython2.7-minimal
     2479	grub-pc-bin
+    2434	libavformat53
     2432	libmagic1
-    2431	libavformat53
     2404	memtest86+
     2352	lynx-cur
     2333	e2fsprogs
     2271	libx11-dev
     2197	passwd
-    2194	language-selector-common
+    2193	language-selector-common
     2169	keyboard-configuration
     2156	w3m
     2117	ncurses-term
@@ -100,7 +100,7 @@ Filesystem                Size  Used Avail Use% Mounted on
     1937	isc-dhcp-client
     1927	libopencv-core2.4
     1907	vim
-    1893	libavformat-dev
+    1896	libavformat-dev
     1879	isc-dhcp-common
     1874	libopencv-ts-dev
     1855	busybox-static
@@ -110,7 +110,7 @@ Filesystem                Size  Used Avail Use% Mounted on
     1741	libpango1.0-dev
     1738	libopencv-imgproc2.4
     1736	libxml2
-    1714	tzdata
+    1709	tzdata
     1708	man-db
     1680	libfontconfig1-dev
     1676	gnupg
@@ -147,7 +147,6 @@ Filesystem                Size  Used Avail Use% Mounted on
     1239	libslang2
     1231	iptables
     1190	rsyslog
-    1186	landscape-common
     1168	login
     1166	libjpeg-turbo8-dev
     1159	git-man
@@ -164,8 +163,9 @@ Filesystem                Size  Used Avail Use% Mounted on
     1073	libgfortran3
     1052	libcwidget3
     1040	libglib2.0-data
-    1028	subversion
+    1014	landscape-common
     1011	libopencv-features2d-dev
+    1004	subversion
      992	libilmbase-dev
      992	dbus
      990	pciutils
@@ -195,7 +195,7 @@ Filesystem                Size  Used Avail Use% Mounted on
      828	openssh-server
      828	libsqlite3-0
      827	libfreetype6
-     792	libasn1-8-heimdal
+     793	libasn1-8-heimdal
      789	libpixman-1-dev
      782	libtiff4-dev
      780	vim-tiny
@@ -205,7 +205,7 @@ Filesystem                Size  Used Avail Use% Mounted on
      756	libopenexr6
      754	python-gi
      752	libpam-modules
-     732	libswscale2
+     734	libswscale2
      725	libumfpack5.4.0
      724	tar
      723	libvpx1
@@ -237,15 +237,15 @@ Filesystem                Size  Used Avail Use% Mounted on
      622	libopencv-ts2.4
      622	libopencv-calib3d2.4
      620	rsync
-     618	libkrb5-26-heimdal
+     619	libkrb5-26-heimdal
      616	python3-apt
      613	debconf
      611	libpng12-dev
-     606	libgcrypt11
+     607	libgcrypt11
      604	libthai-data
-     604	apt-utils
      600	nano
      598	gir1.2-glib-2.0
+     596	apt-utils
      590	libopencv-features2d2.4
      578	python-chardet
      576	libsigc++-dev
@@ -279,7 +279,7 @@ Filesystem                Size  Used Avail Use% Mounted on
      498	fontconfig
      492	x11-common
      489	libtiff4
-     483	libswscale-dev
+     485	libswscale-dev
      480	libxslt1.1
      479	ncurses-bin
      476	x11proto-input-dev
@@ -289,16 +289,16 @@ Filesystem                Size  Used Avail Use% Mounted on
      455	lsof
      454	libilmbase6
      445	libopencv-flann2.4
+     444	plymouth
      443	po-debconf
-     443	plymouth
      441	consolekit
+     436	gpgv
      434	base-files
-     431	gpgv
-     427	libavutil-dev
-     421	libisc92
+     429	libavutil-dev
+     422	libisc92
      420	python-serial
+     416	python-openssl
      410	zlib1g-dev
-     409	python-openssl
      405	mount
      404	ca-certificates
      402	e2fslibs
@@ -317,7 +317,7 @@ Filesystem                Size  Used Avail Use% Mounted on
      373	libexpat1
      372	accountsservice
      369	xtrans-dev
-     368	curl
+     369	curl
      363	libflac8
      363	initramfs-tools
      361	info
@@ -330,9 +330,9 @@ Filesystem                Size  Used Avail Use% Mounted on
      348	libjasper1
      348	libgdk-pixbuf2.0-dev
      346	ncurses-base
-     345	libc-dev-bin
+     346	libc-dev-bin
+     345	libavutil51
      342	libgettextpo0
-     342	libavutil51
      338	libcroco3
      336	apt-xapian-index
      335	libopencv-video-dev
@@ -365,8 +365,8 @@ Filesystem                Size  Used Avail Use% Mounted on
      292	libgeoip1
      291	libopencv-highgui2.4
      284	sed
+     283	libhcrypto4-heimdal
      282	python3
-     282	libhcrypto4-heimdal
      280	libncurses5
      280	libdc1394-22
      279	libtinfo-dev
@@ -415,9 +415,9 @@ Filesystem                Size  Used Avail Use% Mounted on
      222	libvorbis0a
      222	libopencv-video2.4
      222	libice-dev
+     221	libsasl2-modules
      220	pppconfig
      220	mlocate
-     220	libsasl2-modules
      220	libdbus-glib-1-2
      219	initscripts
      218	libportaudio2
@@ -428,9 +428,9 @@ Filesystem                Size  Used Avail Use% Mounted on
      215	ltrace
      214	libatk1.0-0
      212	libasan0
+     210	nginx-common
      210	libpam-modules-bin
      209	python-wicd
-     209	nginx-common
      208	libraw1394-dev
      206	gcc-4.8-base
      205	python-keyring
@@ -443,11 +443,11 @@ Filesystem                Size  Used Avail Use% Mounted on
      195	dosfstools
      193	wicd-curses
      193	libcloog-isl4
+     192	libdrm-intel1
      190	libsasl2-2
      189	multiarch-support
      189	libselinux1
      188	xml-core
-     188	libdrm-intel1
      188	bsdutils
      187	parted
      187	grub2-common
@@ -462,29 +462,29 @@ Filesystem                Size  Used Avail Use% Mounted on
      178	libpcrecpp0
      178	liblzo2-2
      177	python-requests
+     177	libxml2-utils
      176	python-httplib2
-     176	libxml2-utils
      175	at
      174	apt-transport-https
      172	libelfg0
      172	dmsetup
      171	python-problem-report
      168	python-wadllib
+     168	bind9-host
+     167	python3-problem-report
      167	libv4l-0
-     167	bind9-host
-     166	python3-problem-report
      165	zlib1g
      165	python-minimal
      165	libedit2
      164	base-passwd
      157	python-urllib3
      157	libnl-3-200
-     156	update-manager-core
      156	telnet
      156	libroken18-heimdal
      156	libboost-iostreams1.49.0
      155	dmidecode
-     153	libpolkit-gobject-1-0
+     154	libpolkit-gobject-1-0
+     152	update-manager-core
      152	logrotate
      152	eject
      152	acpid
@@ -549,11 +549,11 @@ Filesystem                Size  Used Avail Use% Mounted on
      115	libusb-1.0-0
      113	sgml-base
      113	python-gnupginterface
+     113	lsb-release
      113	bzip2
      112	libudev1
      112	libid3tag0
      112	libbz2-1.0
-     111	lsb-release
      110	x11proto-randr-dev
      110	sensible-utils
      110	libpci3
@@ -620,11 +620,11 @@ Filesystem                Size  Used Avail Use% Mounted on
       81	plymouth-theme-ubuntu-text
       81	libsm6
       80	x11proto-composite-dev
+      80	libpolkit-agent-1-0
       80	libalgorithm-merge-perl
       80	esound-common
       79	whiptail
       79	libxcb-shm0-dev
-      79	libpolkit-agent-1-0
       79	libpciaccess0
       79	libdatrie1
       78	libxcursor1

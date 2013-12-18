@@ -5,10 +5,10 @@ We maintain lists of the packages installed on each robot as text files in this 
 ## Details
 
 * [darwin1](robot-details/darwin1.txt) TODO
-* [darwin2](robot-details/darwin2.txt) TODO
+* [darwin2](robot-details/darwin2.txt) 
 * [darwin3](robot-details/darwin3.txt) TODO
-* [darwin4](robot-details/darwin4.txt) TODO
-* [darwin5](robot-details/darwin5.txt) TODO
+* [darwin4](robot-details/darwin4.txt) 
+* [darwin5](robot-details/darwin5.txt) 
 * [darwin6](robot-details/darwin6.txt)
 * [darwin7](robot-details/darwin7.txt) (has a minimal set of packages that may be used for comparison with other bots)
 

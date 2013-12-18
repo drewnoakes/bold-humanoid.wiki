@@ -25,6 +25,10 @@ In order to have your commits be correctly attributed:
     git config --global user.name "Your name"
     git config --global user.email "your@email.com"
 
+Set up git to always rebase when pulling:
+
+    git config --global branch.autosetuprebase always
+
 If you want coloured output from Git in your console:
 
     git config --global color.ui auto

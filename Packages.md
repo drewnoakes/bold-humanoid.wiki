@@ -1,6 +1,6 @@
 # Packages
 
-We mainhtain lists of the packages installed on each robot as text files in this repository.
+We maintain lists of the packages installed on each robot as text files in this repository.
 
 ## Required packages
 

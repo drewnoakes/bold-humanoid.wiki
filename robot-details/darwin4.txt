@@ -1,475 +1,503 @@
-Packages as of Wed Dec 18 12:20:46 GMT 2013 on darwin4
+Packages as of Wed Dec 18 13:22:06 GMT 2013 on darwin4
 
 Filesystem                Size  Used Avail Use% Mounted on
-/dev/mapper/darwin4-root  2.5G  1.3G  1.2G  53% /
+/dev/mapper/darwin4-root  2.5G  1.6G  730M  70% /
 
 123M	/home/darwin
 123M	/home
 
+  102891	linux-image-extra-3.11.0-14-generic
    94168	linux-image-extra-3.8.0-23-generic
-   58690	linux-headers-3.8.0-23
-   40731	linux-firmware
-   35303	libpython3.3-dev
+   60733	linux-headers-3.11.0-14
+   47622	linux-firmware
+   34751	libpython3.3-dev
+   29640	linux-image-3.11.0-14-generic
+   28689	libc6-dbg
    25805	linux-image-3.8.0-23-generic
-   22376	vim-runtime
+   25180	vim-runtime
+   22294	python3-scipy
    20639	libc6-dev
-   19893	python3-scipy
-   14992	iso-codes
+   14917	iso-codes
    14082	perl-modules
-   11529	linux-headers-3.8.0-23-generic
-   11357	perl
-    9220	libc6
+   12311	linux-headers-3.11.0-14-generic
+   11345	perl
+   10792	binutils
+    9233	libc6
     9012	locales
-    8804	libpython3.3-stdlib
-    8161	liblapack3
+    8851	libpython3.3-stdlib
+    8267	libpython2.7-stdlib
     7914	python3-numpy
-    7908	libpython2.7-stdlib
-    7264	binutils
-    6502	dpkg
-    6031	python-twisted-core
+    7887	liblapack3
+    6559	dpkg
+    6057	python-twisted-core
     5988	coreutils
-    5865	gdb
-    5508	grub-common
-    4698	geoip-database
-    4689	perl-base
-    4647	aptitude
-    4225	libxapian22
-    4185	libglib2.0-0
-    4136	aptitude-common
-    3684	libpython3.3
+    5516	grub-common
+    5381	gdb
+    5092	udev
+    4693	perl-base
+    4483	aptitude
+    4399	libxapian22
+    4345	libglib2.0-0
+    4176	aptitude-common
+    3852	libpython3.3
+    3761	python3.3-minimal
+    3718	libeigen3-dev
+    3620	geoip-database
+    3363	linux-libc-dev
+    3341	apt
     3308	gettext
-    3307	libc-bin
-    3298	libeigen3-dev
-    3282	linux-libc-dev
-    3282	apt
-    3265	python3.3-minimal
-    3087	libpython2.7
+    3294	libc-bin
+    3283	libpython2.7
+    3211	python2.7-minimal
     3018	xkb-data
-    2859	libpython3.3-minimal
-    2819	libsvn1
-    2754	python2.7-minimal
-    2735	groff-base
-    2731	libapt-pkg4.12
-    2686	libssl1.0.0
-    2568	command-not-found-data
-    2552	shared-mime-info
-    2541	openssh-client
-    2484	libpython2.7-minimal
+    2945	libpython3.3-minimal
+    2883	fonts-dejavu-core
+    2824	libsvn1
+    2771	libapt-pkg4.12
+    2742	groff-base
+    2694	libssl1.0.0
+    2633	python-urwid
+    2592	command-not-found-data
+    2564	shared-mime-info
+    2492	libpython2.7-minimal
     2479	grub-pc-bin
+    2468	memtest86+
     2432	libmagic1
-    2404	memtest86+
+    2368	e2fsprogs
+    2352	openssh-client
     2352	lynx-cur
-    2333	e2fsprogs
-    2197	passwd
-    2193	language-selector-common
+    2252	language-selector-common
+    2250	passwd
     2169	keyboard-configuration
-    2156	w3m
-    2117	ncurses-term
-    2056	alsa-utils
-    2051	update-notifier-common
-    1937	isc-dhcp-client
-    1907	vim
-    1879	isc-dhcp-common
-    1855	busybox-static
-    1817	libdns95
-    1763	manpages-dev
-    1736	libxml2
-    1709	tzdata
-    1708	man-db
-    1676	gnupg
+    2164	w3m
+    2146	ncurses-term
+    2086	update-notifier-common
+    2048	alsa-utils
+    2036	vim
+    1998	libdns99
+    1938	isc-dhcp-client
+    1880	man-db
+    1880	isc-dhcp-common
+    1872	espeak-data
+    1860	gawk
+    1859	busybox-static
+    1855	wpasupplicant
+    1834	manpages-dev
+    1769	tzdata
+    1748	libxml2
+    1680	gnupg
     1653	wicd-daemon
-    1612	libdb5.1
-    1574	libx11-data
-    1561	dpkg-dev
-    1553	util-linux
+    1631	dpkg-dev
+    1603	libdb5.1
+    1580	libx11-data
+    1576	upstart
+    1545	util-linux
     1536	libvorbisenc2
     1531	console-setup
-    1524	krb5-locales
-    1523	ntfs-3g
-    1505	espeak-data
+    1521	ntfs-3g
+    1520	krb5-locales
+    1495	libx11-6
     1495	libsamplerate0
-    1489	libx11-6
-    1466	python-crypto
-    1440	libdpkg-perl
-    1439	wpasupplicant
+    1457	python-crypto
+    1444	libdpkg-perl
     1388	bash
-    1376	libasound2
-    1352	python-urwid
-    1302	upstart
-    1285	lvm2
+    1336	lvm2
+    1310	iptables
+    1291	python-xapian
     1260	sudo
-    1257	python-xapian
+    1244	apport
     1239	libslang2
-    1231	iptables
-    1190	rsyslog
-    1168	login
-    1166	libjpeg-turbo8-dev
+    1201	libjpeg-turbo8-dev
+    1194	rsyslog
+    1179	libasound2
+    1176	login
     1153	libstdc++6
-    1140	apport
-    1138	libunistring0
-    1111	apparmor
+    1134	libunistring0
+    1132	libglib2.0-data
+    1127	iproute2
+    1125	apparmor
+    1100	libgnutls26
     1100	debconf-i18n
-    1092	libgnutls26
-    1077	iproute
-    1073	libgfortran3
-    1052	libcwidget3
-    1040	libglib2.0-data
+    1088	libcwidget3
+    1077	libgfortran3
+    1041	pciutils
     1014	landscape-common
-    1004	subversion
-     992	dbus
-     990	pciutils
-     984	debhelper
-     956	udev
-     954	libkrb5-3
+    1012	subversion
+    1006	dbus
+     992	debhelper
+     958	libkrb5-3
      952	kbd
-     912	tcpdump
+     929	tcpdump
+     927	nginx-full
+     924	systemd-services
+     909	manpages
      895	openssl
-     885	screen
-     880	nginx-full
-     875	libpulse0
+     894	libpulse0
+     876	screen
      871	ppp
      871	bash-completion
-     853	python-gobject-2
-     853	manpages
-     840	libncurses5-dev
-     828	openssh-server
-     828	libsqlite3-0
-     827	libfreetype6
+     861	python-gobject-2
+     855	libncurses5-dev
+     851	libfreetype6
+     836	vim-tiny
+     813	libsqlite3-0
+     794	lshw
      793	libasn1-8-heimdal
-     780	vim-tiny
-     754	python-gi
-     752	libpam-modules
+     777	openssh-server
+     757	python-gi
+     753	libpam-modules
      725	libumfpack5.4.0
-     724	tar
+     719	libgcr-base-3-1
+     715	libapt-inst1.5
      714	ufw
-     710	libapt-inst1.5
-     691	usbutils
-     684	findutils
-     683	python-zope.interface
-     672	python-apt
-     670	lshw
-     669	python3-gi
+     704	tar
+     697	usbutils
+     688	python-zope.interface
+     671	python
+     670	python3-gi
      668	net-tools
-     666	python
-     662	python3-distupgrade
+     668	grep
+     668	findutils
+     644	libexpat1-dev
+     644	apt-utils
      644	adduser
-     641	libexpat1-dev
-     640	wget
-     628	python2.7
-     628	grep
-     624	libgd2-noxpm
+     636	wget
+     636	python-apt
+     631	python3-distupgrade
+     631	libvpx1
      620	rsync
      619	libkrb5-26-heimdal
-     616	python3-apt
      613	debconf
-     607	libgcrypt11
+     611	libgcrypt11
+     609	python3-apt
+     605	gir1.2-glib-2.0
      600	nano
-     598	gir1.2-glib-2.0
-     596	apt-utils
+     582	byobu
      578	python-chardet
      576	libsigc++-dev
      576	libblas3
-     570	procps
-     566	libcurl3
-     556	libsndfile1
-     556	libjack-jackd2-0
-     553	libparted0debian1
-     546	libcurl3-gnutls
-     545	grub-pc
-     543	byobu
-     532	libgmp10
-     532	bsdmainutils
-     517	python-apport
+     572	libgmp10
+     571	procps
+     564	libtiff5
+     558	libjack-jackd2-0
+     552	libparted0debian1
+     552	grub-pc
+     548	libsndfile1
+     536	tmux
+     534	libcurl3
+     533	bsdmainutils
+     527	python-apport
+     518	libcurl3-gnutls
      517	libquadmath0
      515	libgettextpo-dev
-     513	tmux
-     504	python3-apport
-     504	libldap-2.4-2
+     514	python3-apport
+     509	libldap-2.4-2
      502	alsa-base
-     480	libxslt1.1
-     479	ncurses-bin
+     497	ncurses-bin
+     488	libfontconfig1
+     484	libxslt1.1
      472	libpcre3
+     459	libgd3
      455	lsof
-     444	plymouth
+     447	libisc95
      443	po-debconf
-     441	consolekit
+     439	plymouth
      436	gpgv
      434	base-files
-     422	libisc92
+     429	libtinfo5
      420	python-serial
-     416	python-openssl
-     405	mount
-     404	ca-certificates
-     402	e2fslibs
+     420	accountsservice
+     417	python-openssl
+     410	info
+     409	mount
+     408	e2fslibs
      400	python-dbus
-     396	libtinfo5
+     397	libdbus-1-3
+     397	ca-certificates
      396	diffutils
-     395	klibc-utils
-     390	libjs-jquery
-     390	libdbus-1-3
+     393	klibc-utils
      384	xz-utils
      384	policykit-1
-     378	python-simplejson
+     381	libgck-1-0
+     378	python3-dbus
      378	busybox-initramfs
-     373	python3-dbus
+     374	libncursesw5
      373	libexpat1
-     372	accountsservice
-     369	curl
-     363	libflac8
-     363	initramfs-tools
-     361	info
-     357	libidn11
+     364	ncurses-base
+     364	initramfs-tools
+     362	libidn11
+     356	libhx509-5-heimdal
      355	libept1.4.12
      353	libreadline6
-     352	libhx509-5-heimdal
-     350	libncursesw5
-     349	dnsutils
-     346	ncurses-base
-     346	libc-dev-bin
+     351	dnsutils
+     350	libjpeg-turbo8
+     349	libc-dev-bin
+     348	fontconfig-config
      342	libgettextpo0
+     341	libaccountsservice0
+     338	python2.7
      338	libcroco3
+     336	libasound2-data
      336	apt-xapian-index
-     333	libjpeg-turbo8
+     334	fakeroot
      332	gettext-base
-     324	libgssapi-krb5-2
-     323	libaccountsservice0
+     327	strace
+     325	libgssapi-krb5-2
+     323	libreadline5
+     323	libespeak1
      320	liblzma5
-     320	cpio
-     319	libreadline5
-     315	libfuse2
-     314	libevent-2.0-5
+     318	libevent-2.0-5
+     316	libdevmapper1.02.1
+     316	ethtool
+     315	vim-common
+     313	libsepol1
      312	wireless-tools
-     312	make
+     312	ubuntu-release-upgrader-core
+     312	cpio
      310	libgssapi3-heimdal
-     309	libsepol1
-     305	libdevmapper1.02.1
-     304	ubuntu-release-upgrader-core
-     304	libpng12-0
-     303	libespeak1
-     301	libplymouth2
-     301	fakeroot
-     298	ethtool
-     296	vim-common
+     308	make
+     304	sed
+     304	python-keyring
+     303	dh-python
+     300	libpng12-0
+     299	libpcap0.8
+     299	curl
+     297	libplymouth2
      296	libpam-runtime
-     295	libpcap0.8
+     294	libtinfo-dev
+     294	libaudiofile1
      294	cron
-     293	strace
-     292	libgeoip1
-     284	sed
-     283	libhcrypto4-heimdal
-     282	python3
-     280	libncurses5
-     279	libtinfo-dev
+     292	libncurses5
+     287	libjs-jquery
+     287	libhcrypto4-heimdal
+     287	libfuse2
+     285	python3.3
+     279	libgeoip1
      278	python-launchpadlib
      278	less
-     276	python3.3
-     274	libapr1
+     276	libgc1c2
+     274	libgnutls-openssl27
+     273	debianutils
      272	python-debian
-     272	libgc1c3
      272	hdparm
      270	libgirepository-1.0-1
      261	libustr-1.0-1
-     259	bc
+     256	python-simplejson
      256	libsemanage1
-     252	libblkid1
-     251	html2text
-     249	python-lazr.restfulclient
+     253	libblkid1
+     253	install-info
+     251	python-lazr.restfulclient
+     250	libapr1
+     248	mountall
      248	libtimedate-perl
      248	libmount1
-     246	sysvinit-utils
+     247	libaprutil1
      246	libneon27-gnutls
+     246	libflac8
      241	resolvconf
      240	tasksel
-     239	libk5crypto3
-     238	libaudiofile1
-     237	mountall
+     239	python3-update-manager
      236	ntpdate
-     234	python3-update-manager
+     236	libk5crypto3
      232	unattended-upgrades
-     232	sysv-rc
+     232	sysvinit-utils
      232	libparse-debianchangelog-perl
-     232	debianutils
-     230	ucf
-     230	libaprutil1
-     229	gzip
+     231	gzip
+     230	espeak
+     229	ucf
      228	libwind0-heimdal
-     226	espeak
-     225	patch
+     226	patch
+     224	bc
+     223	libedit2
      222	libvorbis0a
      221	libsasl2-modules
+     220	sysv-rc
      220	pppconfig
      220	mlocate
      220	libdbus-glib-1-2
-     219	initscripts
+     220	ifupdown
      218	libportaudio2
      218	libpam0g
-     217	install-info
+     218	initscripts
      216	python-apt-common
      216	psmisc
      215	ltrace
-     210	nginx-common
+     211	nginx-common
+     210	python-wicd
      210	libpam-modules-bin
-     209	python-wicd
-     206	gcc-4.8-base
-     205	python-keyring
-     205	ifupdown
-     203	gcc-4.7-base
+     208	gcc-4.8-base
+     204	gcc-4.7-base
      203	dash
+     199	dosfstools
+     198	grub2-common
      198	gcc-4.6-base
      196	kmod
-     195	dosfstools
      193	wicd-curses
-     192	libdrm-intel1
-     190	libsasl2-2
-     189	multiarch-support
+     193	multiarch-support
+     193	libapparmor-perl
+     192	python-requests
      189	libselinux1
      188	xml-core
+     188	libdrm-intel1
      188	bsdutils
-     187	parted
-     187	grub2-common
+     187	libxcb1
      186	mawk
-     186	libxcb1
      184	software-properties-common
-     181	insserv
-     180	libnewt0.52
-     180	libelf1
-     178	python-pkg-resources
-     177	python-requests
+     184	libnewt0.52
+     184	libgcr-3-common
+     182	parted
+     182	insserv
+     182	apt-transport-https
+     180	python-urllib3
+     179	python-pkg-resources
+     178	dmsetup
      176	python-httplib2
      175	at
-     174	apt-transport-https
-     172	dmsetup
-     171	python-problem-report
-     168	python-wadllib
-     168	bind9-host
-     167	python3-problem-report
-     165	zlib1g
-     165	python-minimal
-     165	libedit2
+     174	python-problem-report
+     172	libp11-kit0
+     170	zlib1g
+     170	python3-problem-report
+     169	bind9-host
+     168	libelf1
+     167	python-wadllib
+     167	python-minimal
+     167	acpid
+     165	libsasl2-2
      164	base-passwd
-     157	python-urllib3
+     162	apparmor-easyprof
+     158	libboost-iostreams1.53.0
      157	libnl-3-200
+     156	update-manager-core
      156	telnet
      156	libroken18-heimdal
-     156	libboost-iostreams1.49.0
      155	dmidecode
      154	libpolkit-gobject-1-0
-     152	update-manager-core
      152	logrotate
      152	eject
-     152	acpid
+     151	iputils-ping
      150	libgcc1
-     147	libisccfg90
+     150	fuse
+     148	libisccfg90
      146	libnih1
-     144	libserf1
+     144	libbsd0
+     143	mime-support
      143	madplay
+     142	os-prober
      142	librtmp0
      142	libpolkit-backend-1-0
      142	libaudit1
-     142	fuse
      141	ftp
-     140	libbsd0
+     140	libserf1
      140	intltool-debian
-     139	iputils-ping
+     139	python3-minimal
      138	libmad0
      136	tasksel-data
      136	libalgorithm-diff-perl
+     135	libtasn1-3
      135	libkmod2
      135	libfribidi0
-     134	os-prober
-     134	libxext6
-     134	libtasn1-3
-     133	mime-support
+     133	python3-software-properties
      133	libklibc
      132	uuid-runtime
      132	pppoeconf
+     131	libusb-1.0-0
      130	popularity-contest
-     128	python-newt
+     129	python-newt
+     128	pkg-config
      128	libpopt0
-     126	makedev
+     127	libapparmor1
      126	libprocps0
+     126	liblwres90
      125	python-lazr.uri
-     125	liblwres90
+     125	makedev
+     124	lsb-release
      124	libheimbase1-heimdal
      123	ureadahead
-     120	python3-software-properties
+     123	libatm1
+     121	libudev1
+     120	mtr-tiny
+     120	libxext6
      120	libwrap0
+     119	initramfs-tools-bin
      118	time
-     118	libp11-kit0
-     118	initramfs-tools-bin
+     118	libpam-systemd
      117	ed
-     115	libusb-1.0-0
+     116	libxpm4
+     116	irqbalance
+     114	libdrm-radeon1
      113	sgml-base
      113	python-gnupginterface
-     113	lsb-release
      113	bzip2
-     112	libudev1
      112	libid3tag0
      112	libbz2-1.0
+     110	whoopsie
      110	sensible-utils
      110	libpci3
-     110	irqbalance
-     109	whoopsie
-     109	libkrb5support0
+     110	libkrb5support0
+     109	libss2
      108	netcat-openbsd
-     108	mtr-tiny
      107	readline-common
-     107	libss2
      106	libuuid1
-     106	libdrm-radeon1
      105	libgdbm3
      104	libdrm2
      104	libclass-accessor-perl
+     102	libbind9-90
      101	python-twisted-bin
-     101	libbind9-90
      100	libmail-sendmail-perl
-      99	libcomerr2
+     100	libcomerr2
+     100	iputils-tracepath
+      99	python3-decorator
+      99	python3
+      99	libsystemd-login0
       96	linux-sound-base
-      96	libgpg-error0
       96	libgomp1
       95	tcpd
       95	crda
+      93	libxtables10
       93	libheimntlm0-heimdal
       93	file
       92	libsigc++0c2
-      92	iputils-tracepath
+      91	ssh-import-id
       91	python-oauth
       91	liblocale-gettext-perl
-      90	ssh-import-id
-      89	nginx
+      91	libjbig0
+      90	nginx
       89	libpcsclite1
       89	libiw30
+      88	libgpg-error0
       87	libpipeline1
+      86	libnuma1
+      86	libisccc90
       86	libfile-fcntllock-perl
+      86	libdevmapper-event1.02.1
       86	libalgorithm-diff-xs-perl
       85	libtext-iconv-perl
-      85	libnuma1
-      85	libisccc90
+      85	dh-apparmor
       84	libsys-hostname-long-perl
-      84	libdevmapper-event1.02.1
-      84	hostname
       83	libsigc++-2.0-0c2a
+      82	systemd-shim
+      82	plymouth-theme-ubuntu-text
+      82	lsb-base
       81	xauth
-      81	plymouth-theme-ubuntu-text
+      81	libjson-c2
+      81	hostname
+      80	whiptail
       80	libpolkit-agent-1-0
+      80	libpciaccess0
       80	libalgorithm-merge-perl
-      80	esound-common
-      79	whiptail
-      79	libpciaccess0
+      79	esound-common
       78	libgpm2
       78	installation-report
-      78	dh-apparmor
       77	python-gdbm
-      76	lsb-base
-      76	libjson0
-      75	python-pam
+      77	libsasl2-modules-db
+      75	python-secretstorage
       75	libtext-charwidth-perl
       75	libacl1
       75	apport-symptoms
       74	libswitch-perl
+      73	libusb-0.1-4
       73	libamd2.2.0
-      72	python3-minimal
-      72	libusb-0.1-4
+      72	libogg0
       72	libio-string-perl
       72	libesd0
       71	libsub-name-perl
@@ -477,55 +505,60 @@ Filesystem                Size  Used Avail Use% Mounted on
       70	libxdmcp6
       70	liblockfile-bin
       69	libasprintf-dev
-      68	netbase
       68	lockfile-progs
       68	libtext-wrapi18n-perl
-      68	libpam-ck-connector
-      68	libogg0
+      67	python-pam
       67	friendly-recovery
+      66	ttf-dejavu-core
       66	libnl-genl-3-200
+      65	netbase
       65	libnih-dbus1
       65	libffi6
       65	libasprintf0c2
       64	libxmuu1
+      64	libpython3-dev
       63	rfkill
       63	python-dbus-dev
       61	python3-commandnotfound
       61	powermgmt-base
       60	watershed
+      60	libnfnetlink0
+      59	ubuntu-standard
+      59	ubuntu-minimal
       59	fonts-ubuntu-font-family-console
-      58	ubuntu-standard
-      58	ubuntu-minimal
       58	libasyncns0
+      57	libsystemd-daemon0
       57	libsonic0
       57	libpython-stdlib
-      57	libpython3-dev
+      56	python-six
+      56	libsigsegv2
       56	libsemanage-common
-      56	libnfnetlink0
       56	liblockfile1
       56	libcap2
       56	laptop-detect
       55	libck-connector0
       55	libattr1
-      54	python-six
-      54	libxau6
       53	libclass-isa-perl
+      53	libcap-ng0
       52	wireless-regdb
+      52	python3-six
+      52	libpython3-stdlib
       52	command-not-found
       51	libkeyutils1
-      50	libcap-ng0
+      47	libwhoopsie0
       47	grub-gfxpayload-lists
       46	ubuntu-keyring
-      46	libwhoopsie0
-      44	libpython3-stdlib
+      46	libxau6
       42	lynx
       42	libaudit-common
-      39	python-gobject
+      40	python-gobject
+      40	iproute
       33	linux-image-generic-pae
       33	linux-image-generic
       33	linux-headers-generic
       33	linux-generic-pae
       33	linux-generic
       31	module-init-tools
+      29	libjson0
       26	libjpeg8-dev
       26	libjpeg8

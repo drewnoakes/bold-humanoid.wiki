@@ -1,10 +1,10 @@
-Packages as of Wed Dec 18 13:52:00 GMT 2013 on darwin2
+Packages as of Wed Dec 18 14:06:26 GMT 2013 on darwin2
 
 Filesystem                Size  Used Avail Use% Mounted on
 /dev/mapper/darwin2-root  2.5G  1.3G  1.1G  54% /
 
-60M	/home/darwin
-60M	/home
+65M	/home/darwin
+65M	/home
 
   102891	linux-image-extra-3.11.0-14-generic
    60733	linux-headers-3.11.0-14
@@ -62,6 +62,7 @@ Filesystem                Size  Used Avail Use% Mounted on
     2250	passwd
     2169	keyboard-configuration
     2164	w3m
+    2159	libopencv-core2.4
     2146	ncurses-term
     2086	update-notifier-common
     2048	alsa-utils
@@ -243,6 +244,7 @@ Filesystem                Size  Used Avail Use% Mounted on
      304	sed
      304	python-keyring
      303	dh-python
+     302	libtbb2
      300	libpng12-0
      299	libpcap0.8
      299	curl

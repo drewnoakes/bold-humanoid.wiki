@@ -1,6 +1,8 @@
 # Build Tools & Compilation
 
-Your build environment should ideally be a 32-bit Ubuntu system running 13.04. You may find it easiest to run a virtual machine such as VirtualBox, especially if on a 64 bit platform. See below for notes about cross-compiling.
+Your build environment should ideally be a 32-bit Ubuntu system running 13.10. You may find it easiest to run a virtual machine such as VirtualBox, especially if on a 64 bit platform. See below for notes about cross-compiling.
+
+The notes in this document refer to your build environment. For information about configuring a robot's environment, see the [robot packages](Packages) page.
 
 ## Dependencies
 

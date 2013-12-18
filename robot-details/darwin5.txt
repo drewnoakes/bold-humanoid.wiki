@@ -1,12 +1,11 @@
-Packages as of Wed Dec 18 14:11:48 GMT 2013 on darwin5
+Packages as of Wed Dec 18 14:13:42 GMT 2013 on darwin5
 
 Filesystem                Size  Used Avail Use% Mounted on
 /dev/mapper/darwin5-root  2.5G  1.3G  1.2G  53% /
 
 32M	/home/darwin
-720K	/home/drew
 36K	/home/sander
-33M	/home
+32M	/home
 
   102891	linux-image-extra-3.11.0-14-generic
    60733	linux-headers-3.11.0-14

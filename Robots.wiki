@@ -32,6 +32,8 @@
 * Right shoulder roll servo has a position at which it may become stuck
 
 === Oberon
+* OS in the middle of being re-installed
+* Missing camera cable (swapped for damaged)
 
 === Bors
 

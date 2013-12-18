@@ -1,26 +1,20 @@
-Packages as of Wed Dec 18 13:27:39 GMT 2013 on darwin2
+Packages as of Wed Dec 18 13:38:33 GMT 2013 on darwin2
 
 Filesystem                Size  Used Avail Use% Mounted on
-/dev/mapper/darwin2-root  2.5G  1.5G  857M  64% /
+/dev/mapper/darwin2-root  2.5G  1.3G  1.1G  54% /
 
 60M	/home/darwin
 60M	/home
 
   102891	linux-image-extra-3.11.0-14-generic
-   94183	linux-image-extra-3.8.0-25-generic
    60733	linux-headers-3.11.0-14
    47622	linux-firmware
    40948	valgrind
    29640	linux-image-3.11.0-14-generic
    28689	libc6-dbg
-   25817	linux-image-3.8.0-25-generic
    25180	vim-runtime
-   22294	python3-scipy
-   20639	libc6-dev
    14917	iso-codes
-   14577	gcc-4.8
    14082	perl-modules
-   13438	cpp-4.8
    12311	linux-headers-3.11.0-14-generic
    11345	perl
    10792	binutils
@@ -29,14 +23,11 @@ Filesystem                Size  Used Avail Use% Mounted on
     8851	libpython3.3-stdlib
     8512	python-bzrlib
     8267	libpython2.7-stdlib
-    7914	python3-numpy
-    7887	liblapack3
     6559	dpkg
     6057	python-twisted-core
     5988	coreutils
     5516	grub-common
     5381	gdb
-    5128	libgcc-4.8-dev
     5092	udev
     4693	perl-base
     4483	aptitude
@@ -45,8 +36,6 @@ Filesystem                Size  Used Avail Use% Mounted on
     4176	aptitude-common
     3852	libpython3.3
     3761	python3.3-minimal
-    3718	libeigen3-dev
-    3363	linux-libc-dev
     3341	apt
     3308	gettext
     3294	libc-bin
@@ -106,11 +95,9 @@ Filesystem                Size  Used Avail Use% Mounted on
     1336	lvm2
     1310	iptables
     1291	python-xapian
-    1287	libisl10
     1260	sudo
     1244	apport
     1239	libslang2
-    1201	libjpeg-turbo8-dev
     1194	rsyslog
     1179	libasound2
     1176	login
@@ -122,7 +109,6 @@ Filesystem                Size  Used Avail Use% Mounted on
     1100	libgnutls26
     1100	debconf-i18n
     1088	libcwidget3
-    1077	libgfortran3
     1041	pciutils
     1014	landscape-common
     1006	dbus
@@ -139,17 +125,14 @@ Filesystem                Size  Used Avail Use% Mounted on
      871	ppp
      871	bash-completion
      861	python-gobject-2
-     855	libncurses5-dev
      851	libfreetype6
      836	vim-tiny
      813	libsqlite3-0
      794	lshw
      793	libasn1-8-heimdal
      777	openssh-server
-     760	libmpfr4
      757	python-gi
      753	libpam-modules
-     725	libumfpack5.4.0
      719	libgcr-base-3-1
      715	libapt-inst1.5
      714	ufw
@@ -176,7 +159,6 @@ Filesystem                Size  Used Avail Use% Mounted on
      600	nano
      582	byobu
      578	python-chardet
-     576	libblas3
      572	libgmp10
      571	procps
      564	libtiff5
@@ -190,11 +172,9 @@ Filesystem                Size  Used Avail Use% Mounted on
      533	bsdmainutils
      527	python-apport
      518	libcurl3-gnutls
-     517	libquadmath0
      515	libgettextpo-dev
      514	python3-apport
      509	libldap-2.4-2
-     507	libespeak-dev
      502	alsa-base
      497	ncurses-bin
      488	libfontconfig1
@@ -235,7 +215,6 @@ Filesystem                Size  Used Avail Use% Mounted on
      353	libreadline6
      351	dnsutils
      350	libjpeg-turbo8
-     349	libc-dev-bin
      348	fontconfig-config
      342	libgettextpo0
      341	libaccountsservice0
@@ -268,7 +247,6 @@ Filesystem                Size  Used Avail Use% Mounted on
      299	curl
      297	libplymouth2
      296	libpam-runtime
-     294	libtinfo-dev
      294	libaudiofile1
      294	cron
      292	libncurses5
@@ -323,7 +301,6 @@ Filesystem                Size  Used Avail Use% Mounted on
      216	python-apt-common
      216	psmisc
      215	ltrace
-     212	libasan0
      211	nginx-common
      210	python-wicd
      210	libpam-modules-bin
@@ -334,7 +311,6 @@ Filesystem                Size  Used Avail Use% Mounted on
      196	kmod
      193	wicd-curses
      193	multiarch-support
-     193	libcloog-isl4
      193	libapparmor-perl
      192	python-requests
      189	libselinux1
@@ -379,7 +355,6 @@ Filesystem                Size  Used Avail Use% Mounted on
      150	libgcc1
      150	fuse
      148	libisccfg90
-     147	libitm1
      146	libnih1
      144	libbsd0
      143	mime-support
@@ -399,7 +374,6 @@ Filesystem                Size  Used Avail Use% Mounted on
      135	libkmod2
      135	libfribidi0
      133	python3-software-properties
-     133	libmpc3
      133	libklibc
      132	uuid-runtime
      132	pppoeconf
@@ -433,7 +407,6 @@ Filesystem                Size  Used Avail Use% Mounted on
      113	bzip2
      112	libid3tag0
      112	libbz2-1.0
-     110	whoopsie
      110	sensible-utils
      110	libpci3
      110	libkrb5support0
@@ -451,7 +424,6 @@ Filesystem                Size  Used Avail Use% Mounted on
      100	libmail-sendmail-perl
      100	libcomerr2
      100	iputils-tracepath
-      99	python3-decorator
       99	python3
       99	libsystemd-login0
       96	linux-sound-base
@@ -500,7 +472,6 @@ Filesystem                Size  Used Avail Use% Mounted on
       75	apport-symptoms
       74	libswitch-perl
       73	libusb-0.1-4
-      73	libamd2.2.0
       72	libogg0
       72	libio-string-perl
       72	libesd0
@@ -543,13 +514,10 @@ Filesystem                Size  Used Avail Use% Mounted on
       55	libattr1
       53	libclass-isa-perl
       53	libcap-ng0
-      53	libatomic1
       52	wireless-regdb
-      52	python3-six
       52	libpython3-stdlib
       52	command-not-found
       51	libkeyutils1
-      47	libwhoopsie0
       47	grub-gfxpayload-lists
       46	ubuntu-keyring
       46	libxau6
@@ -564,5 +532,4 @@ Filesystem                Size  Used Avail Use% Mounted on
       33	linux-generic
       31	module-init-tools
       29	libjson0
-      26	libjpeg8-dev
       26	libjpeg8

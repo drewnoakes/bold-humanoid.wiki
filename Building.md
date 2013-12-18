@@ -8,38 +8,15 @@ The notes in this document refer to your build environment. For information abou
 
 You will need the following packages in order to compile:
 
-    sudo apt-get install cmake cmake-curses-gui gdb valgrind libeigen3-dev libopencv-dev\
+    sudo apt-get install build-essential cmake cmake-curses-gui gdb valgrind libeigen3-dev libopencv-dev\
     libsigc++-2.0-dev libssl-dev swig git gitk libpython3-dev python3-scipy libespeak-dev\
     mbrola mbrola-en1
 
 Please update this list if you discover more.
 
+We use g++ 4.8.1. You can verify this version is installed via: `g++ --version`
+
 If you wish to build the `action_editor` tool on the robot, you will also need the package `libncurses-dev`.
-
-## Install g++ 4.8
-
-Check your version of g++
-
-    g++ --version
-
-It should display version 4.8. If not, install via:
-
-    sudo add-apt-repository ppa:ubuntu-toolchain-r/test
-    sudo apt-get update && sudo apt-get install g++-4.8
-
-Note, if you receive an error saying that `add-apt-repository` does not exist, you can install it via:
-
-    sudo apt-get install software-properties-common
-
-You may need to update the `g++` symbolic link:
-
-    sudo rm /usr/bin/g++
-    sudo ln -s /usr/bin/g++-4.8 /usr/bin/g++
-    g++ --version
-
-This should now show version 4.8.
-
-After adding this new PPA, you should also do an update/upgrade to get newer packages for other libraries and versions of g++.
 
 ## Configure Git
 

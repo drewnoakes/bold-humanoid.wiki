@@ -1,8 +1,18 @@
 # Packages
 
-We maintain lists of the packages installed on each robot as text files in this repository.
+We mainhtain lists of the packages installed on each robot as text files in this repository.
 
-## Details
+## Required packages
+
+We do not perform builds on the robots, so no `-dev` packages are installed.
+
+Known requirements, beyond core operating system:
+
+    libopencv-core2.4 libopencv-highgui2.4 libespeak mbrola-en1
+
+Please update this list if you find others.
+
+## Packages that are actually installed
 
 * [darwin1](robot-details/darwin1.txt) TODO
 * [darwin2](robot-details/darwin2.txt) 

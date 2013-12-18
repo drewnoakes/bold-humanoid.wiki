@@ -112,3 +112,7 @@ One solution is to edit the nginx configuration (`sudo vim /etc/nginx/nginx.conf
 
     include /etc/nginx/conf.d/*.conf;
     #include /etc/nginx/sites-enabled/*;
+
+Then start the service:
+
+    sudo service nginx start

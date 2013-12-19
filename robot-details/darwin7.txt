@@ -1,9 +1,10 @@
-Packages as of Thu Dec 12 21:03:32 GMT 2013 on darwin7
+Packages as of Thu Dec 19 15:22:02 GMT 2013 on darwin7
 
 Filesystem               Size  Used Avail Use% Mounted on
-/dev/mapper/darwin-root  2.5G  1.4G 1005M  58% /
+/dev/mapper/darwin-root  2.5G  1.4G  993M  58% /
 
-126M	/home/darwin
+133M	/home/darwin
+133M	/home
 
   102891	linux-image-extra-3.11.0-14-generic
    60733	linux-headers-3.11.0-14
@@ -38,7 +39,6 @@ Filesystem               Size  Used Avail Use% Mounted on
     4399	libxapian22
     4345	libglib2.0-0
     4176	aptitude-common
-    3931	language-pack-en-base
     3852	libpython3.3
     3761	python3.3-minimal
     3341	apt
@@ -105,7 +105,6 @@ Filesystem               Size  Used Avail Use% Mounted on
     1336	lvm2
     1310	iptables
     1291	python-xapian
-    1270	libsigc++-2.0-dev
     1260	sudo
     1244	apport
     1239	libslang2
@@ -402,7 +401,6 @@ Filesystem               Size  Used Avail Use% Mounted on
      144	libbsd0
      143	mime-support
      143	madplay
-     142	python-software-properties
      142	os-prober
      142	librtmp0
      142	libpolkit-backend-1-0
@@ -426,7 +424,6 @@ Filesystem               Size  Used Avail Use% Mounted on
      130	popularity-contest
      130	libva1
      129	python-newt
-     128	pkg-config
      128	libpopt0
      127	libapparmor1
      126	libprocps0
@@ -599,6 +596,5 @@ Filesystem               Size  Used Avail Use% Mounted on
       33	linux-generic-pae
       33	linux-generic
       31	module-init-tools
-      30	language-pack-en
       29	libjson0
       26	libjpeg8

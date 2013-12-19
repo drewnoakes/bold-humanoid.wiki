@@ -25,6 +25,9 @@ We currently have two different type of lipo battery:
 * 1000mAh 11.1Wh 10C (red) Yuntong (3S YT503560HH) that came with the DARwIn robots
 * 1300mAh 14.4Wh 25C (blueish) Gens (B-25C-1300-3S1P) bought for the German Open 2013
 
+![Yuntong battery](battery-yuntong-1000-thumb.jpg) ([View larger](battery-yuntong-1000.jpg))
+![Gens battery](battery-gens-1300-thumb.jpg) ([View larger](battery-gens-1300.jpg))
+
 The 1300mAh Gens batteries have a 5C sticker on them, so it's not clear whether they're 5C or 25C.
 
 # Chargers
@@ -36,6 +39,12 @@ We currently only have one type of LiPo charger. It's a Yuntong (YT-0003S) model
 * Red flashing: Output short circuit or wrong polarity
 
 It requires 10-18V DC input, so may be powered by the same mains-based DC connector used to power the DARwIn robots.
+
+![Yuntong charger](charger-yuntong-thumb.jpg) ([View larger](charger-yuntong.jpg))
+
+# Charge times
+
+To fully charge our 1300mAh batteries from empty takes a little over 45 minutes when using the blue Yuntong charger.
 
 # Alternative charger
 
@@ -50,3 +59,5 @@ The Bit Bots have a more capable and reliable set of chargers which are made by 
 * Discharge function
 * Quick charge and trickle charge
 * Monitoring of input voltage
+
+![Yuntong battery](charger-voltcraft-thumb.jpg) ([View larger](charger-voltcraft.jpg))

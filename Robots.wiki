@@ -20,7 +20,8 @@
 |Ywain|13.10|3.11.0-14-generic|1.4.1|YES|4.0.0|
 |Tor|13.10|3.11.0-13-generic|1.4.1|YES|4.0.0|
 
-See [the package list](Packages) to see which packages are installed on each bot.
+See [[Packages|the package list]] to see which packages are installed on each bot.
+
 = General Notes
 
 * g++ v4.8.1 installed on darwin1->7

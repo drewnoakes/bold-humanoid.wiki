@@ -43,4 +43,3 @@
 
 === Tor
 * Replaced dodgy right foot roll joint (17) with that from Bors
-* Falling backwards while walking

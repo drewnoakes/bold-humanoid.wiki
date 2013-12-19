@@ -14,9 +14,9 @@ LiPo (lithium-polymer) batteries are the most common type of batteries for robot
 
 They can be dangerous when damaged, and fires and explosions are not uncommon. Be careful!
 
-LiPo batteries are divided into cells. Each cell has 4.2V when charged, and should never be discharged below 2.8V, otherwise will be damaged.
+LiPo batteries are divided into cells. Each cell has 4.2V when fully charged, and should never be discharged below 2.8V, otherwise will be damaged. When discussing cell voltages, the 3.7V per cell is used.
 
-The DARwIn-OP requires 3-cell LiPo batteries (written as 3S), giving up to 12.6V.
+The DARwIn-OP requires 3-cell LiPo batteries (written as 3S), with a nominal operating voltage of 11.1V (3x3.7) and a maximum charging voltage of 12.6V (3*4.2). Note that the DARwIn will shut down when the voltage drops below around 10V, which is above the 8.4V (3*2.8) rating on the batteries. However a used battery left for a long while will continue to discharge slowly and may cause itself damage. Therefore batteries should be left fully charged, and tested and potentially recharged after long periods of storage.
 
 # Battery Stock
 

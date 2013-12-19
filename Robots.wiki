@@ -1,13 +1,13 @@
 = Names
 
-|=|=Full Name|=DNS Name|=IP Address|
-|Nimue|Nimue, Lady of the lake|nimue|192.168.*.1|
-|Gareth|Sir Gareth Goodhands|gareth|192.168.*.2|
-|Oberon|Sir Oberon, King of Shadows and Fairies|oberon|192.168.*.3|
-|Bors|Sir Bors the Younger|bors|192.168.*.4|
-|Dagonet|Sir Dagonet, the Court Jester|dagonet|192.168.*.5|
-|Ywain|Sir Ywain the Adventurous/Bastard|ywain|192.168.*.6|
-|Tor|Sir Tor, Son of Ars|tor|192.168.*.7|
+|=|=Full Name|=DNS Names|=IP Address|
+|Nimue|Nimue, Lady of the lake|darwin1, nimue|192.168.*.1|
+|Gareth|Sir Gareth Goodhands|darwin2, gareth|192.168.*.2|
+|Oberon|Sir Oberon, King of Shadows and Fairies|darwin3, oberon|192.168.*.3|
+|Bors|Sir Bors the Younger|darwin4, bors|192.168.*.4|
+|Dagonet|Sir Dagonet, the Court Jester|darwin5, dagonet|192.168.*.5|
+|Ywain|Sir Ywain the Adventurous/Bastard|darwin6, ywain|192.168.*.6|
+|Tor|Sir Tor, Son of Ars|darwin7, tor|192.168.*.7|
 
 = Status
 
@@ -20,11 +20,14 @@
 |Ywain|13.10|3.11.0-14-generic|1.4.1|YES|4.0.0|
 |Tor|13.10|3.11.0-13-generic|1.4.1|YES|4.0.0|
 
-= Notes
+See [the package list](Packages) to see which packages are installed on each bot.
+= General Notes
 
 * g++ v4.8.1 installed on darwin1->7
 * USB shield removed from darwin1->7
 * Motherboard screws fastened using loctite on darwin1->7
+
+= Per-robot Notes
 
 === Nimue
 

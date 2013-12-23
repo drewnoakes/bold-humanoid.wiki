@@ -16,6 +16,11 @@ Please update this list if you discover more.
 
 We use g++ 4.8.1. You can verify this version is installed via: `g++ --version`
 
+In order to build the [Round Table](RoundTable), you must install [TypeScript](http://www.typescriptlang.org/).
+
+    sudo apt-get install npm
+    sudo npm install -g typescript
+
 If you wish to build the `action_editor` tool on the robot, you will also need the package `libncurses-dev`.
 
 ## Configure Git

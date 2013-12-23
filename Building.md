@@ -116,3 +116,25 @@ If a bot keeps claiming that an upgrade exists even though it doesn't, you can d
 Setting the flags in `ccmake` (`CMAKE_CXX_FLAGS` and `CMAKE_C_FLAGS`) to include `-m32` appears to reliably compile 32 bit code on a 64 bit machine.
 
 There is some [discussion on Stack Overflow](http://stackoverflow.com/questions/1272357/how-to-compile-a-32-bit-binary-on-a-64-bit-linux-machine-with-gcc-cmake).
+
+## Compile with Clang
+
+Clang is an alternative compiler with several benefits:
+- Faster compilation and linking, with less memory and HD demand (on our code base; results may vary)
+- Modern and possibly more efficient implementation of standard algorithms (in combination with libc++)
+- Better and more verbose errors and messages
+
+To install:
+
+    sudo apt-get install clang-3.4 libc++-dev
+
+To use, remove cmake configuration:
+
+    rm CMakeCache.txt
+    rm -r CMakeFiles/
+
+and do an initial configuration as follows:
+
+    cmake . -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++
+
+You should now be able to `make` as usual, in which Clang is now used.

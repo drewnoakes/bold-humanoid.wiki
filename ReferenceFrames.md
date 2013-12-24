@@ -6,6 +6,8 @@ We use several distinct frames of reference when thinking and talking about loca
 
 # Agent Frame
 
+![Agent Frame](agent-frame.png)
+
 # World Frame
 
 ![World Frame](world-frame.png)

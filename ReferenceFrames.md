@@ -14,7 +14,7 @@ The world frame provides a way of identifying each point on the field in a consi
 
 ![World Frame](world-frame.png)
 
-The origin is in the centre of the field. The positive x-axis points towards the opponent's goal (the direction of attack), irrespective of the side our team is playing on. At half-time when we change ends, the world model rotates 180 degrees.
+The origin is in the centre of the field. The positive x-axis points towards the opponent's goal (the direction of attack), irrespective of the side our team is playing on. At half-time when we change ends, the world frame rotates 180 degrees.
 
 The agent's position in the world frame can be modelled using three parameters: `x`, `y` and `theta`. Given that the z-plane of the agent's frame is colinear with the z-plane of the world frame (that is, it can only translate in x/y and rotate around z), the mapping between agent and world frame can be specified with only these three parameters.
 

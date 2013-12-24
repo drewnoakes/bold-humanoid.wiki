@@ -4,32 +4,43 @@ This repo holds the code for the Bold Hearts agent in the RoboCup Humanoid Kid-S
 
 ## Planning
 
-We use [Trello](https://trello.com/board/eindhoven-2013/5081ef911f69769a1a00b102) for collaborative planning. If you cannot view that private board, ask on the [mailing list](https://groups.google.com/forum/?hl=en&fromgroups#!forum/boldhearts).
+We use [Trello](https://trello.com/boldhearts) for collaborative planning. If you cannot view the private board, ask on the [mailing list](https://groups.google.com/forum/?hl=en&fromgroups#!forum/boldhearts).
 
-## Read
+## Robots and Equipment
 
-* [Virtual Machine](VirtualMachine) a pre-packaged build environment (recommended)
-* [Build Tools & Compilation](Building) for setting up your own build environment from scratch
+* [Robots](Robots) information about each of the robots
+* [Changing Servos](ChangingServos) how to change the servos and assign an ID
+* [Batteries](Batteries) information on what batteries we have, and their proper care and usage
+
+## Software Development
 
 * [Connecting to a robot](Connectivity)
-* [Robots](Robots) information about each of the robots
-* [Round Table](RoundTable) our remote debugging application
-* [Python Interface](PythonInterface)
-* [Packages](Packages) What Ubuntu packages are installed on each bot
-* [Configuration and Settings](Config)
-* [State Objects](StateObjects)
-* [CM730](CM730) the interface to the robot's sensors and actuators
+* [Virtual Machine](VirtualMachine) a pre-packaged build environment (recommended)
+* [Build Tools & Compilation](Building) for setting up your own build environment from scratch
 * [Git Tips](Git) a reference for some useful version control commands
+* [Debugging](Debugging) some common debugging techniques
+* [KDevelop](KDevelop) some tips on using the KDevelop IDE
+
+## System Administration
+
+* [Packages](Packages) What Ubuntu packages are installed on each bot
 * [Network Configuration](NetworkConfiguration)
 * [Disk Space](DiskSpace) tips on freeing up disk space when needed
-* [Unit Tests](UnitTests) automated quality assurance and regression prevention
-* [Debugging](Debugging) some common debugging techniques
-* [Changing Servos](ChangingServos) how to change the servos and assign an ID
 * [Un-bootable Darwin fix](Un-bootable Darwin fix) troubleshooting an unbootable Darwin
-* [Physical Interface](PhysicalInterface) what the lights mean, and what the buttons do
-* [Motion Scripts](MotionScripts) scripted movements
 * [Audio](Audio) configuring the robot for sound
-* [Batteries](Batteries)
-* [Useful Links](Links) to miscellaneous relevant resouces
-* [KDevelop](KDevelop) some tips on using the KDevelop IDE
-* [libwebsockets](libwebsockets)
+
+## Software Components and Architecture
+
+* [Round Table](RoundTable) our remote debugging application
+* [Configuration and Settings](Config) static and dynamically modifiable parameters for the agent 
+* [State Objects](StateObjects) immutable objects used to communicate state between the agent's components
+* [Python Interface](PythonInterface)
+* [Unit Tests](UnitTests) automated quality assurance and regression prevention
+* [Physical Interface](PhysicalInterface) what the lights mean, and what the buttons do
+* [Motion Scripts](MotionScripts) scripted movements, stored in JSON files
+* [libwebsockets](libwebsockets) a C library used for streaming data from the robot to _Round Table_
+
+## Misc
+
+* [Useful Links](Links) to miscellaneous relevant resources
+* [CM730 Protocol](CM730) the interface to the robot's sensors and actuators

@@ -120,6 +120,7 @@ There is some [discussion on Stack Overflow](http://stackoverflow.com/questions/
 ## Compile with Clang
 
 Clang is an alternative compiler with several benefits:
+
 - Faster compilation and linking, with less memory and HD demand (on our code base; results may vary)
 - Modern and possibly more efficient implementation of standard algorithms (in combination with libc++)
 - Better and more verbose errors and messages

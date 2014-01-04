@@ -130,8 +130,8 @@ To install:
 
 To use, remove cmake configuration:
 
-    rm CMakeCache.txt
-    rm -r CMakeFiles/
+    find . -name CMakeCache.txt | xargs rm
+    find . -name CMakeFiles | xargs rm -r
 
 and do an initial configuration as follows:
 

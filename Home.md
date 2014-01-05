@@ -8,7 +8,8 @@ We use [Trello](https://trello.com/boldhearts) for collaborative planning. If yo
 
 ## Robots and Equipment
 
-* [Robots](Robots) information about each of the robots
+* [Robot Care](RobotCare) read this before touching any of the robot hardware
+* [Robot Inventory](RobotInventory) information about each of the robots
 * [Changing Servos](ChangingServos) how to change the servos and assign an ID
 * [Batteries](Batteries) information on what batteries we have, and their proper care and usage
 

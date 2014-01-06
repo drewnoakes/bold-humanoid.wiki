@@ -24,6 +24,7 @@ We use [Trello](https://trello.com/boldhearts) for collaborative planning. If yo
 
 ## System Administration
 
+* [Service](Service) running the `boldhumanoid` at boot time using Upstart
 * [Packages](Packages) What Ubuntu packages are installed on each bot
 * [Network Configuration](NetworkConfiguration)
 * [Disk Space](DiskSpace) tips on freeing up disk space when needed

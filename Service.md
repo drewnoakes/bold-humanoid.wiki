@@ -11,7 +11,8 @@ Create the file `/etc/init/boldhumanoid.conf` containing:
     start on runlevel [2345]
     stop on runlevel [!2345]
     respawn
-    exec /home/darwin/start
+    chdir /home/darwin
+    exec ./boldhumanoid -u 2 -c configuration.json >> log 2>&1
 
 After creating this file, run this command to reload config (or reboot the robot):
 

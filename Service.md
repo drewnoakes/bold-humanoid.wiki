@@ -4,19 +4,9 @@ In Ubuntu, system services are run using Upstart.
 
 # Installing the service
 
-Create the file `/etc/init/boldhumanoid.conf` containing:
+See [Robot Configuration](RobotConfiguration) for how to install the service.
 
-    # boldhumanoid - the bold hearts kid-size league agent
-    description "Bold Hearts kid-size league agent"
-    start on runlevel [2345]
-    stop on runlevel [!2345]
-    respawn
-    chdir /home/darwin
-    exec ./boldhumanoid -u 2 -c configuration.json >> log 2>&1
-
-After creating this file, run this command to reload config (or reboot the robot):
-
-    sudo initctl reload-configuration
+# Controlling the service
 
 You can use the following commands to stop, restart, start and query the agent daemon, respectively:
 

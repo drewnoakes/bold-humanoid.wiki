@@ -1,10 +1,10 @@
-Packages as of Sun Jan 5 20:15:55 GMT 2014 on darwin7
+Packages as of Wed Jan 8 01:06:59 GMT 2014 on darwin7
 
 Filesystem               Size  Used Avail Use% Mounted on
-/dev/mapper/darwin-root  2.5G  1.5G  923M  61% /
+/dev/mapper/darwin-root  2.5G  1.5G  848M  65% /
 
-199M	/home/darwin
-199M	/home
+208M	/home/darwin
+208M	/home
 
 accountsservice                         	     420	0.6.34-0ubuntu6
 acpid                                   	     167	1:2.0.18-1ubuntu2
@@ -22,6 +22,7 @@ apt-transport-https                     	     182	0.9.9.1~ubuntu3
 apt-utils                               	     644	0.9.9.1~ubuntu3
 apt-xapian-index                        	     336	0.45ubuntu3
 at                                      	     175	3.1.13-2ubuntu2
+avahi-daemon                            	     338	0.6.31-2ubuntu4.1
 base-files                              	     434	6.12ubuntu4
 base-passwd                             	     164	3.5.26
 bash                                    	    1388	4.2-5ubuntu3
@@ -153,6 +154,7 @@ libaudit-common                         	      42	1:2.2.2-1ubuntu4
 libavahi-client3                        	     136	0.6.31-2ubuntu4.1
 libavahi-common3                        	     121	0.6.31-2ubuntu4.1
 libavahi-common-data                    	     116	0.6.31-2ubuntu4.1
+libavahi-core7                          	     297	0.6.31-2ubuntu4.1
 libavcodec53                            	   13233	6:0.8.9-0ubuntu0.13.10.1
 libavformat53                           	    2522	6:0.8.9-0ubuntu0.13.10.1
 libavutil51                             	     369	6:0.8.9-0ubuntu0.13.10.1
@@ -177,6 +179,7 @@ libcups2                                	     576	1.7.0~rc1-0ubuntu5.1
 libcurl3                                	     534	7.32.0-1ubuntu1.2
 libcurl3-gnutls                         	     518	7.32.0-1ubuntu1.2
 libcwidget3                             	    1088	0.5.16-3.4ubuntu2
+libdaemon0                              	      58	0.14-2build1
 libdatrie1                              	      83	0.2.6-2
 libdb5.1                                	    1603	5.1.29-7
 libdbus-1-3                             	     397	1.6.12-0ubuntu10
@@ -281,6 +284,7 @@ libnih1                                 	     146	1.0.3-4ubuntu16
 libnih-dbus1                            	      65	1.0.3-4ubuntu16
 libnl-3-200                             	     157	3.2.16-0ubuntu1
 libnl-genl-3-200                        	      66	3.2.16-0ubuntu1
+libnss-mdns                             	     111	0.10-3.2ubuntu1
 libnuma1                                	      86	2.0.8-3
 libogg0                                 	      72	1.3.1-1
 libopencv-core2.4                       	    2159	2.4.5+dfsg-0ubuntu4

@@ -1,10 +1,9 @@
-Packages as of Wed Jan 8 01:06:59 GMT 2014 on darwin7
+Packages as of Wed Jan 8 01:08:46 GMT 2014 on darwin7
 
 Filesystem               Size  Used Avail Use% Mounted on
 /dev/mapper/darwin-root  2.5G  1.5G  848M  65% /
 
 208M	/home/darwin
-208M	/home
 
 accountsservice                         	     420	0.6.34-0ubuntu6
 acpid                                   	     167	1:2.0.18-1ubuntu2

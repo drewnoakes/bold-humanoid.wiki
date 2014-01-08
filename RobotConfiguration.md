@@ -11,7 +11,7 @@ We have settings that are constant across all robots and are specified in the `.
 
 Install some packages:
 
-    sudo apt-get install gdb valgrind mbrola mbrola-en1
+    sudo apt-get install gdb valgrind mbrola mbrola-en1 avahi-daemon
 
 # The boldhumanoid executable
 

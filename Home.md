@@ -34,8 +34,8 @@ We use [Trello](https://trello.com/boldhearts) for collaborative planning. If yo
 
 ## Software Components and Architecture
 
+* [Agent Configuration](AgentConfiguration) static and dynamically modifiable parameters for the agent
 * [Round Table](RoundTable) our remote debugging application
-* [Configuration and Settings](Config) static and dynamically modifiable parameters for the agent 
 * [State Objects](StateObjects) immutable objects used to communicate state between the agent's components
 * [Python Interface](PythonInterface)
 * [Unit Tests](UnitTests) automated quality assurance and regression prevention

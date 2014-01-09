@@ -1,12 +1,18 @@
-Configuration data is specified between two files.
+_(This document talks about the configuration of the agent. See also [Robot Linux Configuration](RobotConfiguration).)_
+
+---
+
+Agent configuration data is specified between two types of files.
 
 # Files
 
-### `configuration.json`
+### `configuration-<team|location|agent>.json`
 
 This file contains values for the various settings within the agent. For example:
 
     {
+        "inherits": "configuration-team.json",
+
         "vision":
         {
             "enabled": true,
@@ -15,6 +21,16 @@ This file contains values for the various settings within the agent. For example
     }
 
 This specifies the setting with path `vision.enabled` has the boolean value `true`, and `vision.focal-length` has double value `0.025`.
+
+Note that this file inherits from `configuration-team.json`. Inherited configuration will be used for any properies not defined explicitly within this document. Parents may in turn have parents, allowing for a cascase of configuration data.
+
+We use three levels of configuration file, cascading in the following top-down order:
+
+1. Agent level - specific to this agent, such as uniform number or calibration data
+2. Location level - specific to a given location, such as colour labels and camera settings
+3. Team level - general configuration with default values for all robots
+
+There is only one team level file. There may be several location files (eg. Hatfield, Magdeburg, Eindhoven2013), and there will always be one agent level file per robot. The agent-level file is not version controlled.
 
 ### `configuration-metadata.json`
 

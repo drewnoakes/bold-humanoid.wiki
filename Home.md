@@ -24,13 +24,13 @@ We use [Trello](https://trello.com/boldhearts) for collaborative planning. If yo
 
 ## System Administration
 
+* [Robot Linux Configuration](RobotLinuxConfiguration) explains operating environment configuration
 * [Service](Service) running the `boldhumanoid` at boot time using Upstart
 * [Packages](Packages) what Ubuntu packages are installed on each bot
 * [Network Configuration](NetworkConfiguration)
 * [Disk Space](DiskSpace) tips on freeing up disk space when needed
 * [Un-bootable Darwin fix](Un-bootable Darwin fix) troubleshooting an unbootable Darwin
 * [Audio](Audio) configuring the robot for sound
-* [Robot Configuration](RobotConfiguration) OS configuration on the robots
 
 ## Software Components and Architecture
 

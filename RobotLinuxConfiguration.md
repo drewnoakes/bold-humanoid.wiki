@@ -1,6 +1,6 @@
 # Bash configuration
 
-We have settings that are constant across all robots and are specified in the `.bash_team` file, which we keep in version control. Append this text to `~/.bashrc`:
+We have a login-time bash script for consistent environments on the robots. This script is the `.bash_team` file, which we keep in version control. Append the following text to `~/.bashrc`:
 
     # load team configuration
     if [ -f ~/.bash_team ]; then
@@ -9,7 +9,7 @@ We have settings that are constant across all robots and are specified in the `.
 
 # Packages
 
-Install some packages:
+Install some packages on the robot:
 
     sudo apt-get install gdb valgrind mbrola mbrola-en1 avahi-daemon wicd-curses
 
@@ -33,3 +33,6 @@ After creating this file, run this command to reload config (or reboot the robot
 
     sudo initctl reload-configuration
 
+# Packages and resource monitoring
+
+See the page on [packages](Packages) for an explanation of how we monitor the installed packages, disk usage and other metrics across our [inventory of robots](RobotInventory).

@@ -7,6 +7,10 @@ We have a login-time bash script for consistent environments on the robots. This
         . ~/.bash_team
     fi
 
+# Add the darwin user to the sudoers file
+
+**TODO** explain this process
+
 # Packages
 
 Install some packages on the robot:

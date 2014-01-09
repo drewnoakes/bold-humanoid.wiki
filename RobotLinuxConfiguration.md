@@ -17,6 +17,16 @@ Install some packages on the robot:
 
 The [deploy script](Deployment) copies all resources (including `.bash_team`) to the agent.
 
+# Agent configuration
+
+Create the file `configuration-agent.json` in darwin's home directory. Modify the `uniform-number` and `inherits` values accordingly.
+
+    {
+      "inherits": "configuration-hatfield.json",
+      "uniform-number": 2,
+      "team-number": 3
+    }
+
 # The boldhumanoid service
 
 Create the file `/etc/init/boldhumanoid.conf` containing:
@@ -27,7 +37,7 @@ Create the file `/etc/init/boldhumanoid.conf` containing:
     stop on runlevel [!2345]
     respawn
     chdir /home/darwin
-    exec ./boldhumanoid -u 2 -c configuration.json >> log 2>&1
+    exec ./boldhumanoid >> log 2>&1
 
 After creating this file, run this command to reload config (or reboot the robot):
 

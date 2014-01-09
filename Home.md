@@ -10,20 +10,19 @@ We use [Trello](https://trello.com/boldhearts) for collaborative planning. If yo
 
 * [Robot Care](RobotCare) read this before touching any of the robot hardware
 * [Robot Inventory](RobotInventory) information about each of the robots
-* [Changing Servos](ChangingServos) how to change the servos and assign an ID
 * [Batteries](Batteries) information on what batteries we have, and their proper care and usage
 
 ## Software Development
 
-* [Connecting to a robot](Connectivity)
 * [Virtual Machine](VirtualMachine) a pre-packaged build environment (recommended)
 * [Build Tools & Compilation](Building) for setting up your own build environment from scratch
 * [Git Tips](Git) a reference for some useful version control commands
 * [Debugging](Debugging) some common debugging techniques
 * [KDevelop](KDevelop) some tips on using the KDevelop IDE
 
-## System Administration
+## Robot Linux Administration
 
+* [Connecting to a robot](Connectivity)
 * [Robot Linux Configuration](RobotLinuxConfiguration) explains operating environment configuration
 * [Service](Service) running the `boldhumanoid` at boot time using Upstart
 * [Packages](Packages) what Ubuntu packages are installed on each bot
@@ -32,16 +31,25 @@ We use [Trello](https://trello.com/boldhearts) for collaborative planning. If yo
 * [Un-bootable Darwin fix](Un-bootable Darwin fix) troubleshooting an unbootable Darwin
 * [Audio](Audio) configuring the robot for sound
 
-## Software Components and Architecture
+## Agent Administration
+
+These documents explain how to interface with the `boldhumanoid` executable.
 
 * [Agent Configuration](AgentConfiguration) static and dynamically modifiable parameters for the agent
 * [Round Table](RoundTable) our remote debugging application
-* [State Objects](StateObjects) immutable objects used to communicate state between the agent's components
-* [Python Interface](PythonInterface)
-* [Unit Tests](UnitTests) automated quality assurance and regression prevention
 * [Physical Interface](PhysicalInterface) what the lights mean, and what the buttons do
 * [Motion Scripts](MotionScripts) scripted movements, stored in JSON files
+
+## Software Components and Architecture
+
+* [Unit Tests](UnitTests) automated quality assurance and regression prevention
+* [State Objects](StateObjects) immutable objects used to communicate state between the agent's components
+* [Python Interface](PythonInterface)
 * [libwebsockets](libwebsockets) a C library used for streaming data from the robot to _Round Table_
+
+## Hardware
+
+* [Changing Servos](ChangingServos) how to change the servos and assign an ID
 
 ## Concepts
 

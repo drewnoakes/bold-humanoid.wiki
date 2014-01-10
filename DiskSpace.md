@@ -5,4 +5,8 @@ If a robot's disk is full, then you can try some of the following to free up som
 
 The following command can be executed to show which packages are taking the most space:
 
-    dpkg-query -W -f='${Installed-Size;8}\t${Status;1}\t${Package}\n' | grep -v "\sd\s" | sort -n | cut -f1,3-
+    dpigs -n 20
+
+The number after `-n` is the number of packages listed. If dpigs is not installed, it tells you to do the following:
+
+    sudo apt-get install debian-goodies

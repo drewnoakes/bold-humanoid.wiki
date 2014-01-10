@@ -59,3 +59,4 @@ These documents explain how to interface with the `boldhumanoid` executable.
 
 * [Useful Links](Links) to miscellaneous relevant resources
 * [CM730 Protocol](CM730) the interface to the robot's sensors and actuators
+* [Screen Recording](ScreenRecording) to use a screen capture to record the round table

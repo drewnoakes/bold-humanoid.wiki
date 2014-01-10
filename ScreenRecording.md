@@ -7,6 +7,7 @@ You need to install:
       libavformat53
       libavformat-extra-53
       ffmpeg
+**(may not need all of them, will confirm when tested on a different machine)**
 
 Then to start screen capture:
 

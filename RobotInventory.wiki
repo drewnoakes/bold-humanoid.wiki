@@ -11,14 +11,14 @@
 
 = Status
 
-|=|=Ubuntu Server|=Kernel|=nginx|=valgrind|=avahi
-|Nimue|13.04|3.8.0-25|1.2.6|NO|YES
-|Gareth|13.10|3.11.0-14-generic|1.4.1|YES|NO
-|Oberon|13.04|3.8.0-21|NO|NO|NO
-|Bors|13.10|3.11.0-14-generic|1.4.1|NO|YES
-|Dagonet|13.10|3.11.0-14-generic|1.4.1|NO|YES
-|Ywain|13.10|3.11.0-14-generic|1.4.1|YES|YES
-|Tor|13.10|3.11.0-15-generic|1.4.1|YES|YES
+|=|=Ubuntu Server|=Kernel|=nginx|=valgrind|=avahi|=.bash_team
+|Nimue|13.04|3.8.0-25|1.2.6|NO|YES|NO
+|Gareth|13.10|3.11.0-14-generic|1.4.1|YES|NO|NO
+|Oberon|13.04|3.8.0-21|NO|NO|NO|NO
+|Bors|13.10|3.11.0-14-generic|1.4.1|NO|YES|NO
+|Dagonet|13.10|3.11.0-14-generic|1.4.1|NO|YES|NO
+|Ywain|13.10|3.11.0-14-generic|1.4.1|YES|YES|YES
+|Tor|13.10|3.11.0-15-generic|1.4.1|YES|YES|YES
 
 See [[Packages|the package list]] to see which packages are installed on each bot.
 

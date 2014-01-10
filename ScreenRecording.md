@@ -3,8 +3,6 @@ To capture the screen of a Linux system to analyse at a later date, its more con
 You need to install:
 
       libavcodec-extra-53
-      ffmpeg
-**(may not need more, will confirm when on a different machine)**
 
 Then to start screen capture:
 

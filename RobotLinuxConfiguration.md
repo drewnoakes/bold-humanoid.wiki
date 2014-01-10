@@ -17,6 +17,14 @@ Install some packages on the robot:
 
     sudo apt-get install gdb valgrind mbrola mbrola-en1 avahi-daemon wicd-curses
 
+Details:
+
+* `gdb` is useful for debugging crashes, setting breakpoints, and so on
+* `valgrind` is useful for finding invalid memory usage, etc
+* `mbrola` and `mbrola-en1` is a nice synthesis package for our robots' voices
+* `avahi-daemon` is a ZeroConf (Apple Bonjour-like) network discovery tool that broadcasts the robot's hostname on the local network, making it easier to find the robot
+* `wicd-curses` is a command line WiFi network configuration tool
+
 # The boldhumanoid executable
 
 The [deploy script](Deployment) copies all resources (including `.bash_team`) to the agent.

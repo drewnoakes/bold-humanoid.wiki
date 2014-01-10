@@ -18,4 +18,4 @@ Then to start screen capture:
 
 * Change the last line to change the name and location of the output file
 
-For more options, go [here](http://libav.org/avconv.html)
+For more information, go [here](http://libav.org/avconv.html)

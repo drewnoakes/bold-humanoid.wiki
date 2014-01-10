@@ -1,4 +1,20 @@
+The `boldhumanoid` agent uses a central store for all data objects, called `AgentState`.
+
+The `AgentState` class is a single place for state to be shared between all of the threads/modules. Anyone can store `StateObject` subclass instances in there, and anyone can try to read one out. There's only one object of each type in there at a time, so there's only one `CameraFrameState`, one `AgentFrameState`, one `HardwareState` and so on.
+
+For example:
+
+    auto hardwareState = AgentState::get<HardwareState>();
+
+Code is free to subscribe to updates when a particular type of `StateObject` is updated. This is what `StateObserver` subclasses do, and many simple activities can simply be modelled using observers.
+
+    AgentState::registerObserver<HardwareState>(myObserver);
+
+---
+
 This document lists all `StateObject` subclasses and their properties. This information is used internally within the agent, and also made available to remote debuggers.
+
+**NOTE** this is, as was inevitable, out of date now.
 
 ----
 

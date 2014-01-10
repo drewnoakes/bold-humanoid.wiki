@@ -1,9 +1,37 @@
-Packages as of Wed Jan 8 01:08:46 GMT 2014 on darwin7
+Data as of Fri Jan 10 13:08:00 GMT 2014 on darwin7
+
+Distributor ID:	Ubuntu
+Description:	Ubuntu 13.10
+Release:	13.10
+Codename:	saucy
 
 Filesystem               Size  Used Avail Use% Mounted on
-/dev/mapper/darwin-root  2.5G  1.5G  848M  65% /
+/dev/mapper/darwin-root  2.5G  1.5G  913M  62% /
 
-208M	/home/darwin
+204M	/home/darwin
+
+/etc/network/interfaces
+
+auto lo
+iface lo inet loopback
+auto eth0
+iface eth0 inet static
+    address 192.168.0.7
+    network 192.168.0.0
+    netmask 255.255.255.0
+    broadcast 192.168.0.255
+    gateway 192.168.0.1
+
+/etc/hosts
+
+127.0.0.1 localhost
+127.0.1.1 darwin7
+192.168.0.27 bert
+::1     ip6-localhost ip6-loopback
+fe00::0 ip6-localnet
+ff00::0 ip6-mcastprefix
+ff02::1 ip6-allnodes
+ff02::2 ip6-allrouters
 
 accountsservice                         	     420	0.6.34-0ubuntu6
 acpid                                   	     167	1:2.0.18-1ubuntu2
@@ -349,7 +377,7 @@ libsonic0                               	      57	0.1.18-0ubuntu1
 libspeex1                               	     266	1.2~rc1-7ubuntu2
 libsqlite3-0                            	     813	3.7.17-1ubuntu1
 libss2                                  	     109	1.42.8-1ubuntu1
-libssl1.0.0                             	    2694	1.0.1e-3ubuntu1
+libssl1.0.0                             	    2694	1.0.1e-3ubuntu1.1
 libstdc++6                              	    1153	4.8.1-10ubuntu9
 libsub-name-perl                        	      71	0.05-1build3
 libswitch-perl                          	      74	2.16-2
@@ -457,7 +485,7 @@ ntfs-3g                                 	    1521	1:2013.1.13AR.1-2ubuntu1
 ntpdate                                 	     236	1:4.2.6.p5+dfsg-3ubuntu2
 openssh-client                          	    2352	1:6.2p2-6ubuntu0.1
 openssh-server                          	     777	1:6.2p2-6ubuntu0.1
-openssl                                 	     895	1.0.1e-3ubuntu1
+openssl                                 	     895	1.0.1e-3ubuntu1.1
 os-prober                               	     142	1.61ubuntu1
 parted                                  	     182	2.3-16ubuntu1
 passwd                                  	    2250	1:4.1.5.1-1ubuntu6
@@ -486,7 +514,7 @@ python3-apport                          	     515	2.12.5-0ubuntu2.2
 python3-apt                             	     609	0.8.9.1ubuntu1
 python3-commandnotfound                 	      61	0.3ubuntu8
 python3-dbus                            	     378	1.2.0-2
-python3-distupgrade                     	     631	1:0.205.2
+python3-distupgrade                     	     631	1:0.205.4
 python3-gdbm                            	      70	3.3.1-0ubuntu2
 python3-gi                              	     670	3.10.0-1ubuntu1
 python3-minimal                         	     139	3.3.2-14ubuntu1
@@ -569,7 +597,7 @@ ttf-dejavu-core                         	      66	2.33+svn2514-3ubuntu1
 tzdata                                  	    1769	2013g-0ubuntu1
 ubuntu-keyring                          	      46	2012.05.19
 ubuntu-minimal                          	      59	1.307
-ubuntu-release-upgrader-core            	     312	1:0.205.2
+ubuntu-release-upgrader-core            	     308	1:0.205.4
 ubuntu-standard                         	      59	1.307
 ucf                                     	     229	3.0027+nmu1
 udev                                    	    5092	204-0ubuntu19.1

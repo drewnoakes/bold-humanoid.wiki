@@ -8,7 +8,7 @@ You need to install:
 
 Then to start screen capture:
 
-      avconf -f alsa -i pulse -f x11grab -r 60 -s 1920x1080 -i :0.0+0,0 -vcodec libx264 -pre:0 lossless_ultrafast -threads auto ~/Desktop/video.mkv
+      avconv -f alsa -i pulse -f x11grab -r 60 -s 1920x1080 -i :0.0+0,0 -vcodec libx264 -pre:0 lossless_ultrafast -threads auto ~/Desktop/video.mkv
 
 * To end the capture session, press ctrl-c
 

@@ -2,12 +2,9 @@ To capture the screen of a Linux system to analyse at a later date, its more con
 
 You need to install:
 
-      libavcodec53
       libavcodec-extra-53
-      libavformat53
-      libavformat-extra-53
       ffmpeg
-**(may not need all of them, will confirm when tested on a different machine)**
+**(may not need more, will confirm when on a different machine)**
 
 Then to start screen capture:
 

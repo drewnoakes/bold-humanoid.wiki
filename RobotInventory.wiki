@@ -17,8 +17,8 @@
 |Oberon|13.04|3.8.0-21|NO|NO|NO
 |Bors|13.10|3.11.0-14-generic|1.4.1|NO|YES
 |Dagonet|13.10|3.11.0-14-generic|1.4.1|NO|YES
-|Ywain|13.10|3.11.0-14-generic|1.4.1|YES|NO
-|Tor|13.10|3.11.0-15-generic|1.4.1|YES|NO
+|Ywain|13.10|3.11.0-14-generic|1.4.1|YES|YES
+|Tor|13.10|3.11.0-15-generic|1.4.1|YES|YES
 
 See [[Packages|the package list]] to see which packages are installed on each bot.
 

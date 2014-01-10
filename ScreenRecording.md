@@ -12,8 +12,12 @@ Then to start screen capture:
 
 * To end the capture session, press ctrl-c
 
-* To change the size of the recorded area, change -s 1920x1080 to whatever your monitor is
+* To change the size of the recorded area, change '-s 1920x1080' to whatever your monitor is
 
-* To change the framerate of the resulting video, change -r 60 to something you prefer
+* To change the framerate of the resulting video, change '-r 60' to something you prefer
+
+* '-threads auto' will automatically assign however many threads it needs, change the auto to any number if you want to control how many cores are used
+
+* Change the last line to change the name and location of the output file
 
 For more options, go [here](http://libav.org/avconv.html)

@@ -14,8 +14,8 @@ We use [Trello](https://trello.com/boldhearts) for collaborative planning. If yo
 
 ## Software Development
 
+* [Developer Linux Configuration](DeveloperLinuxConfiguration) for setting up your own build environment from scratch
 * [Virtual Machine](VirtualMachine) a pre-packaged build environment (recommended)
-* [Build Tools & Compilation](Building) for setting up your own build environment from scratch
 * [Git Tips](Git) a reference for some useful version control commands
 * [Debugging](Debugging) some common debugging techniques
 * [KDevelop](KDevelop) some tips on using the KDevelop IDE

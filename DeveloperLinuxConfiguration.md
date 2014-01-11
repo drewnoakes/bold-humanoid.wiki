@@ -1,8 +1,14 @@
+This document covers setting up your development environment.
+
+For information about configuring Linux on a robot, see [Robot Linux Configuration](RobotLinuxConfiguration) page.
+
+You will have the least amount of trouble if you use a modern Ubuntu distribution such as Ubuntu 13.10.
+
 # Build Tools & Compilation
 
 Your build environment should ideally be a 32-bit Ubuntu system running 13.10. You may find it easiest to run a virtual machine such as VirtualBox, especially if on a 64 bit platform. See below for notes about cross-compiling.
 
-The notes in this document refer to your build environment. For information about configuring a robot's environment, see the [robot packages](Packages) page.
+The notes in this document refer to your build environment.
 
 ## Dependencies
 

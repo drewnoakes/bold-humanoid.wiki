@@ -24,7 +24,6 @@ See [[Packages|the package list]] to see which packages are installed on each bo
 
 = General Notes
 
-* g++ v4.8.1 installed on darwin1->7
 * USB shield removed from darwin1->7
 * Motherboard screws fastened using loctite on darwin1->7
 

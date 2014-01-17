@@ -69,4 +69,6 @@ When working on the Round Table code, it can be convenient to host the site loca
 
     http://localhost:8080/?host=tor
 
-For information on installing `nginx`, see [Robot Linux Configuration](RobotLinuxConfiguration).
+However it is faster and more reliable to use Round Table on the robot directly, via `nginx`.
+
+    http://tor

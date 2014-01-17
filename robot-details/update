@@ -10,7 +10,7 @@ do
 
   if [ $? -ne 0 ]
   then
-    echo FAILED to deploy to darwin$i
+    echo FAILED to update to darwin$i
     res=1
     rm temp
   else

@@ -8,8 +8,10 @@ _Round Table_ is our web-based diagnostics and real-time telemetry and debugging
 
 You can serve the page directly from the robot. There are two ways to do this:
 
-1. Via nginx (fast, see below): `http://robotname`
+1. Via nginx (fast): `http://robotname`
 2. Via the libwebsockets server (slow): `http://robotname:8080`
+
+For information on installing `nginx`, see [Robot Linux Configuration](RobotLinuxConfiguration).
 
 ## Features
 

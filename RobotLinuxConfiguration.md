@@ -59,6 +59,54 @@ After creating this file, run this command to reload config (or reboot the robot
 
     sudo initctl reload-configuration
 
+# nginx
+
+As the in-built server is quite slow you may prefer to use an lightweight but industrial quality server to serve the files. This will be available even when the boldhumanoid process is not running.
+
+    sudo apt-get install nginx
+    sudo vim /etc/nginx/conf.d/bold-humanoid.conf
+
+Populate this new, empty config file with:
+
+    server
+    {
+      listen 80 default_server;
+
+      index index.html;
+      root /home/darwin/www;
+    }
+
+You can test your configuration file via:
+
+    sudo nginx -t
+
+Finally, start the web server.
+
+    sudo service nginx start
+
+Now point your browser at your robot and you should see the _Round Table_ app served on the default HTTP port (80).
+
+### Upgrading to Ubuntu 13.10
+
+nginx is upgraded to version 1.4.1 under Ubuntu Server 13.10. It's possible that nginx fails to start after the upgrade, and testing the configuration gives:
+
+    $ sudo nginx -t
+    nginx: [emerg] a duplicate default server for 0.0.0.0:80 in /etc/nginx/sites-enabled/default:21
+    nginx: configuration file /etc/nginx/nginx.conf test failed
+
+One solution is to edit the nginx configuration (`sudo vim /etc/nginx/nginx.conf`) and comment out the line that searches for server configuration in the `/etc/nginx/sites-enabled` folder (line 72 on my computer):
+
+    ##
+    # Virtual Host Configs
+    ##
+
+    include /etc/nginx/conf.d/*.conf;
+    #include /etc/nginx/sites-enabled/*;
+
+Then start the service:
+
+    sudo service nginx start
+
 # Packages and resource monitoring
 
 See the page on [packages](Packages) for an explanation of how we monitor the installed packages, disk usage and other metrics across our [inventory of robots](RobotInventory).

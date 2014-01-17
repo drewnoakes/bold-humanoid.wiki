@@ -4,7 +4,7 @@ In Ubuntu, system services are run using Upstart.
 
 # Installing the service
 
-See [Robot Configuration](RobotConfiguration) for how to install the service.
+See [Robot Linux Configuration](RobotLinuxConfiguration) for how to install the service.
 
 # Controlling the service
 

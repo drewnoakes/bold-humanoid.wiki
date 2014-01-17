@@ -18,7 +18,7 @@ We have a login-time bash script for consistent environments on the robots. This
 
 Install some packages on the robot:
 
-    sudo apt-get install gdb valgrind nginx mbrola mbrola-en1 avahi-daemon wicd-curses
+    sudo apt-get install gdb valgrind nginx mbrola mbrola-en1 avahi-daemon wicd-curses beep hexedit htop python3-numpy tree
 
 Details:
 

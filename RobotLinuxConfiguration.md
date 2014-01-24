@@ -2,9 +2,6 @@
 
 We have a login-time bash script for consistent environments on the robots. This script is the `.bash_team` file, which we keep in version control. Append the following text to `~/.bashrc`:
 
-    # alias bh utility
-    alias bh=~/bh
-
     # load team configuration
     if [ -f ~/.bash_team ]; then
         . ~/.bash_team

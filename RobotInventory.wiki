@@ -12,7 +12,7 @@
 = Status
 
 |=|=Ubuntu Server|=Kernel|=nginx|=valgrind|=avahi|=.bash_team|=upstart
-|Nimue|13.10|3.11.0-15|1.4.1|YES|YES|YES|YES
+|Nimue|13.10|3.11.0-15-generic|1.4.1|YES|YES|YES|YES
 |Gareth|13.10|3.11.0-14-generic|1.4.1|YES|YES|YES|YES
 |Oberon|13.04|3.8.0-21|NO|NO|NO|NO|NO
 |Bors|13.10|3.11.0-14-generic|1.4.1|YES|YES|YES|YES

@@ -26,6 +26,21 @@ Details:
 * `avahi-daemon` is a ZeroConf (Apple Bonjour-like) network discovery tool that broadcasts the robot's hostname on the local network, making it easier to find the robot
 * `wicd-curses` is a command line WiFi network configuration tool
 
+# Avahi
+
+Avahi works out of the box, when installed (on the robot as well as on your machine) the robot can be reached via `darwinN.local`.
+
+To enable SSH server discovery, run:
+
+    sudo cp /usr/share/doc/avahi-daemon/examples/ssh.service /etc/avahi/services/
+    sudo restart avahi-daemon
+
+To test, run the following on your machine:
+
+    avahi-browse -t _ssh._tcp
+
+To make useful, install `avahi-ui-utils` and run `bssh` to browse ssh servers and start a session with a GUI.
+
 # The boldhumanoid executable
 
 The [deploy script](Deployment) copies all resources (including `.bash_team`) to the agent.

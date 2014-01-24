@@ -19,6 +19,7 @@ Feel free to add any additional links to this page that you find useful.
 
 * [C++ Annotations](http://www.icce.rug.nl/documents/cplusplus/)
 
-### Helpful YouTube videos
+### Mathematics
 
-* [Matrix Transformations](http://www.youtube.com/watch?v=vQ60rFwh2ig)
+* [Matrix Transformations](http://www.youtube.com/watch?v=vQ60rFwh2ig) (YouTube)
+* [Quaternions for rotation](https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation) (Wikipedia)

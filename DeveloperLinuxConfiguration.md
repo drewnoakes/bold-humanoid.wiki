@@ -119,7 +119,7 @@ If a bot keeps claiming that an upgrade exists even though it doesn't, you can d
 
 ## Cross-compiling 64 to 32 bit
 
-Setting the flags in `ccmake` (`CMAKE_CXX_FLAGS` and `CMAKE_C_FLAGS`) to include `-m32` appears to reliably compile 32 bit code on a 64 bit machine.
+Setting the flags in `ccmake` (`CMAKE_CXX_FLAGS` and `CMAKE_C_FLAGS`) to include `-m32` appears to reliably compile 32 bit code on a 64 bit machine. (See link to MultiArch for issues with binary target dependencies https://help.ubuntu.com/community/MultiArch).
 
 There is some [discussion on Stack Overflow](http://stackoverflow.com/questions/1272357/how-to-compile-a-32-bit-binary-on-a-64-bit-linux-machine-with-gcc-cmake).
 

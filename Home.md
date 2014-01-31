@@ -50,6 +50,7 @@ These documents explain how to interface with the `boldhumanoid` executable.
 ## Hardware
 
 * [Changing Servos](ChangingServos) how to change the servos and assign an ID
+* [IMU](IMU) the inertial measurement hardware
 
 ## Concepts
 

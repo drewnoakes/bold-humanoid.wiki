@@ -84,6 +84,10 @@ Populate this new, empty config file with:
     {
       listen 80 default_server;
 
+      gzip on;
+      gzip_min_length 1000;
+      gzip_types text/* application/json application/x-javascript;
+
       index index.html;
       root /home/darwin/www;
     }

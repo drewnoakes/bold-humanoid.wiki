@@ -7,9 +7,17 @@ We have a login-time bash script for consistent environments on the robots. This
         . ~/.bash_team
     fi
 
-# Add the darwin user to the sudoers file
+# Allow `sudo` without a password
 
-**TODO** explain this process
+You can specify that the user `darwin` does not have to enter a password when using `sudo`. Be careful with this.
+
+    sudo visudo
+
+At the *end* of the file, include the line:
+
+    darwin ALL = NOPASSWD: ALL
+
+If, after saving the file and exiting, you're asked _What now?_ then there was a problem with your edit. Do NOT save the file or you may lock yourself out of the machine.
 
 # Packages
 

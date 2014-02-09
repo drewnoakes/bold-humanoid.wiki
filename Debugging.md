@@ -36,6 +36,8 @@ When debugging the Python script:
 * `info break` lists breakpoint numbers
 * `info frame` lists address, language, addresses of args/locals and registers saved in frame
 
+Use [catchpoints](http://www.delorie.com/gnu/docs/gdb/gdb_31.html) to track other types of events such as `throw`, `catch`, `fork`, `exec`...
+
 Remember that `Release` builds heavily optimise the code, meaning that many local variables and even function calls are inlined or optimised away. If you're having trouble debugging an issue and not seeing the things you expect in GDB, try rebuilding as a `Debug` build first. Note that debug builds run much more slowly so may introduce other issues, especially if your bug is due to a threading/timing problem.
 
 When debugging issues on a DARwIn using GDB, you won't have the source code available.

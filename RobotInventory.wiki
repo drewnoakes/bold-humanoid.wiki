@@ -66,8 +66,7 @@ All hardware changes must be performed by two people, carefully checked and reco
 * Replace missing bolts in head
 * Remove and reattach arms such that pitch is correctly centered at zero
 
-**Status** Working well after testing
-
+**Status** Head tilt working correctly after testing; arms not able to get off due to bolts glued in, needs continued another time with better tools (hardened pliers)
 
 
 = Template for new changes

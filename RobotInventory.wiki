@@ -82,6 +82,8 @@ All hardware changes must be performed by two people, carefully checked and reco
 **Status** 
 * Changes to bot are working.
 
+
+
 === 2014-02-19
 
 **Persons** Drew and Dan
@@ -90,9 +92,14 @@ All hardware changes must be performed by two people, carefully checked and reco
 
 **Description**
 * ID 12 joint (left hip pitch) is jammed (stuck) in seated position.
+* Disassembled hip to take out motor.
+* Disassembled motor to investigate -- seems gears are fine but that the motor itself is jammed in position. Will have to damage the motor to investigate further, so stopped.
+* Gears look good (though dirty) so may be used as spares in other motors perhaps.
 
 **Status** 
-* Currently in progress.
+* Motor disassembled on desk. Too late here to reassemble as I have to get back to London. Will research more about stuck MX28 motors.
+
+
 
 = Template for new changes
 

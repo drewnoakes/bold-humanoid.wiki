@@ -68,6 +68,31 @@ All hardware changes must be performed by two people, carefully checked and reco
 
 **Status** Head tilt working correctly after testing; arms not able to get off due to bolts glued in, needs continued another time with better tools (hardened pliers)
 
+=== 2014-02-19
+
+**Persons** Dan and Drew
+
+**Robot**   Bors
+
+**Description**
+* Fixed direction of arms as they were put on 90 degrees incorrectly.
+* Removed sheared screws with Dremel.
+* Tightened arms screws as arm screws feel out during operation.
+
+**Status** 
+* Changes to bot are working.
+
+=== 2014-02-19
+
+**Persons** Drew and Dan
+
+**Robot**   Gareth
+
+**Description**
+* ID 12 joint (left hip pitch) is jammed (stuck) in seated position.
+
+**Status** 
+* Currently in progress.
 
 = Template for new changes
 

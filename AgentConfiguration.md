@@ -43,8 +43,7 @@ This file specifies what settings are available at runtime in the system and con
             {
                 "type": "bool",
                 "default": false,
-                "readonly": false,
-                "advanced": true
+                "readonly": false
             },
             "focal-length":
             {

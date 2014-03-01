@@ -1,4 +1,4 @@
-Data as of Wed Feb 19 18:50:15 GMT 2014 on darwin5
+Data as of Sat Mar 1 18:16:06 GMT 2014 on darwin5
 
 Distributor ID:	Ubuntu
 Description:	Ubuntu 13.10
@@ -6,9 +6,9 @@ Release:	13.10
 Codename:	saucy
 
 Filesystem                Size  Used Avail Use% Mounted on
-/dev/mapper/darwin5-root  2.5G  1.4G  968M  59% /
+/dev/mapper/darwin5-root  2.5G  1.5G  908M  62% /
 
-136M	/home/darwin
+195M	/home/darwin
 
 /etc/network/interfaces
 

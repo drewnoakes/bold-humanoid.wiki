@@ -1,4 +1,4 @@
-Data as of Wed Feb 19 18:50:43 GMT 2014 on darwin4
+Data as of Sat Mar 1 18:16:35 GMT 2014 on darwin4
 
 Distributor ID:	Ubuntu
 Description:	Ubuntu 13.10
@@ -6,9 +6,9 @@ Release:	13.10
 Codename:	saucy
 
 Filesystem                Size  Used Avail Use% Mounted on
-/dev/mapper/darwin4-root  2.5G  1.5G  822M  66% /
+/dev/mapper/darwin4-root  2.5G  1.5G  888M  63% /
 
-170M	/home/darwin
+103M	/home/darwin
 
 /etc/network/interfaces
 
@@ -34,20 +34,13 @@ ff02::2 ip6-allrouters
   "uniform-number": 4,
   "team-number": 24,
 
-  "camera": {
-    "calibration": {
-      "tilt-angle-degrees": -38.25
-    }
-  },
-
   "options": {
     "announce-fsm-states": true
   },
 
   "ambulator": {
-    "max-hip-pitch": 15
+    "max-hip-pitch": 16
   }
-
 }
 
 accountsservice                         	     420	0.6.34-0ubuntu6

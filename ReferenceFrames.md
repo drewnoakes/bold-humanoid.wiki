@@ -78,4 +78,4 @@ where `foo` and `bar` are the names of two reference frames, such that the trans
     Affine3d agentWorldTransform;
     Vector3d point2 = agentWorldTransform * point1;
 
-`point1` should be w.r.t the frame frame, and `point2` is then measured in the world frame.
+`point1` should be w.r.t the agent frame, and `point2` is then measured in the world frame.

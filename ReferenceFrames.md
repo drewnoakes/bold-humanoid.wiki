@@ -34,7 +34,7 @@ As `theta` increases, the agent rotates clockwise.
 
 Transforming coordinates from one reference frame to another is one of the most common operations for the robots, e.g. when determining a position in agent frame based on pixels coordinates in the camera frame, a position relative to a foot based on a position in agent frame, or a position in world frame based on an observation in agent frame.
 
-There are 2 ways to interpret a transformation from one set of coordinates to another: *active* and *passive*. An active transformation actually changes the position of a point/object in a fixed reference frame, e.g. transformation of the ball's position in the world frame over time. A passive transformation keeps the objects position fixed, but changes the reference frame in which this position is measured. Which view to use to reason with depends on the problem, but it is useful to see that the two can be interchanged: for instance, a translation of the ball in the world frame (*active*) is equivalent to an inverted translation of the world frame in the 'ball frame', which is always centered on the ball. This is important to keep in mind for naming conventions and ordering a series of transformations, as described below
+There are 2 ways to interpret a transformation from one set of coordinates to another: *active* and *passive*. An active transformation actually changes the position of a point/object in a fixed reference frame, e.g. transformation of the ball's position in the world frame over time. A passive transformation keeps the objects position fixed, but changes the reference frame in which this position is measured. Which view to use to reason with depends on the problem, but it is useful to see that the two can be interchanged: for instance, a translation of the ball in the world frame (*active*) is equivalent to an inverted translation of the world frame in the 'ball frame', which is always centered on the ball. This is important to keep in mind for naming conventions and ordering a series of transformations, as described below (to be written).
 
 Transformations are modeled by and applied using *transformation matrices*. Such a matrix has the form (for transformations in 3 dimensions):
 
@@ -49,7 +49,7 @@ Given a 3D vector `p`, a transformation is applied by multiplying the transforma
 
 Assume we have two reference frames, `A` and `B`, we can construct a transformation matrix `T^A_B`, which is read as the 'transformation of `B` with respect to `A`, as follows:
 
-* Take the normalized directions of the 3 axes of `B` in reference frame `A` (i.e. three 3 orthogonal 3 dimensional vectors of length 1), and insert them as the rows of the 3x3 rotation block.
+* Take the normalized directions of the 3 axes of `B` in reference frame `A` (i.e. three 3 orthogonal 3 dimensional vectors of length 1), and insert them as the columns of the 3x3 rotation block.
 * Take the position of the origin of `B` in reference frame `A`, and insert it as the first 3 elements of the last column, i.e. the translation part.
 * Fill the last row with `0 0 0 1`
 

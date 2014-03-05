@@ -28,6 +28,12 @@ In order to build the [Round Table](RoundTable), you must install [TypeScript](h
     sudo ln -s /usr/bin/nodejs /usr/bin/node
     sudo npm install -g typescript
 
+If typescript fails to install, please try the following:
+
+    sudo add-apt-repository
+    sudo apt-get update
+    sudo apt-get install nodejs
+
 If you wish to build the `action_editor` tool on the robot, you will also need the package `libncurses-dev`.
 
 ## Configure Git

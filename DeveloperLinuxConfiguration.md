@@ -30,7 +30,7 @@ In order to build the [Round Table](RoundTable), you must install [TypeScript](h
 
 If typescript fails to install, please try the following:
 
-    sudo add-apt-repository
+    sudo add-apt-repository ppa:chris-lea/node.js
     sudo apt-get update
     sudo apt-get install nodejs
 

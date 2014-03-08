@@ -58,6 +58,10 @@ These documents explain how to interface with the `boldhumanoid` executable.
 
 * [Reference Frames](ReferenceFrames)
 
+## Competition
+
+* [Game Checklist](GameChecklist)
+
 ## Misc
 
 * [Useful Links](Links) to miscellaneous relevant resources

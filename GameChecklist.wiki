@@ -1,0 +1,12 @@
+= Game Checklist
+
+This list is to be printed prior a game and to be used to get the bots up and running.
+
+|=|=LUT|=Network|=Controller|
+|Nimue||||
+|Gareth||||
+|Oberon||||
+|Bors||||
+|Dagonet||||
+|Ywain||||
+|Tor||||

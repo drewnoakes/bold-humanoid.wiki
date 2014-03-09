@@ -23,7 +23,7 @@ If, after saving the file and exiting, you're asked _What now?_ then there was a
 
 Install some packages on the robot:
 
-    sudo apt-get install gdb valgrind nginx mbrola mbrola-en1 avahi-daemon wicd-curses beep hexedit htop python3-numpy tree
+    sudo apt-get install gdb valgrind nginx mbrola mbrola-en1 avahi-daemon wicd-curses beep hexedit htop python3-numpy tree v4l-utils
 
 Details:
 

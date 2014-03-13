@@ -7,6 +7,8 @@ We have a login-time bash script for consistent environments on the robots. This
         . ~/.bash_team
     fi
 
+---
+
 # Allow `sudo` without a password
 
 You can specify that the user `darwin` does not have to enter a password when using `sudo`. Be careful with this.
@@ -18,6 +20,8 @@ At the *end* of the file, include the line:
     darwin ALL = NOPASSWD: ALL
 
 If, after saving the file and exiting, you're asked _What now?_ then there was a problem with your edit. Do NOT save the file or you may lock yourself out of the machine.
+
+---
 
 # Packages
 
@@ -34,6 +38,8 @@ Details:
 * `avahi-daemon` is a ZeroConf (Apple Bonjour-like) network discovery tool that broadcasts the robot's hostname on the local network, making it easier to find the robot
 * `wicd-curses` is a command line WiFi network configuration tool
 
+---
+
 # Avahi
 
 Avahi works out of the box, when installed (on the robot as well as on your machine) the robot can be reached via `darwinN.local`.
@@ -49,9 +55,13 @@ To test, run the following on your machine:
 
 To make useful, install `avahi-ui-utils` and run `bssh` to browse ssh servers and start a session with a GUI.
 
+---
+
 # The boldhumanoid executable
 
 The [deploy script](Deployment) copies all resources (including `.bash_team`) to the agent.
+
+---
 
 # Agent configuration
 
@@ -62,6 +72,8 @@ Create the file `configuration-agent.json` in darwin's home directory. Modify th
       "uniform-number": 2,
       "team-number": 3
     }
+
+---
 
 # The boldhumanoid service
 
@@ -78,6 +90,8 @@ Create the file `/etc/init/boldhumanoid.conf` containing:
 After creating this file, run this command to reload config (or reboot the robot):
 
     sudo initctl reload-configuration
+
+---
 
 # nginx
 
@@ -130,6 +144,8 @@ One solution is to edit the nginx configuration (`sudo vim /etc/nginx/nginx.conf
 Then start the service:
 
     sudo service nginx start
+
+---
 
 # Packages and resource monitoring
 

@@ -95,24 +95,47 @@ After creating this file, run this command to reload config (or reboot the robot
 
 # nginx
 
-As the in-built server is quite slow you may prefer to use an lightweight but industrial quality server to serve the files. This will be available even when the boldhumanoid process is not running.
+As the in-built server is quite slow you may prefer to use the lightweight industrial quality server `nginx` (Engine X) to serve the files. This will be available even when the `boldhumanoid` process is not running.
 
     sudo apt-get install nginx
-    sudo vim /etc/nginx/conf.d/bold-humanoid.conf
+    ...
+    $ nginx -v
+    nginx version: nginx/1.4.1 (Ubuntu)
 
-Populate this new, empty config file with:
+With `nginx` installed we must edit the configuration:
 
+    sudo vim /etc/nginx/nginx.conf
+
+Change the `Gzip Settings` section and edit it to contain:
+
+    ##
+    # Gzip Settings
+    ##
+
+    gzip on;
+    gzip_vary on;
+    gzip_proxied any;
+    gzip_disable "msie6";
+    gzip_min_length 1000;
+    gzip_types text/* application/json application/x-javascript application/xml;
+
+This will enable GZip compression of files for browsers that support this encoding, and will dramatically improve load times for such clients. Chrome/Firefox and modern IE all support this.
+
+Now edit the site configuration:
+
+    sudo vim /etc/nginx/sites-available/default
+
+Delete the entire contents of the file, and replace it with:
+
+    index index.html;
+    
     server
     {
-      listen 80 default_server;
-
-      gzip on;
-      gzip_min_length 1000;
-      gzip_types text/* application/json application/x-javascript;
-
-      index index.html;
-      root /home/darwin/www;
+        listen 80 default_server;
+        root /home/darwin/bold-humanoid/www;
     }
+
+_NOTE:_ if you are installing `nginx` on your local workstation, you may need to change the `root` path in the configuration to point to wherever you have checked the `bold-humanoid` repository to.
 
 You can test your configuration file via:
 
@@ -123,27 +146,6 @@ Finally, start the web server.
     sudo service nginx start
 
 Now point your browser at your robot and you should see the _Round Table_ app served on the default HTTP port (80).
-
-### Upgrading to Ubuntu 13.10
-
-nginx is upgraded to version 1.4.1 under Ubuntu Server 13.10. It's possible that nginx fails to start after the upgrade, and testing the configuration gives:
-
-    $ sudo nginx -t
-    nginx: [emerg] a duplicate default server for 0.0.0.0:80 in /etc/nginx/sites-enabled/default:21
-    nginx: configuration file /etc/nginx/nginx.conf test failed
-
-One solution is to edit the nginx configuration (`sudo vim /etc/nginx/nginx.conf`) and comment out the line that searches for server configuration in the `/etc/nginx/sites-enabled` folder (line 72 on my computer):
-
-    ##
-    # Virtual Host Configs
-    ##
-
-    include /etc/nginx/conf.d/*.conf;
-    #include /etc/nginx/sites-enabled/*;
-
-Then start the service:
-
-    sudo service nginx start
 
 ---
 

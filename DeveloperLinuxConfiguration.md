@@ -85,6 +85,17 @@ From now on you can just use `make` to run a build.
 
 If you add a `.cc` file, you will need to add it to the `CMakeLists.txt` file as well.
 
+## Out-of-source builds
+
+It can be useful to build in a directory other than the source root directory. This for instance keeps generated files out of your source tree, and allows you to have a separate build directory for different build targets so you possibly save rebuilding everything if you switch from one to the other. To do this, simply do the following, where we assume you want to build in a directory called `build`:
+
+    mkdir build
+    cd build
+    ccmake ..
+    make
+
+That's it!
+
 ## Parallel builds
 
 When compiling on the Darwin, use `make -j 2` to use both cores. There's a mesage saying `jobserver unavailable` which you can ignore. On your own computer use a higher number if you have more than two cores.

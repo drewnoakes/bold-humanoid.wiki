@@ -94,7 +94,7 @@ It can be useful to build in a directory other than the source root directory. T
     ccmake ..
     make
 
-That's it!
+That's it! Make sure however there is no `CMakeFiles` directory and no `CMakeCache.txt` file in your root directory when running `ccmake`.
 
 ## Parallel builds
 

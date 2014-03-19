@@ -11,10 +11,10 @@ The camera defines a set of controls which we set according to [configuration](C
 * `saturation` - chroma gain (0 to 255)
 * `gain` - ISO sensitivity (0 to 255)
 * `exposure-auto`
-  * 0 = auto exposure time and iris apterture
-  * 1 = manual
-  * 2 = manual exposure, auto iris
-  * 3 = auto exposure manual iris
+    * 0 = auto exposure time and iris apterture
+    * 1 = manual
+    * 2 = manual exposure, auto iris
+    * 3 = auto exposure manual iris
 * `exposure-auto-priority` - whether to dynamically adjust framerate in auto exposure mode (0 = off, 1 = on)
 * `exposure-absolute` - exposure time in 1/10000 seconds, (0 to 10,000)
 * `power-line-frequency` - filter for flicker caused by power line frequency (0 = off, 1 = 50Hz, 2 = 60Hz)

@@ -60,11 +60,11 @@ The order of application of these control values is important due to interaction
     white_balance_temperature_auto (bool)   : default=1 value=0
                               gain (int)    : min=0 max=255 step=1 default=0 value=255
               power_line_frequency (menu)   : min=0 max=2 default=2 value=2
-          white_balance_temperature (int)    : min=0 max=10000 step=10 default=4000 value=2000
-                          sharpness (int)    : min=0 max=255 step=1 default=191 value=191
+         white_balance_temperature (int)    : min=0 max=10000 step=10 default=4000 value=2000
+                         sharpness (int)    : min=0 max=255 step=1 default=191 value=191
             backlight_compensation (int)    : min=0 max=1 step=1 default=1 value=0
-                      exposure_auto (menu)   : min=0 max=3 default=3 value=1
-                  exposure_absolute (int)    : min=1 max=10000 step=1 default=166 value=200
+                     exposure_auto (menu)   : min=0 max=3 default=3 value=1
+                 exposure_absolute (int)    : min=1 max=10000 step=1 default=166 value=200
             exposure_auto_priority (bool)   : default=0 value=0
                       pan_absolute (int)    : min=-36000 max=36000 step=3600 default=0 value=0
-                      tilt_absolute (int)    : min=-36000 max=36000 step=3600 default=0 value=0
+                     tilt_absolute (int)    : min=-36000 max=36000 step=3600 default=0 value=0

@@ -61,6 +61,7 @@ These documents explain how to interface with the `boldhumanoid` executable.
 ## Competition
 
 * [Game Checklist](GameChecklist)
+* [Game Controller](GameController)
 
 ## Misc
 

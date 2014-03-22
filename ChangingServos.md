@@ -15,6 +15,7 @@ Replace servo motors carefully. There are several places to get tripped up! Be s
 Of particular importance is:
 
 * Take the horn off carefully (speak to someone about how to do this.)
+* Don't forget to re-insert the plastic washer. The smoothest side (assuming it may be slightly damaged from prior removal) should face against the metal edge of the horn, away from the plastic casing of the MX28.
 * Be very careful to ensure the alignment of the horn is correct. Carefully position the markers to coincide.
 
 ![Horn alignment](servo-horn-alignment.jpg)

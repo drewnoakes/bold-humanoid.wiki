@@ -1,8 +1,8 @@
-# Connecting to Robots
-
 In Hatfield, the robots are configured to automatically connect to the Bold Hearts (hidden) wifi network. If you connect to this network, you can then work directly with the robots over wifi. The following details configuration you will probably need.
 
-## SSH
+---
+
+# SSH
 
 If you don't have an SSH key on your computer, you'll need to generate one.
 
@@ -10,13 +10,17 @@ If you don't have an SSH key on your computer, you'll need to generate one.
 
 Just accept the defaults. You don't need to enter a passphrase, so just leave it blank.
 
-## Resolving host names
+---
+
+# Resolving host names
 
 Install `avahi-daemon` on your computer as described in [DeveloperLinuxConfiguration](DeveloperLinuxConfiguration). Avahi allows discovery of the robots by their host names directly.
 
 The robots will then be reachable via `darwin1.local`, `darwin2.local`, and so on.
 
-## Always connecting as the `darwin` user
+---
+
+# Always connecting as the `darwin` user
 
 Create (or edit) `~/.ssh/config` containing to include the following:
 
@@ -48,7 +52,9 @@ Create (or edit) `~/.ssh/config` containing to include the following:
       HostName darwin7.local
       User darwin
 
-## Avoiding passwords when using SSH
+---
+
+# Avoiding passwords when using SSH
 
 You can copy your public key onto the robots so that they don't require you to enter the password each time you connect.
 
@@ -58,6 +64,8 @@ You'll have to enter your password during the ID copy, but once this is done you
 
     ssh <darwin-name>
 
-## Disconnecting from a hung SSH session
+---
+
+# Disconnecting from a hung SSH session
 
 If the SSH session hangs, you can close the connection from the client by pressing `Enter`, `~`, `.`.

@@ -29,11 +29,15 @@ Go to the `dxl_monitor` folder.
 
     cd /darwin/Linux/project/dxl_monitor
 
-Check if the program has been built using `ll` (look for the `dxl_monitor` executable) and if it hasn't yet been built, run `make` to build it.
+Check if the program has been built using `ll` (look for the `dxl_monitor*` executable) and if it hasn't yet been built, run `make` to build it.
 
 Start the Dynamixel monitor
 
     sudo ./dxl_monitor
+
+You should see a screen like this:
+
+![dxl_monitor screenshot](dxl-monitor-screenshot-01.png)
 
 Copy the ID of servo 1 to another ID from 21 - 199, I use 39
 

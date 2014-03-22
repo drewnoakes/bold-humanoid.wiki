@@ -17,6 +17,9 @@ All hardware changes must be performed by two people, carefully checked and reco
 
 
 ---
+---
+
+# Change Log
 
 ### 2014-03-22 — Gareth (Drew & Sander)
 

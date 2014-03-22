@@ -1,4 +1,4 @@
-All hardware changes must be performed by two people, carefully checked and recorded in detail on this wiki page at the bottom of the list
+All hardware changes must be performed by two people, carefully checked and recorded in detail on this wiki page.
 
 
 # Template
@@ -33,7 +33,7 @@ All hardware changes must be performed by two people, carefully checked and reco
 
 ---
 
-## 2014-02-19 — Gareth (Drew and Dan)
+## 2014-02-19 — Gareth (Drew & Dan)
 
 * ID 12 joint (left hip pitch) is jammed (stuck) in seated position.
 * Disassembled hip to take out motor.
@@ -44,7 +44,7 @@ All hardware changes must be performed by two people, carefully checked and reco
 
 ---
 
-## 2014-02-19 — Bors (Dan and Drew)
+## 2014-02-19 — Bors (Dan & Drew)
 
 * Fixed direction of arms as they were put on 90 degrees incorrectly.
 * Removed sheared screws with Dremel.

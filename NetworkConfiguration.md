@@ -14,6 +14,7 @@ For wired connections, the bots use the `192.168.123.*` subnet instead.
 
 # Router WAN Settings
 
+    Mac 00:16:01:AF:4A:CE
     IP 147.197.232.7
     Mask 255.255.248.0
     Gateway 147.197.232.1

@@ -1,36 +1,35 @@
-= Template
+All hardware changes must be performed by two people, carefully checked and recorded in detail on this wiki page at the bottom of the list
+
+
+# Template
 
 ---
 
-=== yyyy-mm-dd — Robot (Both people's names)
+### yyyy-mm-dd — Robot (Both people's names)
 
 * Detailed description of work performed
 * Use bullet points if required
 
 **Status:** Notes about the status of the robot after your changes
 
+
+
+
+
 ---
 
-All hardware changes must be performed by two people, carefully checked and recorded in detail on this wiki page at the bottom of the list
+### 2014-03-22 — Gareth (Drew & Sander)
 
+* Replaced hip joint (ID 12) after previous disassembly, assigned ID to new MX28 and updated [process for doing so](MX28) on the wiki with some more info and screenshots.
+* Checked screws in the legs. All looked good.
 
-=== 2014-02-16 — Bors (Sander & Drew)
+**Status:** Took Gareth for a run around the field and he looks really good.
+* His left arm roll joint is damaged and should be replaced at some point, however we are running low on replacement servos.
+* Need to buy some replacement servos.
 
-* Fix orientation of head tilt joint (20) as it was replaced in the wrong direction, and wired incorrectly
-* Replace missing bolts in head
-* Remove and reattach arms such that pitch is correctly centered at zero
+---
 
-**Status: ** Head tilt working correctly after testing; arms not able to get off due to bolts glued in, needs continued another time with better tools (hardened pliers)
-
-=== 2014-02-19 — Bors (Dan and Drew)
-
-* Fixed direction of arms as they were put on 90 degrees incorrectly.
-* Removed sheared screws with Dremel.
-* Tightened arms screws as arm screws feel out during operation.
-
-**Status:** Changes to bot are working.
-
-=== 2014-02-19 — Gareth (Drew and Dan)
+### 2014-02-19 — Gareth (Drew and Dan)
 
 * ID 12 joint (left hip pitch) is jammed (stuck) in seated position.
 * Disassembled hip to take out motor.
@@ -39,11 +38,22 @@ All hardware changes must be performed by two people, carefully checked and reco
 
 **Status:** Motor disassembled on desk. Too late here to reassemble as I have to get back to London. Will research more about stuck MX28 motors.
 
-=== 2014-03-22 — Gareth (Drew & Sander)
+---
 
-* Replaced hip joint (ID 12) after previous disassembly, assigned ID to new MX28 and updated [process for doing so](MX28) on the wiki with some more info and screenshots.
-* Checked screws in the legs. All looked good.
+### 2014-02-19 — Bors (Dan and Drew)
 
-**Status:** Took Gareth for a run around the field and he looks really good.
-* His left arm roll joint is damaged and should be replaced at some point, however we are running low on replacement servos.
-* Need to buy some replacement servos.
+* Fixed direction of arms as they were put on 90 degrees incorrectly.
+* Removed sheared screws with Dremel.
+* Tightened arms screws as arm screws feel out during operation.
+
+**Status:** Changes to bot are working.
+
+---
+
+### 2014-02-16 — Bors (Sander & Drew)
+
+* Fix orientation of head tilt joint (20) as it was replaced in the wrong direction, and wired incorrectly
+* Replace missing bolts in head
+* Remove and reattach arms such that pitch is correctly centered at zero
+
+**Status: ** Head tilt working correctly after testing; arms not able to get off due to bolts glued in, needs continued another time with better tools (hardened pliers)

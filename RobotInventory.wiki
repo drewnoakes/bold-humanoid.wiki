@@ -1,13 +1,13 @@
 = Names
 
 |=|=Full Name|=DNS Names|=IP Address|
-|Nimue|Nimue, Lady of the lake|darwin1, nimue|192.168.*.1|
-|Gareth|Sir Gareth Goodhands|darwin2, gareth|192.168.*.2|
-|Oberon|Sir Oberon, King of Shadows and Fairies|darwin3, oberon|192.168.*.3|
-|Bors|Sir Bors the Younger|darwin4, bors|192.168.*.4|
-|Dagonet|Sir Dagonet, the Court Jester|darwin5, dagonet|192.168.*.5|
-|Ywain|Sir Ywain the Adventurous/Bastard|darwin6, ywain|192.168.*.6|
-|Tor|Sir Tor, Son of Ars|darwin7, tor|192.168.*.7|
+|Nimue|Nimue, Lady of the lake|darwin1.local, nimue|192.168.*.1|
+|Gareth|Sir Gareth Goodhands|darwin2.local, gareth|192.168.*.2|
+|Oberon|Sir Oberon, King of Shadows and Fairies|darwin3.local, oberon|192.168.*.3|
+|Bors|Sir Bors the Younger|darwin4.local, bors|192.168.*.4|
+|Dagonet|Sir Dagonet, the Court Jester|darwin5.local, dagonet|192.168.*.5|
+|Ywain|Sir Ywain the Adventurous/Bastard|darwin6.local, ywain|192.168.*.6|
+|Tor|Sir Tor, Son of Ars|darwin7.local, tor|192.168.*.7|
 
 = Status
 

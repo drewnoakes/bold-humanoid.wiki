@@ -49,9 +49,9 @@ These documents explain how to interface with the `boldhumanoid` executable.
 
 ## Hardware
 
-* [Changing Servos](ChangingServos) how to change the servos and assign an ID
+* [CM730](CM730) the interface to the robot's sensors and actuators
+* [MX28](MX28) information about the servo motors, such as how to change them and assign IDs
 * [IMU](IMU) the inertial measurement hardware
-* [CM730 Protocol](CM730) the interface to the robot's sensors and actuators
 * [Kinematics](Kinematics) dimensions, orientations and relative positions of body parts
 * [Camera](Camera) information about the webcam used for vision
 

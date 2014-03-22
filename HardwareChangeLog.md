@@ -5,7 +5,7 @@ All hardware changes must be performed by two people, carefully checked and reco
 
 ---
 
-### yyyy-mm-dd — Robot (Both people's names)
+## yyyy-mm-dd — Robot (Both people's names)
 
 * Detailed description of work performed
 * Use bullet points if required
@@ -22,7 +22,7 @@ All hardware changes must be performed by two people, carefully checked and reco
 
 # Change Log
 
-### 2014-03-22 — Gareth (Drew & Sander)
+## 2014-03-22 — Gareth (Drew & Sander)
 
 * Replaced hip joint (ID 12) after previous disassembly, assigned ID to new MX28 and updated [process for doing so](MX28) on the wiki with some more info and screenshots.
 * Checked screws in the legs. All looked good.
@@ -33,7 +33,7 @@ All hardware changes must be performed by two people, carefully checked and reco
 
 ---
 
-### 2014-02-19 — Gareth (Drew and Dan)
+## 2014-02-19 — Gareth (Drew and Dan)
 
 * ID 12 joint (left hip pitch) is jammed (stuck) in seated position.
 * Disassembled hip to take out motor.
@@ -44,7 +44,7 @@ All hardware changes must be performed by two people, carefully checked and reco
 
 ---
 
-### 2014-02-19 — Bors (Dan and Drew)
+## 2014-02-19 — Bors (Dan and Drew)
 
 * Fixed direction of arms as they were put on 90 degrees incorrectly.
 * Removed sheared screws with Dremel.
@@ -54,7 +54,7 @@ All hardware changes must be performed by two people, carefully checked and reco
 
 ---
 
-### 2014-02-16 — Bors (Sander & Drew)
+## 2014-02-16 — Bors (Sander & Drew)
 
 * Fix orientation of head tilt joint (20) as it was replaced in the wrong direction, and wired incorrectly
 * Replace missing bolts in head

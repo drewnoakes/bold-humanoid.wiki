@@ -97,7 +97,7 @@ All hardware changes must be performed by two people, carefully checked and reco
 **Status** 
 * Motor disassembled on desk. Too late here to reassemble as I have to get back to London. Will research more about stuck MX28 motors.
 
-=== yyyy-mm-dd
+=== 2014-03-22
 
 **Persons** Drew & Sander
 

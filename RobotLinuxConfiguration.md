@@ -1,3 +1,27 @@
+# Ubuntu Server installation
+
+We are currently using Ubuntu 13.10 Server on the robots. As they are 32-bit computers, we use the i386 version.
+
+Follow these steps to perform a clean install on a robot. This will completely erase the bot, resulting in a fresh install.
+
+* Download the [ISO file](http://releases.ubuntu.com/13.10/).
+* Use Ubuntu's _Startup Disk Creator_ to create a bootable USB key.
+* Place this USB key into the robot, put in a LAN cable that provides internet access via DHCP, and turn the robot on.
+* The bot should boot off the USB key automatically (if not, you'll need to go into the BIOS and enable this.)
+* Select the English language and UK keyboard, etc.
+* You will have to choose a hostname. We use names such as `darwin4`. Check the [robot inventory page](RobotInventory) to see which name to use.
+* The username should be `darwin`. Ask someone what password to use if you are not sure.
+* Do not encrypt the home directory.
+* Replace the entire 3.8 GB volume drive using the LVM (guided) option.
+* No proxy (unless you know otherwise.)
+* No automatic updates.
+* Select the _OpenSSH Server_ so we can connect to the bot via SSH.
+* Wait a while for everything to copy over.
+* Install GRUB into the MBR.
+* When the system reboots, remove the USB key.
+
+---
+
 # Bash configuration
 
 We have a login-time bash script for consistent environments on the robots. This script is the `.bash_team` file, which we keep in version control. Append the following text to `~/.bashrc`:

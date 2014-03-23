@@ -4,7 +4,7 @@ We are currently using Ubuntu 13.10 Server on the robots. As they are 32-bit com
 
 Follow these steps to perform a clean install on a robot. This will completely erase the bot, resulting in a fresh install.
 
-* Download the [ISO file](http://releases.ubuntu.com/13.10/).
+* Download the [ISO file](http://releases.ubuntu.com/13.10/) `ubuntu-13.10-server-i386.iso`.
 * Use Ubuntu's _Startup Disk Creator_ to create a bootable USB key.
 * Place this USB key into the robot, put in a LAN cable that provides internet access via DHCP, and turn the robot on.
 * The bot should boot off the USB key automatically (if not, you'll need to go into the BIOS and enable this.)

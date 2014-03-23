@@ -20,6 +20,14 @@ Follow these steps to perform a clean install on a robot. This will completely e
 * Install GRUB into the MBR.
 * When the system reboots, remove the USB key.
 
+Once rebooted, run the following general housekeeping:
+
+    sudo apt-get update
+    sudo apt-get upgrade
+    sudo apt-get dist-upgrade
+
+If a `dist-upgrade` is done, reboot and uninstall old kernel(s). Use `uname -a` and `ls /boot` to verify there aren't any old versions kicking about.
+
 ---
 
 # Bash configuration
@@ -30,6 +38,10 @@ We have a login-time bash script for consistent environments on the robots. This
     if [ -f ~/.bash_team ]; then
         . ~/.bash_team
     fi
+
+It's also nice to turn colour prompts on by uncommenting the line:
+
+    force_color_prompt=yes
 
 ---
 
@@ -170,6 +182,12 @@ Finally, start the web server.
     sudo service nginx start
 
 Now point your browser at your robot and you should see the _Round Table_ app served on the default HTTP port (80).
+
+---
+
+# Install and build Robotis tools
+
+** TODO **
 
 ---
 

@@ -22,6 +22,18 @@ All hardware changes must be performed by two people, carefully checked and reco
 
 # Change Log
 
+
+---
+
+## 2014-03-23 — Oberon (Drew)
+
+* Oberon has been completely unusable for a few months
+* Taken bot home to connect to monitor there
+* Complete reinstall of OS (13.10)
+* Update guidelines on [robot linux configuration](RobotLinuxConfiguration)
+
+**Status:** Operating system runs again. Able to SSH onto bot. However still disassembled, and the head tilt motor appears to be broken.
+
 ## 2014-03-22 — Gareth (Drew & Sander)
 
 * Replaced hip joint (ID 12) after previous disassembly, assigned ID to new MX28 and updated [process for doing so](MX28) on the wiki with some more info and screenshots.

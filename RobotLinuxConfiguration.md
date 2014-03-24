@@ -208,7 +208,17 @@ Now point your browser at your robot and you should see the _Round Table_ app se
 
 # Install and build Robotis tools
 
-** TODO **
+Robotis provides a set of tools which are useful for various tasks such as assigning IDs to [MX28 servos](MX28), editing the binary motion scripts and running their demos.
+
+Compiling them requires installing several additional packages which take up a fair amount of disk space on the space-constrained bot.
+
+So instead a tar file containing the source and compiled versions of the tools is available in the [downloads page](https://bitbucket.org/boldhearts/bold-humanoid/downloads).
+
+If you need to compile them, the original source is available via SVN on [SourceForge](http://sourceforge.net/projects/darwinop/).
+
+Some extra packages are required in order to build them:
+
+    sudo apt-get install build-essential libjpeg-dev libncurses5-dev
 
 ---
 

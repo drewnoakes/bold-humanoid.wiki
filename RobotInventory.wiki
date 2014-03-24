@@ -37,8 +37,8 @@ See [[Packages|the package list]] to see which packages are installed on each bo
 
 === Oberon
 
+* Crunchy right shoulder roll joint
 * Fresh 13.10 install (2014-03-24), which differs from other agents that were upgraded incrementally from the default Robotis image
-* Missing camera cable (swapped for damaged)
 
 === Bors
 

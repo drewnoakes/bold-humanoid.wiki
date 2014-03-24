@@ -98,6 +98,18 @@ Details:
 
 ---
 
+# Audio
+
+Add the `darwin` user to the `audio` group:
+
+    sudo addgroup darwin audio
+
+Then use `alsamixer` to set the audio level. All channels should be muted except for `Master` and `Surround`. Test the sound by running `espeak hello`.
+
+For more information, see the [audio page](Audio).
+
+---
+
 # Avahi
 
 Avahi works out of the box, when installed (on the robot as well as on your machine) the robot can be reached via `darwinN.local`.

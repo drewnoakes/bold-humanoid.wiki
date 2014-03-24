@@ -22,6 +22,12 @@ All hardware changes must be performed by two people, carefully checked and reco
 
 # Change Log
 
+## 2014-03-24 — Oberon (Drew)
+
+* Replaced head tilt servo (ID20) with a brand new one
+* Reassembled torso
+
+**Status:** Head tilt working again. No one around to verify this change, so will ask someone to do so at the next team meetup. Seems we finally have Oberon back on the team!
 
 ---
 
@@ -33,6 +39,8 @@ All hardware changes must be performed by two people, carefully checked and reco
 * Update guidelines on [robot linux configuration](RobotLinuxConfiguration)
 
 **Status:** Operating system runs again. Able to SSH onto bot. However still disassembled, and the head tilt motor appears to be broken.
+
+---
 
 ## 2014-03-22 — Gareth (Drew & Sander)
 

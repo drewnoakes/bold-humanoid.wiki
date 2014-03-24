@@ -54,4 +54,4 @@ See [[Packages|the package list]] to see which packages are installed on each bo
 
 = Change Log
 
-All hardware changes must be performed by two people, carefully checked and recorded in the [Hardware Change Log](HardwareChangeLog).
+All hardware changes must be performed by two people, carefully checked and recorded in the [[HardwareChangeLog|Hardware Change Log]].

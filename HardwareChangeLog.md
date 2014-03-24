@@ -39,7 +39,9 @@ All hardware changes must be performed by two people, carefully checked and reco
 * Replaced hip joint (ID 12) after previous disassembly, assigned ID to new MX28 and updated [process for doing so](MX28) on the wiki with some more info and screenshots.
 * Checked screws in the legs. All looked good.
 
-**Status:** Took Gareth for a run around the field and he looks really good.
+**Status:**
+
+* Took Gareth for a run around the field and he looks really good.
 * His left arm roll joint is damaged and should be replaced at some point, however we are running low on replacement servos.
 * Need to buy some replacement servos.
 

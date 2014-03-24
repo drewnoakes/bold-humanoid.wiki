@@ -65,6 +65,8 @@ Install some packages on the robot:
 
     sudo apt-get install gdb valgrind nginx mbrola mbrola-en1 avahi-daemon wicd-curses beep hexedit htop python3-numpy tree v4l-utils
 
+The installation of `wicd-curses` will prompt you to add users to the `netdev` group. Be sure to check the `darwin` user (with the space key) before continuing.
+
 Details:
 
 * `gdb` is useful for debugging crashes, setting breakpoints, and so on
@@ -127,6 +129,14 @@ After creating this file, run this command to reload config (or reboot the robot
 
     sudo initctl reload-configuration
 
+The service will now automatically start when the robot boots, and may be manually controlled via commands such as:
+
+    sudo start boldhumanoid
+    sudo stop boldhumanoid
+    sudo restart boldhumanoid
+
+We also have the `bh` script that allows performing these actions both locally and remotely in fewer keystrokes.
+
 ---
 
 # nginx
@@ -157,11 +167,15 @@ Change the `Gzip Settings` section and edit it to contain:
 
 This will enable GZip compression of files for browsers that support this encoding, and will dramatically improve load times for such clients. Chrome/Firefox and modern IE all support this.
 
+Back up the default configuration into its parent directory with:
+
+    sudo mv /etc/nginx/sites-available/default /etc/nginx/sites-available-default.bak
+
 Now edit the site configuration:
 
     sudo vim /etc/nginx/sites-available/default
 
-Delete the entire contents of the file, and replace it with:
+The file should be empty. Populate it with:
 
     index index.html;
     
@@ -175,7 +189,9 @@ _NOTE:_ if you are installing `nginx` on your local workstation, you may need to
 
 You can test your configuration file via:
 
-    sudo nginx -t
+    $ sudo nginx -t
+    nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+    nginx: configuration file /etc/nginx/nginx.conf test is successful
 
 Finally, start the web server.
 

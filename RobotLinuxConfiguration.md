@@ -182,7 +182,7 @@ The file should be empty. Populate it with:
     server
     {
         listen 80 default_server;
-        root /home/darwin/bold-humanoid/www;
+        root /home/darwin/www;
     }
 
 _NOTE:_ if you are installing `nginx` on your local workstation, you may need to change the `root` path in the configuration to point to wherever you have checked the `bold-humanoid` repository to.

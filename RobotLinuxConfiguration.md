@@ -61,25 +61,40 @@ If, after saving the file and exiting, you're asked _What now?_ then there was a
 
 # Packages
 
-Install some packages on the robot:
+Install some packages on the robot.
 
-    sudo apt-get install gdb valgrind nginx libopencv-core2.4 libopencv-highgui2.4 \
-       espeak libespeak1 mbrola mbrola-en1 alsa-utils avahi-daemon wicd-curses beep \
-       hexedit htop python3-numpy tree v4l-utils
+### Utilities
 
-The installation of `wicd-curses` will prompt you to add users to the `netdev` group. Be sure to check the `darwin` user (with the space key) before continuing.
-
-If after installing audio tools you see errors related to ALSA lib (test via `espeak hello`) then you may just need to reboot.
+    sudo apt-get install gdb valgrind nginx espeak mbrola mbrola-en1 alsa-utils avahi-daemon \
+                         wicd-curses beep hexedit htop tree v4l-utils
 
 Details:
 
 * `gdb` is useful for debugging crashes, setting breakpoints, and so on
 * `valgrind` is useful for finding invalid memory usage, etc
 * `nginx` is a web server used for [Round Table](RoundTable)
-* `libopencv-core2.4` and `libopencv-highgui2.4` is used by our executable
 * `mbrola` and `mbrola-en1` is a nice synthesis package for our robots' voices
+* `alsa-utils` includes tools such as `alsamixer` which helps control [audio](Audio)
 * `avahi-daemon` is a ZeroConf (Apple Bonjour-like) network discovery tool that broadcasts the robot's hostname on the local network, making it easier to find the robot
 * `wicd-curses` is a command line WiFi network configuration tool
+* `htop` is a nice replacement for `top`
+* `tree` is a convenient way of viewing a directory structure
+* `v4l-utils` shows information about connected [cameras](Camera)
+
+The installation of `wicd-curses` will prompt you to add users to the `netdev` group. Be sure to check the `darwin` user (with the space key) before continuing.
+
+If after installing audio tools you see errors related to ALSA lib (test via `espeak hello`) then you may just need to reboot.
+
+### Libraries
+
+    sudo apt-get install libopencv-core2.4 libopencv-highgui2.4 libespeak1 python3-numpy libjpeg8 libncurses5
+
+Details:
+
+* `libopencv-core2.4` and `libopencv-highgui2.4` is used by our executable
+* `libespeak1` is used for our agent's voice
+* `python3-numpy` is required for Python scripting
+* `libjpeg8` and `libcurses5` are used by the Robotis tools
 
 ---
 

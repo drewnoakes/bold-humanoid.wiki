@@ -16,7 +16,7 @@ Please update this list if you find others.
 
 * [darwin1](robot-details/darwin1.txt) TODO
 * [darwin2](robot-details/darwin2.txt) 
-* [darwin3](robot-details/darwin3.txt) TODO
+* [darwin3](robot-details/darwin3.txt)
 * [darwin4](robot-details/darwin4.txt) 
 * [darwin5](robot-details/darwin5.txt) 
 * [darwin6](robot-details/darwin6.txt)

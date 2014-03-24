@@ -14,7 +14,7 @@
 |=|=Ubuntu Server|=Kernel
 |Nimue|13.10|3.11.0-15-generic
 |Gareth|13.10|3.11.0-14-generic
-|Oberon|13.04|3.8.0-21
+|Oberon|13.10|3.11.0-18-generic
 |Bors|13.10|3.11.0-14-generic
 |Dagonet|13.10|3.11.0-14-generic
 |Ywain|13.10|3.11.0-14-generic
@@ -37,7 +37,7 @@ See [[Packages|the package list]] to see which packages are installed on each bo
 
 === Oberon
 
-* OS in the middle of being re-installed
+* Fresh 13.10 install (2014-03-24), which differs from other agents that were upgraded incrementally from the default Robotis image
 * Missing camera cable (swapped for damaged)
 
 === Bors
@@ -49,6 +49,7 @@ See [[Packages|the package list]] to see which packages are installed on each bo
 
 === Tor
 
+* Seems to fall over a lot more than other robots -- check the work done during a foot motor replacement for errors
 
 
 = Change Log

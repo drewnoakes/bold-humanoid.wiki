@@ -1,14 +1,28 @@
-# Un-bootable Darwin fix #
+# Un-bootable Darwin fix
 
-## Most probable cause ##
+If after turning on a robot it does not show any sign of life after a minute or two, there are a few things to try.
 
-Power cable knocked out whilst switched on.
+First of all, attempt to [connect to the robot](Connectivity).
 
-## Seen ##
+## Debugging
 
-Doesn't boot into Ubuntu Server. Appears unresponsive to the 'pressing enter' technique.
+If you are able to connect, then it's probable that the `boldhumanoid` executable is crashing at startup. 
 
-## Solution ##
+* Determine if the service is running. If so, stop it.
+* Attempt running the process manually using `sudo ./boldhumanoid` and check for any error messages.
+* If an error message is provided, use it to take appropriate action.
+
+If no error message is provided and the process exits suddenly, there is likely a segfault or some other issue that requires debugging. Use the [instructions provided here](Debugging) to debug the issue.
+
+## Stuck on grub
+
+If you were unable to connect via SSH, then the robot may be stuck on the grub menu. You will need to plug in a USB keyboard and press the enter key.
+
+The most probable cause of boot failure is ungraceful shutdown, usually due to a loose power cable rapidly turning the robot's power on and off. Always run the robot with a battery connected to prevent this problem.
+
+## If you are still having problems
+
+If you are unable to connect via SSH, and pressing the enter key does not help, then you will need to boot into an OS on a USB key to further debug the problem. This will require an external monitor and keyboard.
 
 * Create a USB bootable flash drive with the version of Ubuntu the Darwin is running.
 
@@ -22,12 +36,10 @@ Doesn't boot into Ubuntu Server. Appears unresponsive to the 'pressing enter' te
 
 * Mount the partition
 
-* Execute in installer enviroment
+* Execute in installer environment
 
 * Once logged in as root, type 'chroot /target'. This should set the current root as the target.
 
 * Safely shutdown the Darwin and test to see if you are booted into Ubuntu automatically.
 
-## Additional Steps ##
-
-If you recieve any error messages and it fails to fully load, let Ubuntu fix these errors automatically.
+If you receive any error messages and it fails to fully load, let Ubuntu fix these errors automatically.

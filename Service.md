@@ -8,7 +8,14 @@ See [Robot Linux Configuration](RobotLinuxConfiguration) for how to install the 
 
 # Controlling the service
 
-You can use the following commands to stop, restart, start and query the agent daemon, respectively:
+The `bh` script offers the most convenient way to start and stop the service both remotely and locally. For example:
+
+    bh stop
+    bh stop 4
+    bh start
+    bh start 1 2 3 4
+
+Alternatively you may use the following commands to stop, restart, start and query the agent daemon, respectively:
 
     sudo stop boldhumanoid
     sudo restart boldhumanoid
@@ -17,13 +24,13 @@ You can use the following commands to stop, restart, start and query the agent d
 
 # Configuration
 
-**TODO** Add `BOLDHUMANOID_CONFIG` environment variable to specify the configuration file and move uniform number/team number into a layered config file system
+By default, the `boldhumanoid` process attempts to load the `configuration-agent.json` file located in the same directory.
 
-The `boldhumanoid` uses this variable unless the `-c` command line option is provided. If neither the command line switch nor the environment variable are set, an error code will be returned.
+When running the process manually, a different configuration file may be provided using the `-c` option.
 
 # Logs
 
-The `boldhumanoid` service appends both stdout and stderr to the file `/home/darwin/log`. This may be tracked in realtime by running `tail -f log` in the home directory on the robot.
+The `boldhumanoid` service appends both stdout and stderr to the file `/home/darwin/log`. This may be tracked in real time by running `tail -f log` in the home directory on the robot.
 
 Log files do not automatically roll, so may need to be deleted from time to time.
 

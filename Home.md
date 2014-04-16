@@ -11,6 +11,7 @@ We use [Trello](https://trello.com/boldhearts) for collaborative planning. If yo
 * [Robot Care](RobotCare) read this before touching any of the robot hardware
 * [Robot Inventory](RobotInventory) information about each of the robots
 * [Batteries](Batteries) information on what batteries we have, and their proper care and usage
+* [Transformers](Transformers) used for charging batteries and running robots on DC power
 
 ## Software Development
 

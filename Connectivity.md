@@ -1,8 +1,16 @@
 In Hatfield, the robots are configured to automatically connect to the Bold Hearts (hidden) wifi network. If you connect to this network, you can then work directly with the robots over wifi. The following details configuration you will probably need.
 
+# Connecting
+
+Once your computer is properly configured, you can connect to a robot directly using SSH:
+
+    ssh darwin4.local
+
+You may substitute the number depending upon the robot you are connecting to.
+
 ---
 
-# SSH
+# Generating an SSH key
 
 If you don't have an SSH key on your computer, you'll need to generate one.
 

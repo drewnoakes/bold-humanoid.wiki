@@ -1,6 +1,6 @@
-# Robot DNS/IPs
+# Robot IPs
 
-Over Wifi, the following addresses hold:
+Over wifi and on the `Bold Hearts` SSID, the following addresses hold:
 
     192.168.176.1 darwin1 nimue
     192.168.176.2 darwin2 gareth
@@ -12,7 +12,27 @@ Over Wifi, the following addresses hold:
 
 For wired connections, the bots use the `192.168.123.*` subnet instead.
 
-# Router WAN Settings
+# Competition settings
+
+During a competition, it is important to have the bots configured on the team's assigned subnet, and to automatically connect to the correct wifi network.
+
+To configure:
+
+    wicd-curses
+
+![Robot's WICD configuration](robot-wicd-config.png)
+
+Ensure the IP address contains the correct subnet in the third position, and the robot's number (`darwinN` number, not uniform number) in the fourth (final) position.
+
+The netmask must also be `255.255.0.0`.
+
+Do not enable `Use these settings for all networks sharing this essid` to avoid hopping between network devices, but to enable `Automatically connect to this network` so that if a robot reboots, it will connect correctly.
+
+During competitions, it is important to turn off the `Bold Hearts` wifi so that bots do not automatically connect to that network instead.
+
+# Hatfield Router Settings
+
+These settings permit a router in Hatfield internet access.
 
     Mac 00:16:01:AF:4A:CE
     IP 147.197.232.7

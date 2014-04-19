@@ -1,4 +1,4 @@
-Data as of Sat Apr 19 19:29:28 BST 2014 on darwin1
+Data as of Sat Apr 19 19:45:32 BST 2014 on darwin1
 
 Distributor ID:	Ubuntu
 Description:	Ubuntu 13.10
@@ -6,9 +6,10 @@ Release:	13.10
 Codename:	saucy
 
 Filesystem                Size  Used Avail Use% Mounted on
-/dev/mapper/darwin1-root  2.5G  1.9G  456M  81% /
+/dev/mapper/darwin1-root  2.5G  2.2G  195M  92% /
 
 345M	/home/darwin
+59M	/boot
 
 /etc/network/interfaces
 
@@ -589,15 +590,19 @@ libxvmc1                                	      79	2:1.0.7-1ubuntu2
 libxxf86dga1                            	      58	2:1.1.4-1
 libxxf86vm1                             	      58	1:1.1.3-1
 linux-firmware                          	   48928	1.116.2
-linux-generic                           	      33	3.11.0.15.16
-linux-generic-pae                       	      33	3.11.0.15.16
+linux-generic                           	      33	3.11.0.19.20
+linux-generic-pae                       	      33	3.11.0.19.20
 linux-headers-3.11.0-15                 	   60742	3.11.0-15.25
 linux-headers-3.11.0-15-generic         	   12316	3.11.0-15.25
-linux-headers-generic                   	      33	3.11.0.15.16
+linux-headers-3.11.0-19                 	   60781	3.11.0-19.33
+linux-headers-3.11.0-19-generic         	   12347	3.11.0-19.33
+linux-headers-generic                   	      33	3.11.0.19.20
 linux-image-3.11.0-15-generic           	   30226	3.11.0-15.25
+linux-image-3.11.0-19-generic           	   30290	3.11.0-19.33
 linux-image-extra-3.11.0-15-generic     	  103214	3.11.0-15.25
-linux-image-generic                     	      33	3.11.0.15.16
-linux-image-generic-pae                 	      33	3.11.0.15.16
+linux-image-extra-3.11.0-19-generic     	  103301	3.11.0-19.33
+linux-image-generic                     	      33	3.11.0.19.20
+linux-image-generic-pae                 	      33	3.11.0.19.20
 linux-libc-dev                          	    3401	3.11.0-19.33
 linux-sound-base                        	      96	1.0.25+dfsg-0ubuntu4
 locales                                 	    9012	2.13+git20120306-9

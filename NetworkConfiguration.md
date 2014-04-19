@@ -46,7 +46,7 @@ These settings permit a router in Hatfield internet access.
 These assignments avoid conflicts with the robots.
 
 * Drew's laptop - 36 wireless, 37 wired
-* Dan's laptop - 62 wireless, 63 wired
+* Dan's laptop - 62 wireless, 99 wired
 * 77 - Ismael's laptop
 * 93 - Ollie's laptop
 

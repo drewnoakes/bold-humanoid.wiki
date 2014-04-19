@@ -2,25 +2,19 @@
 
 We maintain lists of the packages installed on each robot as text files in this repository.
 
-## Required packages
+The set of required packages is described on the [robot Linux configuration](RobotLinuxConfiguration) page.
 
 We do not perform builds on the robots, so no `-dev` packages are installed.
 
-Known requirements, beyond core operating system:
-
-    libopencv-core2.4 libopencv-highgui2.4 libespeak mbrola-en1
-
-Please update this list if you find others.
-
 ## Packages that are actually installed
 
-* [darwin1](robot-details/darwin1.txt) TODO
+* [darwin1](robot-details/darwin1.txt)
 * [darwin2](robot-details/darwin2.txt) 
 * [darwin3](robot-details/darwin3.txt)
 * [darwin4](robot-details/darwin4.txt) 
 * [darwin5](robot-details/darwin5.txt) 
 * [darwin6](robot-details/darwin6.txt)
-* [darwin7](robot-details/darwin7.txt) (has a minimal set of packages that may be used for comparison with other bots)
+* [darwin7](robot-details/darwin7.txt)
 
 ## Updating these files
 

@@ -20,6 +20,14 @@ If you were unable to connect via SSH, then the robot may be stuck on the grub m
 
 The most probable cause of boot failure is ungraceful shutdown, usually due to a loose power cable rapidly turning the robot's power on and off. Always run the robot with a battery connected to prevent this problem.
 
+## Visual Look
+
+The chances are that it will be booting into at least the BIOS (if not the problem really is serious). Simply plug a HDMI cable and USB keyboard into the bot. Some HDMI screens don't tend to work so well after getting past BIOS, but most USB keyboards and bluetooth keyboards appear to work well when using the bot.
+
+This is likely to display the 'stuck on grub issue', but sometimes it's difficult to get the timing correct. This should give much more detailed information about whether the system needs wiping or not.
+
+If you can log in as 'darwin', check ifconfig to see what the bot has connected to, the interfaces file for abnormal entries and the settings on wicd-curses. It's likely that one of these is wrong.
+
 ## If you are still having problems
 
 If you are unable to connect via SSH, and pressing the enter key does not help, then you will need to boot into an OS on a USB key to further debug the problem. This will require an external monitor and keyboard.

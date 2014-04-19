@@ -11,16 +11,14 @@
 
 = Status
 
-|=|=Ubuntu Server|=Kernel
-|Nimue|13.10|3.11.0-15-generic
-|Gareth|13.10|3.11.0-14-generic
-|Oberon|13.10|3.11.0-18-generic
-|Bors|13.10|3.11.0-14-generic
-|Dagonet|13.10|3.11.0-14-generic
-|Ywain|13.10|3.11.0-14-generic
-|Tor|13.10|3.11.0-15-generic
-
-See [[Packages|the package list]] to see which packages are installed on each bot.
+|=|=Ubuntu Server|=Kernel|=[[Packages|Packages]]
+|Nimue|13.10|3.11.0-15-generic|[[robot-details/darwin1.txt|packages]]
+|Gareth|13.10|3.11.0-14-generic|[[robot-details/darwin2.txt|packages]]
+|Oberon|13.10|3.11.0-18-generic|[[robot-details/darwin3.txt|packages]]
+|Bors|13.10|3.11.0-14-generic|[[robot-details/darwin4.txt|packages]]
+|Dagonet|13.10|3.11.0-14-generic|[[robot-details/darwin5.txt|packages]]
+|Ywain|13.10|3.11.0-14-generic|[[robot-details/darwin6.txt|packages]]
+|Tor|13.10|3.11.0-15-generic|[[robot-details/darwin7.txt|packages]]
 
 = General Notes
 

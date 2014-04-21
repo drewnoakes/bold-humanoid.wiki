@@ -14,7 +14,7 @@
 |=|=Ubuntu Server|=Kernel|=[[Packages|Packages]]
 |Nimue|13.10|3.11.0-19-generic|[[robot-details/darwin1.txt|packages]]
 |Gareth|13.10|3.11.0-14-generic|[[robot-details/darwin2.txt|packages]]
-|Oberon|13.10|3.11.0-19-generic|[[robot-details/darwin3.txt|packages]]
+|Oberon|14.04|3.13.0-24-generic|[[robot-details/darwin3.txt|packages]]
 |Bors|13.10|3.11.0-14-generic|[[robot-details/darwin4.txt|packages]]
 |Dagonet|13.10|3.11.0-14-generic|[[robot-details/darwin5.txt|packages]]
 |Ywain|13.10|3.11.0-14-generic|[[robot-details/darwin6.txt|packages]]

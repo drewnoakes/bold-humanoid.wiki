@@ -155,7 +155,7 @@ Create the file `/etc/init/boldhumanoid.conf` containing:
     stop on runlevel [!2345]
     respawn
     chdir /home/darwin
-    exec ./boldhumanoid >> log 2>&1
+    exec ./boldhumanoid >> log-$(date "+%Y-%m-%d") 2>&1
 
 After creating this file, run this command to reload config (or reboot the robot):
 

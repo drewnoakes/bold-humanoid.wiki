@@ -24,7 +24,7 @@
 
 = General Notes
 
-* Ubuntu Server 14.04 causes [problems](http://www.robotsource.org/bs/bd.php?bt=forum_Darwin&bt_id=847) with CM730 communication, so do not upgrade until resolved
+* Ubuntu Server 14.04 causes [[http://www.robotsource.org/bs/bd.php?bt=forum_Darwin&bt_id=847|problems]] with CM730 communication, so do not upgrade until resolved
 * USB shield removed from darwin1->7
 * Motherboard screws fastened using loctite on darwin1->7
 

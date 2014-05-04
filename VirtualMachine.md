@@ -41,3 +41,12 @@ There is a git clone of the bold-humanoid repository in `~/bold-humanoid`. First
 
         git pull && git submodule init && submodule update
  
+## Common Issues ##
+
+Below are some common issues and solutions as they are discovered:
+
+* Problems with installing the operating system can sometimes be attributed to video memory available. The current recommended amount is about 128Mb or more. Try increasing video memory to maximum initially to find out whether this is attributing to the issue. It may also be useful to enable all virtualization technologies to better the performance of the VM. These can often be enabled in the BIOS of the system and can help with virtualization layers. There appears to be great benefit with AMD architectures in particular.
+
+Related article: https://wiki.ubuntu.com/DemystifyingUnityGraphicsHardwareRequirements
+
+* Other issues? Feel free to add them and the solutions!

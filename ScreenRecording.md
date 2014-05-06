@@ -2,7 +2,7 @@
 
 The _Kazam_ application makes screen recording very simple.
 
-![Kazam Screenshot](kazaam-screenshot.png)
+![Kazam Screenshot](kazam-screenshot.png)
 
 To install 
 

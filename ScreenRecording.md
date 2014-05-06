@@ -1,10 +1,16 @@
-To capture the screen of a Linux system to analyse at a later date, its more convenient than making an extension to save the data to the disk as its a single command to run.
+# Using the Kazam GUI application
 
-You may need to install the package:
+The _Kazam_ application makes screen recording very simple.
 
-    libavcodec-extra-53
+![Kazam Screenshot](kazaam-screenshot.png)
 
-Then to start screen capture:
+To install 
+
+    sudo apt-get install kazam
+
+# Using the command line
+
+To start screen capture:
 
     avconv -f alsa -i pulse -f x11grab -r 60 -s 1920x1080 -i :0.0+0,0 -vcodec libx264 -pre:0 lossless_ultrafast -threads auto ~/Desktop/video.mkv
 
@@ -17,5 +23,9 @@ Then to start screen capture:
 * `-threads auto` will automatically assign however many threads it needs, change the auto to any number if you want to control how many cores are used
 
 * Change the last term to specify the name and location of the output file
+
+You may need to install the package:
+
+    sudo apt-get install libav-tools
 
 For more information, go [here](http://libav.org/avconv.html).

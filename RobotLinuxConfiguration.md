@@ -110,6 +110,14 @@ For more information, see the [audio page](Audio).
 
 ---
 
+# Video
+
+By default the robots seem to have trouble with HDMI output with some screens. The following adds a kernel parameter that seems to help: with an editor open `/etc/default/grub`, find the option `GRUB_CMDLINE_LINUX_DEFAULT` and add the following to the string between quotes: `video=LVDS-1:d`. Save the file and regenerate the Grub configuration by running:
+
+    sudo update-grub
+
+---
+
 # Avahi
 
 Avahi works out of the box, when installed (on the robot as well as on your machine) the robot can be reached via `darwinN.local`.

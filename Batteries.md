@@ -8,6 +8,8 @@ Thankfully the rules are very simple:
 
 Keep full/empty batteries in clearly marked containers.
 
+---
+
 # LiPo batteries
 
 LiPo (lithium-polymer) batteries are the most common type of batteries for robotics.
@@ -17,6 +19,8 @@ They can be dangerous when damaged, and fires and explosions are not uncommon. B
 LiPo batteries are divided into cells. Each cell has 4.2V when fully charged, and should never be discharged below 2.8V, otherwise will be damaged. When discussing cell voltages, the 3.7V per cell is used.
 
 The DARwIn-OP requires 3-cell LiPo batteries (written as 3S), with a nominal operating voltage of 11.1V (3x3.7) and a maximum charging voltage of 12.6V (3*4.2). Note that the DARwIn will shut down when the voltage drops below around 10V, which is above the 8.4V (3*2.8) rating on the batteries. However a used battery left for a long while will continue to discharge slowly and may cause itself damage. Therefore batteries should be left fully charged, and tested and potentially recharged after long periods of storage.
+
+---
 
 # Battery Stock
 
@@ -29,6 +33,8 @@ We currently have two different type of lipo battery:
 ![Gens battery](battery-gens-1300-thumb.jpg) ([View larger](battery-gens-1300.jpg))
 
 The 1300mAh Gens batteries have a 5C sticker on them, so it's not clear whether they're 5C or 25C.
+
+---
 
 # Chargers
 
@@ -53,6 +59,8 @@ To fully charge our 1300mAh batteries from empty takes a little over 45 minutes 
 ![charger-ic106B+.png](charger-ic106B+.png)
 
 View the full manual: [PDF](docs/manual-charger-iC106B+_en.pdf)
+
+---
 
 # Alternative charger
 

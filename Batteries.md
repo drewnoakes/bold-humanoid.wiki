@@ -32,7 +32,13 @@ The 1300mAh Gens batteries have a 5C sticker on them, so it's not clear whether 
 
 # Chargers
 
-We currently only have one type of LiPo charger. It's a Yuntong (YT-0003S) model with two LEDs:
+We have two types of charger.
+
+## Yuntong
+
+![Yuntong charger](charger-yuntong-thumb.jpg) ([View larger](charger-yuntong.jpg))
+
+The Yuntong (YT-0003S) charger has two LEDs:
 
 * Red on, Green off: Charging
 * Green on, Red off: Charge complete
@@ -40,11 +46,13 @@ We currently only have one type of LiPo charger. It's a Yuntong (YT-0003S) model
 
 It requires 10-18V DC input, so may be powered by the same mains-based DC connector used to power the DARwIn robots.
 
-![Yuntong charger](charger-yuntong-thumb.jpg) ([View larger](charger-yuntong.jpg))
-
-# Charge times
-
 To fully charge our 1300mAh batteries from empty takes a little over 45 minutes when using the blue Yuntong charger.
+
+## Junsi iCharger 106B+
+
+![charger-ic106B+.png](charger-ic106B+.png)
+
+View the full manual: [PDF](docs/manual-charger-iC106B+_en.pdf)
 
 # Alternative charger
 

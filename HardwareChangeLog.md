@@ -22,6 +22,17 @@ All hardware changes must be performed by two people, carefully checked and reco
 
 # Change Log
 
+## 2014-05-26 — Nimue (Drew)
+
+* Remove stuck right foot pitch motor (ID15) and examine.
+* Disassemble to see where problem lies.
+* Motor unit has frozen solid.
+* Seems the motor within is replaceable and much cheaper than a new MX28.
+
+**Status:** Foot still disassembled. Researching options as there are no unused spare motors here.
+
+---
+
 ## 2014-03-24 — Oberon (Drew)
 
 * Replaced head tilt servo (ID20) with a brand new one

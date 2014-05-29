@@ -22,6 +22,16 @@ All hardware changes must be performed by two people, carefully checked and reco
 
 # Change Log
 
+## 2014-05-29 — Nimue (Drew)
+
+* Made working MX28 using gears of Nimue's stuck MX82 (ID15) and the motor of Oberon's old 'crunchy' head MX28.
+* Discovered the crunch in the gears came from a slightly bent tooth in the largest gear (the one directly driving the output shaft). A tiny sliver of metal has been sheared off.
+* Placed this working mongrel motor in Nimue's elbow (ID6) and used the good elbow motor in the foot (ID15).
+
+**Status:** Nimue now fully assembled and working, though falling often. Needs stability tuning.
+
+---
+
 ## 2014-05-26 — Nimue (Drew)
 
 * Remove stuck right foot pitch motor (ID15) and examine.

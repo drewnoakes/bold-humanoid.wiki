@@ -44,13 +44,13 @@ We have two types of transformer.
 
 One of these was provided per robot, so we have seven.
 
-![Bundled Transformer](transformer-bundled.jpg)
+![Bundled Transformer](transformer-bundled-thumb.jpg) ([View larger](transformer-bundled.jpg))
 
 ## eBay
 
-We bought five of these from eBay on 2015-05-20.
+We bought five of these from eBay in May 2015.
 
-![eBay Transformer](transformer-ebay-20140520.jpg)
+![eBay Transformer](transformer-ebay-20140520-thumb.jpg) ([View larger](transformer-ebay-20140520.jpg))
 
 ---
 

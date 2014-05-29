@@ -7,10 +7,10 @@ Once running, the robot provides a basic physical interface for simple control a
 As shown, left-to-right:
 
 * _Green_
-* _Orange_ 
+* _Orange_
 * _Red_ the ball is seen
 * _Blue_ a message was received from the game controller
-* _Green_ 
+* _Green_
 * _Multi_ The colour of the forehead LED (see below)
 * _Multi_ The colour of the eye LEDs (see below)
 
@@ -21,7 +21,7 @@ The forehead shows the agent's current play mode:
 * _White_ paused -- eyes will be white too
 * _Blue_ ready
 * _Yellow_ set
-* _Red_ penalized
+* _Red_ penalised
 * _Green_ playing
 
 # Buttons

@@ -36,6 +36,24 @@ The 1300mAh Gens batteries have a 5C sticker on them, so it's not clear whether 
 
 ---
 
+# Transformers
+
+We have two types of transformer.
+
+## Bundled
+
+One of these was provided per robot, so we have seven.
+
+![Bundled Transformer](transformer-bundled.jpg)
+
+## eBay
+
+We bought five of these from eBay on 2015-05-20.
+
+![eBay Transformer](transformer-ebay-20140520.jpg)
+
+---
+
 # Chargers
 
 We have two types of charger.

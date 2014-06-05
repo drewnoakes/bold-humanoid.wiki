@@ -1,5 +1,16 @@
 The below instructions are for ther Buffalo router.
 
+# Router Settings (Hatfield)
+
+These settings permit a router in Hatfield internet access.
+
+    Mac 00:16:01:AF:4A:CE
+    IP 147.197.232.7
+    Mask 255.255.248.0
+    Gateway 147.197.232.1
+    DNS1 147.197.200.44
+    DNS2 147.197.200.2
+
 ## Factory Reset Router
 
 To factory reset the router, simply hold the `INIT` button on the side of the router for 10 seconds. Lights will start flashing and you should see a red circular light appear on the front.

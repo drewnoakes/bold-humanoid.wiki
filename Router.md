@@ -1,6 +1,6 @@
 The below instructions are for ther Buffalo router.
 
-# Router Settings (Hatfield)
+## Router Settings (Hatfield)
 
 These settings permit a router in Hatfield internet access.
 

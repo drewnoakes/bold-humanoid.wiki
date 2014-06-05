@@ -23,3 +23,46 @@ By default, our details are as follows:
     AirStation Name        : Bold Hearts
     Administrator Name     : root
     Administrator Password : 1111
+
+## Wireless Security
+
+To adjust wireless security, goto `advanced>wireless security` in the menu to the right.
+
+The password our router has been set to is our 15 character version. See below for a pretty picture showing a typically filled out version.
+
+![wirelessSecurity.png](https://bitbucket.org/repo/ReKxga/images/4010077441-wirelessSecurity.png)
+
+## Basic Wireless Settings
+
+Our basic seetings include:
+
+    Wireless Radio     : Enabled
+    SSID               : Bold Hearts
+    Wireless Channel   : 11
+    Wireless Mode      : Auto
+    BSS BasicRateSet   : default
+    Multicast Rate     : Auto
+    FrameBursting      : 124* High Speed Mode
+    802.11g Protection : Enabled
+    DTIM Period        : 1
+    Output Power       : 100%
+
+Some of these settings may differ depending on scenario:
+
+* `Wireless Radio` may be disabled if at competition where wireless networks are not supposed to exist
+* `Wireless Channel` needs to be set at the University to ?11? (to be confirmed)
+* `Output Power` might potentially need to be turned down at competition if we cause problems with our network
+
+An example of typical settings:
+
+![basicWireless.png](https://bitbucket.org/repo/ReKxga/images/818218246-basicWireless.png)
+
+## LAN Settings
+
+These change from place to place. Our bots also change the same parts of their static wireless IP addresses.
+
+Normally, the IP address of the router would be `192.168.176.100`, with Subnet Mask of `255.255.255.0` and available addresses from `192.168.176.1` for `99` addresses. DHCP should be enabled. For competition, the IP address may be expected to change and possibly the Subnet mask.
+
+Below is an example of typical LAN settings.
+
+![lanSettings2.png](https://bitbucket.org/repo/ReKxga/images/3125536970-lanSettings2.png)

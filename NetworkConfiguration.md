@@ -30,17 +30,6 @@ Do not enable `Use these settings for all networks sharing this essid` to avoid 
 
 During competitions, it is important to turn off the `Bold Hearts` wifi so that bots do not automatically connect to that network instead.
 
-# Hatfield Router Settings
-
-These settings permit a router in Hatfield internet access.
-
-    Mac 00:16:01:AF:4A:CE
-    IP 147.197.232.7
-    Mask 255.255.248.0
-    Gateway 147.197.232.1
-    DNS1 147.197.200.44
-    DNS2 147.197.200.2
-
 # Reserved IPs
 
 These assignments avoid conflicts with the robots.

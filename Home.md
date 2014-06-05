@@ -56,6 +56,7 @@ These documents explain how to interface with the `boldhumanoid` executable.
 * [IMU](IMU) the inertial measurement hardware
 * [Kinematics](Kinematics) dimensions, orientations and relative positions of body parts
 * [Camera](Camera) information about the webcam used for vision
+* [Router](Router) details on router setup
 
 ## Concepts
 

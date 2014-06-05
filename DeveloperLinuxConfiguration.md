@@ -4,13 +4,13 @@ For information about configuring Linux on a robot, see [Robot Linux Configurati
 
 You will have the least amount of trouble if you use a modern Ubuntu distribution such as Ubuntu 13.10.
 
-# Build Tools & Compilation
-
 Your build environment should ideally be a 32-bit Ubuntu system running 13.10. You may find it easiest to run a virtual machine such as VirtualBox, especially if on a 64 bit platform. See below for notes about cross-compiling.
 
 The notes in this document refer to your build environment.
 
-## Dependencies
+---
+
+# Packages
 
 You will need the following packages in order to compile:
 
@@ -36,6 +36,10 @@ If typescript fails to install, please try the following:
 
 If you wish to build the `action_editor` tool on the robot, you will also need the package `libncurses-dev`.
 
+---
+
+# Accessing the code
+
 ## Configure Git
 
 In order to have your commits be correctly attributed:
@@ -51,7 +55,7 @@ If you want coloured output from Git in your console:
 
     git config --global color.ui auto
 
-## Getting the code on your machine
+## Clone the respository
 
 You will need a public key in order to pull/push code between your PC and Bitbucket. If you don't already have one (in `~/.ssh/id_rsa.pub`) then you can create one:
 
@@ -69,7 +73,9 @@ Then clone the source code to your local disk, and init/update all submodules:
 
 You should now have all the source code within your `bold-humanoid` folder.
 
-## Compiling
+---
+
+# Compiling
 
 Use `ccmake` to configure the build:
 
@@ -126,14 +132,6 @@ If you are disabling precompilation, you may like to clean up the files from dis
 
 This can be turned on and off via `ccmake .`
 
-## Ubuntu Release Upgrades
-
-To update to a non-LTS version, you need to edit `/etc/update-manager/release-upgrades` and ensure `Prompt=normal`. By default is is set to `lts`.
-
-Perform a release upgrade in `screen` in case you need to reconnect. The command to initiate it is `do-release-upgrade`.
-
-If a bot keeps claiming that an upgrade exists even though it doesn't, you can delete the file `/var/lib/ubuntu-release-upgrader/release-upgrade-available`.
-
 ## Cross-compiling 64 to 32 bit
 
 Setting the flags in `ccmake` (`CMAKE_CXX_FLAGS` and `CMAKE_C_FLAGS`) to include `-m32` appears to reliably compile 32 bit code on a 64 bit machine. (See link to MultiArch for issues with binary target dependencies https://help.ubuntu.com/community/MultiArch).
@@ -162,3 +160,29 @@ and do an initial configuration as follows:
     cmake . -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++
 
 You should now be able to `make` as usual, in which Clang is now used.
+
+---
+
+# Ubuntu Release Upgrades
+
+To update to a non-LTS version, you need to edit `/etc/update-manager/release-upgrades` and ensure `Prompt=normal`. By default is is set to `lts`.
+
+Perform a release upgrade in `screen` in case you need to reconnect. The command to initiate it is `do-release-upgrade`.
+
+If a bot keeps claiming that an upgrade exists even though it doesn't, you can delete the file `/var/lib/ubuntu-release-upgrader/release-upgrade-available`.
+
+---
+
+# Command line configuration
+
+If you want to use `vim` and have a dark background in your terminal, make sure you edit your `~/.vimrc` file to include:
+
+    set background=dark
+
+To have a coloured prompt, edit your `~./bashrc` file, and uncomment the following line:
+
+    force_color_prompt=yes
+
+To show the current git branch and status on your command line prompt, edit your `~/.bashrc` file and replace the setting of variable `PS1` with:
+
+    PS1='${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[0;31m\]$(__git_ps1)\[\033[00m\]\$ '

@@ -50,3 +50,26 @@ These assignments avoid conflicts with the robots.
 |Dagonet |00:01:c0:0c:43:da|00:0d:f0:95:15:49|
 |Ywain   |00:01:c0:0c:43:d8|00:0d:f0:95:0d:4d|
 |Tor     |00:01:c0:0c:44:be|00:0d:f0:95:0e:eb|
+
+# Network Scanning
+
+Avahi takes care of host discovery in most cases. However sometimes it's useful to scan the network to see what hosts are online and with what IP addresses.
+
+From the `bold-humanoid` repository root directory:
+
+    $ bh scan wlan1
+    Interface: wlan1, datalink type: EN10MB (Ethernet)
+    Starting arp-scan 1.8.1 with 256 hosts (http://www.nta-monitor.com/tools/arp-scan/)
+    192.168.0.1	 a0:21:b7:1f:22:bb	NETGEAR
+    192.168.0.3	 88:30:8a:e3:de:19	Drew's Nexus 7
+    192.168.0.5	 10:bf:48:f4:d0:0d	Drew's Phone
+    192.168.0.20 00:0d:f0:95:0f:7b	Nimue (WLAN)
+
+    5 packets received by filter, 0 packets dropped by kernel
+    Ending arp-scan 1.8.1: 256 hosts scanned in 1.294 seconds (197.84 hosts/sec). 5 responded
+
+This scans all hosts on the subnet of the provided adapter and lists those that respond within a short period of time. Depending upon the network, it may be worth increasing the timeout (see `man arp-scan` for details.)
+
+This requires you to have installed the package `arp-scan`.
+
+Note the decoded host names (eg `Nimue (WLAN)`). This occurs via the file [`mac-addresses.txt`](https://bitbucket.org/boldhearts/bold-humanoid/src/0e31b6fcfd9b4b066c06fb394e35f43f10cd4f04/mac-addresses.txt?at=master) in our repo.

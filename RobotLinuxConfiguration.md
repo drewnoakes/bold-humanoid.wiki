@@ -260,3 +260,22 @@ Some extra packages are required in order to build them:
 # Packages and resource monitoring
 
 See the page on [packages](Packages) for an explanation of how we monitor the installed packages, disk usage and other metrics across our [inventory of robots](RobotInventory).
+
+---
+
+# Detecting IP address conflicts
+
+If the robot's IP address is in conflict, it will be hard/impossible to connect to the robot. We can configure the robots to detect such conflicts and make an audible, verbal announcement.
+
+    sudo apt-get install ipwatchd
+
+Once installed, modify the script that runs when a conflict is detected:
+
+    sudo vim /usr/sbin/ipwatchd-script
+
+Append the following content at the end of the file:
+
+    # Make audible verbal announcement when a conflict is detected
+    espeak -p 0 -s 90 -v english-mb-en1 "IP address conflict detected"
+
+This daemon may also be useful on your development system.

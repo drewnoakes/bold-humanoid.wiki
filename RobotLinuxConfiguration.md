@@ -273,7 +273,7 @@ Once installed, modify the script that runs when a conflict is detected:
 
     sudo vim /usr/sbin/ipwatchd-script
 
-Append the following content at the end of the file:
+Append the following content at the end of the file (but before the `exit 0` line):
 
     # Make audible verbal announcement when a conflict is detected
     espeak -p 0 -s 90 -v english-mb-en1 "IP address conflict detected"

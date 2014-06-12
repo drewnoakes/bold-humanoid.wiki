@@ -22,7 +22,7 @@ In `Lubuntu` the package named `libpython3-dev` is `libpython3.3-dev`.
 
 Please update this list if you discover more.
 
-We use g++ 4.8.1. You can verify this version is installed via: `g++ --version`
+We use g++ 4.8.1. You can verify this version is installed via: `g++ --version`. If this fails, please refer to [this](http://ubuntuhandbook.org/index.php/2013/08/install-gcc-4-8-via-ppa-in-ubuntu-12-04-13-04/) site for information on how to install 4.8.1.
 
 In order to build the [Round Table](RoundTable), you must install [TypeScript](http://www.typescriptlang.org/).
 

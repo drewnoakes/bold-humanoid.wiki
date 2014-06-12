@@ -18,6 +18,8 @@ You will need the following packages in order to compile:
     libsigc++-2.0-dev libssl-dev swig git gitk libpython3-dev python3-scipy libespeak-dev \
     mbrola mbrola-en1 python-numpy avahi-daemon
 
+In `Lubuntu` the package named `libpython3-dev` is `libpython3.3-dev`.
+
 Please update this list if you discover more.
 
 We use g++ 4.8.1. You can verify this version is installed via: `g++ --version`

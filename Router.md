@@ -77,3 +77,13 @@ Normally, the IP address of the router would be `192.168.176.100`, with Subnet M
 Below is an example of typical LAN settings.
 
 ![lanSettings2.png](https://bitbucket.org/repo/ReKxga/images/3125536970-lanSettings2.png)
+
+## DHCP Settings
+
+Robots use fixed IP addresses over ethernet, but use DHCP over wifi.
+
+Configure the router with the following settings:
+
+![Router DHCP settings](router-dhcp-configuration.png)
+
+MAC addresses may be copied from the [network configuration](NetworkConfiguration) page.

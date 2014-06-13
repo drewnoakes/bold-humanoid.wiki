@@ -44,11 +44,9 @@
 
 === Bors
 
-* Home directory wiped when loaned to MRL
 
 === Ywain
 
-* Home directory wiped when loaned to MRL
 
 === Dagonet
 

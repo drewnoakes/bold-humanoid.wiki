@@ -44,6 +44,9 @@
 
 === Bors
 
+* Camera cable sometimes disconnects when head turned to full extent, causing crash. Seems that the process can restart successfully though. The error message seen is:
+
+    [Camera::capture] Error dequeueing buffer: No such device (19)
 
 === Ywain
 

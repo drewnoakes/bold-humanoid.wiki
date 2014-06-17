@@ -4,8 +4,6 @@ The DARwIn-OP's subcontroller [CM730](CM730) houses both a gyroscope and an acce
 
 They are located 10mm from the central vertical axis of the torso, as shown below.
 
-Note that in the following images, the PCB appears to be rotated incorrectly (the three buttons at the top are actually at the back.) However, the axes shown for acc/gyro orientations match those observed empirically. Consider the agent facing up the page, along the y-axis.
-
 ![IMU component positions](cm-730-imu-positions.png)
 
 ---

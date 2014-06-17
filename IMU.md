@@ -10,14 +10,6 @@ Note that in the following images, the PCB appears to be rotated incorrectly (th
 
 ---
 
-# Agent Frame
-
-Recall that the agent frame's axes are arranged as shown, with the Z axis pointing upwards:
-
-![Agent Frame](agent-frame.png)
-
----
-
 # Accelerometer
 
 The [CM730](CM730) hosts an accelerometer from which we sample measurements every 8ms (125Hz.)
@@ -38,6 +30,7 @@ More information:
 
 * [Principle of operation of an accelerometer](http://users.ecs.soton.ac.uk/mk1/2prin.pdf)
 * [Accelerometer (Analog Devices ADXL50)](https://ccrma.stanford.edu/CCRMA/Courses/252/sensors/node9.html)
+* [Accelerometer Structure](http://en.wikipedia.org/wiki/Accelerometer#Structure)
 
 ---
 # Gyroscope
@@ -46,7 +39,7 @@ The gyroscope's axes are configured as shown. Beware the inconsistent handedness
 
 ![Gyroscope axes](cm-730-imu-gyro-axes.png)
 
-These are re-mapped to the agent frame axes in the `CM730Snapshot` constructor such that:
+These are re-mapped to the [agent frame](ReferenceFrames) axes in the `CM730Snapshot` constructor such that:
 
 * X' = -Y
 * Y' = X

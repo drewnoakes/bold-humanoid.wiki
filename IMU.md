@@ -18,7 +18,7 @@ The accelerometer's axes are configured as shown:
 
 This image shows the Z axis pointing down, however this is not quite the case, even though gravity is a downward force, its effect is represented by an inverse, upward vector.
 
-Accelerometer data is available in `CM730Snapshot` (via `HardwareState`) in both raw (0 - 4096) and in Gs.
+Accelerometer data is available in `CM730Snapshot` (via `HardwareState`) in both raw (in range [0,1023]) and in Gs (in range [-4,4]).
 
 Accelerometers effectively report the force on an internal mass relative to their housing. When level and at rest, this force is upwards (the housing pulls the mass upwards). Likewise, if the bot is lying on its front, then the accelerometer vector due to gravity points upwards through its back.
 

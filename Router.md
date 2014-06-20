@@ -1,4 +1,4 @@
-The below instructions are for ther Buffalo router.
+The below instructions are for the Buffalo WHR-G54S router.
 
 ## Router Settings (Hatfield)
 
@@ -45,7 +45,7 @@ The password our router has been set to is our 15 character version. See below f
 
 ## Basic Wireless Settings
 
-Our basic seetings include:
+Our basic settings include:
 
     Wireless Radio     : Enabled
     SSID               : Bold Hearts

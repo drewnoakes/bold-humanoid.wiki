@@ -1,4 +1,4 @@
-Data as of Sat Apr 19 20:04:36 BST 2014 on darwin3
+Data as of Fri Jun 20 15:56:38 BST 2014 on darwin3
 
 Distributor ID:	Ubuntu
 Description:	Ubuntu 13.10
@@ -6,9 +6,9 @@ Release:	13.10
 Codename:	saucy
 
 Filesystem                    Size  Used Avail Use% Mounted on
-/dev/mapper/darwin3--vg-root  2.5G  1.4G 1012M  58% /
+/dev/mapper/darwin3--vg-root  2.5G  1.5G  911M  62% /
 
-36M	/home/darwin
+155M	/home/darwin
 57M	/boot
 
 /etc/network/interfaces
@@ -17,9 +17,12 @@ auto lo
 iface lo inet loopback
 auto eth0
 iface eth0 inet static
-    address 192.168.123.3
-    network 255.255.255.0
-    #gateway 192.168.123.1
+	address 192.168.123.3
+	netmask 255.255.255.0
+auto wlan0
+iface wlan0 inet static
+	address 192.168.176.3
+	network 255.255.255.0
 
 /etc/hosts
 
@@ -32,10 +35,14 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 
 {
-  "inherits": "configuration-drews.json",
+  "inherits": "configuration-hatfield.json",
 
-  "uniform-number": 3
+  "uniform-number": 1,
+  "team-number": 1,
+  "team-colour": 1,
+  "player-name": "oberon"
 }
+
 
 accountsservice                         	     420	0.6.34-0ubuntu6
 acpid                                   	     167	1:2.0.18-1ubuntu2
@@ -60,7 +67,7 @@ bash-completion                         	     871	1:2.0-1ubuntu3
 bc                                      	     224	1.06.95-8
 beep                                    	      78	1.3-3
 bind9-host                              	     169	1:9.9.3.dfsg.P2-4ubuntu1.1
-binutils                                	   10792	2.23.52.20130913-0ubuntu1
+biosdevname                             	      93	0.4.1-0ubuntu5
 bsdmainutils                            	     533	9.0.5ubuntu1
 bsdutils                                	     188	1:2.20.1-5.1ubuntu9
 busybox-initramfs                       	     378	1:1.20.0-8.1ubuntu1
@@ -107,6 +114,7 @@ fuse                                    	     150	2.9.2-4ubuntu3
 gawk                                    	    1860	1:4.0.1+dfsg-2.1ubuntu2
 gcc-4.8-base                            	     208	4.8.1-10ubuntu9
 gdb                                     	    5381	7.6.1-0ubuntu3
+geoip-database                          	    3620	20130813-1
 gettext-base                            	     332	0.18.1.1-10ubuntu3
 gir1.2-glib-2.0                         	     605	1.38.0-0ubuntu1
 gnupg                                   	    1680	1.4.14-1ubuntu2.1
@@ -146,6 +154,8 @@ klibc-utils                             	     393	2.0.1-3.1ubuntu2
 kmod                                    	     196	9-3ubuntu1
 krb5-locales                            	    1520	1.10.1+dfsg-6.1ubuntu1
 landscape-common                        	    1014	13.07.3-0ubuntu1
+language-pack-en                        	      30	1:13.10+20131012
+language-pack-en-base                   	    3931	1:13.10+20131012
 language-selector-common                	    2252	0.116
 laptop-detect                           	      56	0.13.7ubuntu2
 less                                    	     278	458-2
@@ -379,6 +389,7 @@ libva1                                  	     130	1.1.1-3
 libvorbis0a                             	     222	1.3.2-1.3
 libvorbisenc2                           	    1536	1.3.2-1.3
 libvpx1                                 	     631	1.2.0-2
+libwhoopsie0                            	      47	0.2.24.1.2
 libwind0-heimdal                        	     228	1.6~git20120403+dfsg1-3ubuntu0.1
 libwrap0                                	     120	7.6.q-24
 libx11-6                                	    1495	2:1.6.1-1ubuntu1
@@ -405,14 +416,14 @@ libxslt1.1                              	     484	1.1.28-2
 libxtables10                            	      93	1.4.18-1.1ubuntu1
 linux-firmware                          	   48928	1.116.2
 linux-generic                           	      33	3.11.0.19.20
-linux-headers-3.11.0-18                 	   60770	3.11.0-18.32
-linux-headers-3.11.0-18-generic         	   12344	3.11.0-18.32
+linux-headers-3.11.0-12                 	   60722	3.11.0-12.19
+linux-headers-3.11.0-12-generic         	   12307	3.11.0-12.19
 linux-headers-3.11.0-19                 	   60781	3.11.0-19.33
 linux-headers-3.11.0-19-generic         	   12347	3.11.0-19.33
 linux-headers-generic                   	      33	3.11.0.19.20
-linux-image-3.11.0-18-generic           	   30288	3.11.0-18.32
+linux-image-3.11.0-12-generic           	   29621	3.11.0-12.19
 linux-image-3.11.0-19-generic           	   30290	3.11.0-19.33
-linux-image-extra-3.11.0-18-generic     	  103295	3.11.0-18.32
+linux-image-extra-3.11.0-12-generic     	  102771	3.11.0-12.19
 linux-image-extra-3.11.0-19-generic     	  103301	3.11.0-19.33
 linux-image-generic                     	      33	3.11.0.19.20
 linux-sound-base                        	      96	1.0.25+dfsg-0ubuntu4
@@ -482,7 +493,7 @@ python3-apport                          	     515	2.12.5-0ubuntu2.2
 python3-apt                             	     609	0.8.9.1ubuntu1
 python3-commandnotfound                 	      61	0.3ubuntu8
 python3-dbus                            	     378	1.2.0-2
-python3-distupgrade                     	     631	1:0.205.5
+python3-distupgrade                     	     631	1:0.205.6
 python3-gdbm                            	      70	3.3.1-0ubuntu2
 python3-gi                              	     670	3.10.0-1ubuntu1
 python3-minimal                         	     139	3.3.2-14ubuntu1
@@ -559,7 +570,7 @@ ttf-dejavu-core                         	      66	2.33+svn2514-3ubuntu1
 tzdata                                  	    1720	2014a-0ubuntu0.13.10
 ubuntu-keyring                          	      46	2012.05.19
 ubuntu-minimal                          	      59	1.307
-ubuntu-release-upgrader-core            	     308	1:0.205.5
+ubuntu-release-upgrader-core            	     308	1:0.205.6
 ubuntu-standard                         	      59	1.307
 ucf                                     	     229	3.0027+nmu1
 udev                                    	    5093	204-0ubuntu19.2
@@ -582,6 +593,7 @@ w3m                                     	    2164	0.5.3-11
 watershed                               	      60	7
 wget                                    	     636	1.14-2ubuntu1
 whiptail                                	      80	0.52.15-2ubuntu1
+whoopsie                                	     110	0.2.24.1.2
 wicd-curses                             	     193	1.7.2.4-4.1
 wicd-daemon                             	    1653	1.7.2.4-4.1
 wireless-regdb                          	      52	2013.02.13-1ubuntu1

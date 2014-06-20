@@ -11,6 +11,14 @@ These settings permit a router in Hatfield internet access.
     DNS1 147.197.200.44
     DNS2 147.197.200.2
 
+Wireless
+
+    SSID  Bold Hearts
+    BSSID 00:16:01:AF:4A:CF
+    Channel 11
+
+The SSID is not broadcast.
+
 ## Factory Reset Router
 
 To factory reset the router, simply hold the `INIT` button on the side of the router for 10 seconds. Lights will start flashing and you should see a red circular light appear on the front.

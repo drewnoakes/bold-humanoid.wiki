@@ -112,7 +112,13 @@ For more information, see the [audio page](Audio).
 
 # Video
 
-By default the robots seem to have trouble with HDMI output with some screens. The following adds a kernel parameter that seems to help: with an editor open `/etc/default/grub`, find the option `GRUB_CMDLINE_LINUX_DEFAULT` and add the following to the string between quotes: `video=LVDS-1:d`. Save the file and regenerate the Grub configuration by running:
+By default the robots seem to have trouble with HDMI output with some screens. The following adds a kernel parameter that seems to help.
+
+With an editor open `/etc/default/grub`, and set the option `GRUB_CMDLINE_LINUX_DEFAULT` option to include `video=LVDS-1:d`. The line will probably end up looking like this:
+
+    GRUB_CMDLINE_LINUX_DEFAULT="video=LVDS-1:d"
+
+Save the file and regenerate the Grub configuration by running:
 
     sudo update-grub
 

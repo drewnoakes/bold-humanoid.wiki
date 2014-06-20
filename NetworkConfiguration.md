@@ -73,3 +73,74 @@ This scans all hosts on the subnet of the provided adapter and lists those that 
 This requires you to have installed the package `arp-scan`.
 
 Note the decoded host names (eg `Nimue (WLAN)`). This occurs via the file [`mac-addresses.txt`](https://bitbucket.org/boldhearts/bold-humanoid/src/0e31b6fcfd9b4b066c06fb394e35f43f10cd4f04/mac-addresses.txt?at=master) in our repo.
+
+# WICD Curses Configuration
+
+The robot's wireless settings are stored in `/etc/wicd/wireless-settings.conf`.
+
+In order to connect to our wifi network, the file should resemble:
+
+	[00:16:01:AF:4A:CF]
+	afterscript = None
+	dhcphostname = darwin2
+	bssid = 00:16:01:AF:4A:CF
+	postdisconnectscript = None
+	dns_domain = None
+	gateway = None
+	use_global_dns = 0
+	encryption = True
+	ip = None
+	beforescript = None
+	hidden = True
+	channel = 11
+	mode = Master
+	psk = *********                      <-- removed
+	netmask = None
+	key = *********                      <-- removed
+	usedhcphostname = 1
+	predisconnectscript = None
+	enctype = wpa
+	dns3 = None
+	dns2 = None
+	dns1 = None
+	use_settings_globally = 0
+	use_static_dns = 0
+	encryption_method = WPA
+	essid = Bold Hearts
+	automatic = 1
+	search_domain = None
+
+The `ip` value should be set to `None`. The router issues IP addresses using DHCP according to MAC addresses.
+
+There may be many sections in the file, but only this one should be used for our router's network.
+
+For competition networks, the configuration should resemble:
+
+	[essid:HL_KID_A]
+	afterscript = None
+	dhcphostname = darwin2
+	bssid = 70:10:5C:A0:65:10
+	postdisconnectscript = None
+	dns_domain = None
+	gateway = None
+	use_global_dns = False
+	encryption = False
+	ip = 192.168.103.2
+	beforescript = None
+	hidden = False
+	channel = 6
+	mode = Master
+	netmask = 255.255.0.0
+	usedhcphostname = 0
+	predisconnectscript = None
+	enctype = None
+	dns3 = None
+	dns2 = None
+	search_domain = None
+	use_settings_globally = True
+	use_static_dns = True
+	essid = HL_KID_A
+	automatic = 1
+	dns1 = None
+
+Note the subnet. The IP address is assigned by the organising committee at the venue.

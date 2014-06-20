@@ -12,6 +12,8 @@ Over wifi and on the `Bold Hearts` SSID, the following addresses hold:
 
 For wired connections, the bots use the `192.168.123.*` subnet instead.
 
+---
+
 # Competition settings
 
 During a competition, it is important to have the bots configured on the team's assigned subnet, and to automatically connect to the correct wifi network.
@@ -30,14 +32,7 @@ Do not enable `Use these settings for all networks sharing this essid` to avoid 
 
 During competitions, it is important to turn off the `Bold Hearts` wifi so that bots do not automatically connect to that network instead.
 
-# Reserved IPs
-
-These assignments avoid conflicts with the robots.
-
-* Drew's laptop - 36 wireless, 37 wired
-* Dan's laptop - 62 wireless, 99 wired
-* 77 - Ismael's laptop
-* 93 - Ollie's laptop
+---
 
 # MACs
 
@@ -50,6 +45,8 @@ These assignments avoid conflicts with the robots.
 |Dagonet |00:01:c0:0c:43:da|00:0d:f0:95:15:49|
 |Ywain   |00:01:c0:0c:43:d8|00:0d:f0:95:0d:4d|
 |Tor     |00:01:c0:0c:44:be|00:0d:f0:95:0e:eb|
+
+---
 
 # Network Scanning
 
@@ -74,7 +71,11 @@ This requires you to have installed the package `arp-scan`.
 
 Note the decoded host names (eg `Nimue (WLAN)`). This occurs via the file [`mac-addresses.txt`](https://bitbucket.org/boldhearts/bold-humanoid/src/0e31b6fcfd9b4b066c06fb394e35f43f10cd4f04/mac-addresses.txt?at=master) in our repo.
 
-# WICD Curses Configuration
+---
+
+# Bold Hearts Wifi
+
+## Robot WLAN Configuration
 
 The robot's wireless settings are stored in `/etc/wicd/wireless-settings.conf`.
 

@@ -1,4 +1,4 @@
-Data as of Sat Mar 1 18:16:06 GMT 2014 on darwin5
+Data as of Fri Jun 20 17:50:48 BST 2014 on darwin5
 
 Distributor ID:	Ubuntu
 Description:	Ubuntu 13.10
@@ -6,9 +6,10 @@ Release:	13.10
 Codename:	saucy
 
 Filesystem                Size  Used Avail Use% Mounted on
-/dev/mapper/darwin5-root  2.5G  1.5G  908M  62% /
+/dev/mapper/darwin5-root  2.5G  1.5G  850M  64% /
 
-195M	/home/darwin
+237M	/home/darwin
+33M	/boot
 
 /etc/network/interfaces
 
@@ -16,7 +17,7 @@ auto lo
 iface lo inet loopback
 auto eth0
 iface eth0 inet static
-	address 192.168.176.15
+	address 192.168.123.5
 	netmask 255.255.255.0
 
 /etc/hosts
@@ -32,26 +33,8 @@ ff02::2 ip6-allrouters
 
 {
   "inherits": "configuration-hatfield.json",
-  "uniform-number": 1,
-  "team-number": 24,
-
-  "voice": {
-    "name": 3
-  },
-
-  "camera": {
-    "calibration": {
-      "tilt-angle-degrees": -38.25
-    }
-  },
-
-  "options": {
-    "announce-fsm-states": true
-  },
-
-  "ambulator": {
-    "max-hip-pitch": 15
-  }
+  "team-number": 1,
+  "uniform-number": 1
 }
 
 accountsservice                         	     420	0.6.34-0ubuntu6

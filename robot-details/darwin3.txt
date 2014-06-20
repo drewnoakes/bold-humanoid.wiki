@@ -1,4 +1,4 @@
-Data as of Fri Jun 20 15:56:38 BST 2014 on darwin3
+Data as of Fri Jun 20 19:27:07 BST 2014 on darwin3
 
 Distributor ID:	Ubuntu
 Description:	Ubuntu 13.10
@@ -6,9 +6,9 @@ Release:	13.10
 Codename:	saucy
 
 Filesystem                    Size  Used Avail Use% Mounted on
-/dev/mapper/darwin3--vg-root  2.5G  1.5G  911M  62% /
+/dev/mapper/darwin3--vg-root  2.5G  1.4G  938M  61% /
 
-155M	/home/darwin
+128M	/home/darwin
 57M	/boot
 
 /etc/network/interfaces
@@ -17,12 +17,8 @@ auto lo
 iface lo inet loopback
 auto eth0
 iface eth0 inet static
-	address 192.168.123.3
-	netmask 255.255.255.0
-auto wlan0
-iface wlan0 inet static
-	address 192.168.176.3
-	network 255.255.255.0
+    address 192.168.123.3
+    netmask 255.255.255.0
 
 /etc/hosts
 

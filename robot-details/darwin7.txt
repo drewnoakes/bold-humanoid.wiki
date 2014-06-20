@@ -1,4 +1,4 @@
-Data as of Fri Jun 20 16:01:49 BST 2014 on darwin7
+Data as of Fri Jun 20 19:32:21 BST 2014 on darwin7
 
 Distributor ID:	Ubuntu
 Description:	Ubuntu 13.10
@@ -6,7 +6,7 @@ Release:	13.10
 Codename:	saucy
 
 Filesystem               Size  Used Avail Use% Mounted on
-/dev/mapper/darwin-root  2.5G  1.5G  844M  65% /
+/dev/mapper/darwin-root  2.5G  1.5G  843M  65% /
 
 250M	/home/darwin
 33M	/boot
@@ -17,8 +17,8 @@ auto lo
 iface lo inet loopback
 auto eth0
 iface eth0 inet static
-  address 192.168.123.7
-  netmask 255.255.255.0
+    address 192.168.123.7
+    netmask 255.255.255.0
 
 /etc/hosts
 

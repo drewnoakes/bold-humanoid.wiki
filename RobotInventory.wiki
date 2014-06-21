@@ -53,8 +53,7 @@
 
 === Dagonet
 
-* Wifi connection very slow -- antenna loose, needs to be pushed in occasionally
-* Fan issue -- nasty sounding noises
+* Arm has been disassembled and needs repair. Shoulder pitch joint needs recalibration.
 
 === Tor
 

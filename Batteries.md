@@ -2,11 +2,11 @@ Batteries require careful handling in order to get the most out of them. Of the 
 
 Thankfully the rules are very simple:
 
-* Charge them immediately when you've finished using them
+* Tether a robot immediately to a transformer when it gives a low voltage warning and take out the battery
 * Disconnect them from the charger as soon as the light is green
 * Don't leave them connected to robots that are not in use
 
-Keep full/empty batteries in clearly marked containers.
+Keep full/empty batteries in clearly marked containers. For batteries that have them, slide the charge indicator to show red whenever taking it out of a robot, and back to green when disconnecting from a charger.
 
 ---
 
@@ -16,9 +16,9 @@ LiPo (lithium-polymer) batteries are the most common type of batteries for robot
 
 They can be dangerous when damaged, and fires and explosions are not uncommon. Be careful!
 
-LiPo batteries are divided into cells. Each cell has 4.2V when fully charged, and should never be discharged below 2.8V, otherwise will be damaged. When discussing cell voltages, the 3.7V per cell is used.
+LiPo batteries are divided into cells. Each cell has 4.2V when fully charged, and should never be discharged below 2.8V, otherwise will be damaged. Battery voltage ratings use 3.7V per cell, i.e. a 3 cell battery will be labelled as 3 * 3.7 = 11.1V.
 
-The DARwIn-OP requires 3-cell LiPo batteries (written as 3S), with a nominal operating voltage of 11.1V (3x3.7) and a maximum charging voltage of 12.6V (3*4.2). Note that the DARwIn will shut down when the voltage drops below around 10V, which is above the 8.4V (3*2.8) rating on the batteries. However a used battery left for a long while will continue to discharge slowly and may cause itself damage. Therefore batteries should be left fully charged, and tested and potentially recharged after long periods of storage.
+The DARwIn-OP requires 3-cell LiPo batteries (written as 3S), with a nominal operating voltage of 11.1V (3x3.7) and a maximum charging voltage of 12.6V (3*4.2). Note that the DARwIn will shut down when the voltage drops below around 10V, which is above the 8.4V (3*2.8) rating on the batteries. However a used battery left for a long while will continue to discharge slowly and may cause itself damage. Therefore batteries should be left sufficiently charged, and tested and potentially recharged after long periods of storage. Storing LiPo batteries for a long time (several months) when fully charged is also not good for them. The iCharger has a 'storage charge/discharge' mode which uses 3.85V per cell as target voltage.
 
 ---
 
@@ -32,7 +32,9 @@ We currently have two different type of lipo battery:
 ![Yuntong battery](battery-yuntong-1000-thumb.jpg) ([View larger](battery-yuntong-1000.jpg))
 ![Gens battery](battery-gens-1300-thumb.jpg) ([View larger](battery-gens-1300.jpg))
 
-The 1300mAh Gens batteries have a 5C sticker on them, so it's not clear whether they're 5C or 25C.
+The 'C' ratings of the batteries indicate the maximum safe discharge rate, measured relative to the battery's capacity: A rating of XC specifies that the maximum rate in Amperes is X times the capacity in Ampere-hours. So, the red batteries with a capacity of 1000mAh and a rating of 10C can discharge at 10 * 1000 = 10,000 mA ( = 10 Amps); the rate for the blue batteries is 25 * 1300 = 32,500 mA ( = 32.5 Amps).
+
+For charging, the *charge* rating is important. Similar to the discharge rate it gives the maximum charge current relative to the battery's capacity. The blue batteries are rated 5C, so they can be charged with a maximum of 5 * 1300 = 6500 mA ) = 6.5 Amps). The rating for the red batteries is not given, a safe default guess is 1C, i.e. 1000 mA.
 
 ---
 

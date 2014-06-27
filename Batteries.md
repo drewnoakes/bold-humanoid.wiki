@@ -81,36 +81,47 @@ To fully charge our 1300mAh batteries from empty takes a little over 45 minutes 
 ### Standard charging procedure
 
 ![Step 1](icharger-proc-01-thumb.jpg) ([View larger](icharger-proc-01.jpg))
+
 Connect charger to transformer/power supply.
 
 ![Step 2](icharger-proc-02-thumb.jpg) ([View larger](icharger-proc-02.jpg))
+
 Charger turns on, shows charging program. Standard charging program is 'LiPo BALANCE CHG'; Press the 'Dec' and 'Inc' buttons to select a different program.
 
 ![Step 3](icharger-proc-03-thumb.jpg) ([View larger](icharger-proc-03.jpg))
+
 Connect the main charge lead to the battery.
 
 ![Step 4](icharger-proc-04-thumb.jpg) ([View larger](icharger-proc-04.jpg))
+
 Connect the battery's balance lead to the charger.
 
 ![Step 5](icharger-proc-05-thumb.jpg) ([View larger](icharger-proc-05.jpg))
+
 First connect the *possitive* main charge lead to the charger.
 
 ![Step 6](icharger-proc-06-thumb.jpg) ([View larger](icharger-proc-06.jpg))
+
 Finally connect the negative main charge lead.
 
 ![Step 7](icharger-proc-07-thumb.jpg) ([View larger](icharger-proc-07.jpg))
+
 Press the 'Start/Enter' button twice to select the charge current, which will start flashing.
 
 ![Step 8](icharger-proc-08-thumb.jpg) ([View larger](icharger-proc-08.jpg))
+
 Use the 'Dec' and 'Inc buttons to select the right charge current. *Don't exceed*: 1.0A for red batteries, 6.5A for blue batteries. See the discussion about charge rating above.
 
 ![Step 9](icharger-proc-09-thumb.jpg) ([View larger](icharger-proc-09.jpg))
+
 Hold the 'Start' button for 3 seconds to start charging. The charger will beep and display 'BATTERY CHECK' briefly.
 
 ![Step 10](icharger-proc-10-thumb.jpg) ([View larger](icharger-proc-10.jpg))
-.after a second beep charging is started.
+
+after a second beep charging is started.
 
 ![Step 11](icharger-proc-11-thumb.jpg) ([View larger](icharger-proc-11.jpg))
+
 Press 'Inc' to see the per-cell status. Press 'Start' to go back to the main status screen.
 
 Press 'Stop' to stop charging at any time. When charging is finished, the charger will start to beep repeatedly. Press 'Stop' and disconnect the battery leads to finish.

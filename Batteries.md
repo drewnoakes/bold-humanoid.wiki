@@ -80,7 +80,27 @@ To fully charge our 1300mAh batteries from empty takes a little over 45 minutes 
 
 ### Standard charging procedure
 
-![icharger-proc-01.jpg](icharger-proc-01.jpg)
+![Step 1](icharger-proc-01-thumb.jpg) ([View larger](icharger-proc-01.jpg))
+
+![Step 1](icharger-proc-02-thumb.jpg) ([View larger](icharger-proc-02.jpg))
+
+![Step 1](icharger-proc-03-thumb.jpg) ([View larger](icharger-proc-03.jpg))
+
+![Step 1](icharger-proc-04-thumb.jpg) ([View larger](icharger-proc-04.jpg))
+
+![Step 1](icharger-proc-05-thumb.jpg) ([View larger](icharger-proc-05.jpg))
+
+![Step 1](icharger-proc-06-thumb.jpg) ([View larger](icharger-proc-06.jpg))
+
+![Step 1](icharger-proc-07-thumb.jpg) ([View larger](icharger-proc-07.jpg))
+
+![Step 1](icharger-proc-08-thumb.jpg) ([View larger](icharger-proc-08.jpg))
+
+![Step 1](icharger-proc-09-thumb.jpg) ([View larger](icharger-proc-09.jpg))
+
+![Step 1](icharger-proc-10-thumb.jpg) ([View larger](icharger-proc-10.jpg))
+
+![Step 1](icharger-proc-11-thumb.jpg) ([View larger](icharger-proc-11.jpg))
 
 View the full manual: [PDF](docs/manual-charger-iC106B+_en.pdf)
 

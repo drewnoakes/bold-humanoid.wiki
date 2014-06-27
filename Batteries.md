@@ -78,6 +78,10 @@ To fully charge our 1300mAh batteries from empty takes a little over 45 minutes 
 
 ![charger-ic106B+.png](charger-ic106B+.png)
 
+### Standard charging procedure
+
+![charger-proc-01.jpg](charger-proc-01.jpg)
+
 View the full manual: [PDF](docs/manual-charger-iC106B+_en.pdf)
 
 ---

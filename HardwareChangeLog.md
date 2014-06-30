@@ -26,11 +26,13 @@ All hardware changes must be performed by two people, carefully checked and reco
 
 ## 2014-06-27 — Dagonet (Dan & Masood)
 
-* Pulled arm apart to expose the broken servo whose gears where stuck. Upon inspection there were teeth missing from the large gear, contributing to 'gear spinning'. This is the (left?) shoulder joint.
+* Pulled arm apart to expose the broken servo whose gears were stuck. Upon inspection there were teeth missing from the large gear, contributing to 'gear spinning'. This is the (left?) shoulder joint.
 * Inner servo gears replaced and inner dynamixel housing cleaned. The grease inside was metallic with traces of gear inside.
 * The motor was then connected to via the USB2Dynamixel device and the firmware updated and calibrated.
 
 **Status:** Bot is still under construction with the motor spinning in a wheel like mode. Other than behaviour, motor appears to be acting correctly. Firmware is thought to be too high a version as PID in the variable table has been rearranged. Firmware needs to be downgraded in order to complete this fix.
+
+---
 
 ## 2014-05-29 — Nimue (Drew)
 

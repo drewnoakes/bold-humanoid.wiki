@@ -26,7 +26,7 @@ All hardware changes must be performed by two people, carefully checked and reco
 
 ## 2014-06-27 — Dagonet (Dan & Masood)
 
-* Pulled arm apart to expose the broken servo whose gears were stuck. Upon inspection there were teeth missing from the large gear, contributing to 'gear spinning'. This is the (left?) shoulder joint.
+* Pulled arm apart to expose the broken servo whose gears were stuck. Upon inspection there were teeth missing from the large gear, contributing to 'gear spinning'. This is the left shoulder roll joint (id 4)
 * Inner servo gears replaced and inner dynamixel housing cleaned. The grease inside was metallic with traces of gear inside.
 * The motor was then connected to via the USB2Dynamixel device and the firmware updated and calibrated.
 

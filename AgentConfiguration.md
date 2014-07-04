@@ -22,7 +22,7 @@ This file contains values for the various settings within the agent. For example
 
 This specifies the setting with path `vision.enabled` has the boolean value `true`, and `vision.focal-length` has double value `0.025`.
 
-Note that this file inherits from `configuration-team.json`. Inherited configuration will be used for any properies not defined explicitly within this document. Parents may in turn have parents, allowing for a cascase of configuration data.
+Note that this file inherits from `configuration-team.json`. Inherited configuration will be used for any properties not defined explicitly within this document. Parents may in turn have parents, allowing for a cascade of configuration data.
 
 We use three levels of configuration file, cascading in the following top-down order:
 

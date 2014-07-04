@@ -42,13 +42,11 @@ This file specifies what settings are available at runtime in the system and con
             "enabled":
             {
                 "type": "bool",
-                "default": false,
                 "readonly": false
             },
             "focal-length":
             {
                 "type": "double",
-                "default": 0.025,
                 "min": 0.01,
                 "max": 1,
                 "readonly": true
@@ -87,7 +85,7 @@ The value of the setting may be checked, and modified:
     // toggle the value
     isVisionEnabledSetting->setValue(!isEnabled);
 
-Some settings are readonly, such as the `vision.focal-length` example given above. These are set at startup from the `configuration.json` file (if present, otherwise the default from `configuration-metadata.json` is used) and will not change throughout the lifetime of the process. Attempts to modify a readonly setting will throw an exception.
+Some settings are readonly, such as the `vision.focal-length` example given above. These are set at startup from the `configuration.json` file and will not change throughout the lifetime of the process. Attempts to modify a readonly setting will throw an exception.
 
 As these values do not change, you may read them out once and avoid the cost of indirect access via the `Setting<T>`. For example:
 

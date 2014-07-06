@@ -124,6 +124,26 @@ Save the file and regenerate the Grub configuration by running:
 
 ---
 
+# GRUB configuration
+
+We modify two default settings in the grub configuration to prevent waiting after a failed boot (usually this is just accidental power cycling) and to make a beep sound when booting.
+
+    sudo vim /etc/default/grub
+
+Add the line:
+
+    GRUB_RECORDFAIL_TIMEOUT=5
+
+Uncomment the line:
+
+    GRUB_INIT_TUNE="480 440 1"
+
+Save the file and regenerate the Grub configuration by running:
+
+    sudo update-grub
+
+---
+
 # Avahi
 
 Avahi works out of the box, when installed (on the robot as well as on your machine) the robot can be reached via `darwinN.local`.

@@ -1,4 +1,4 @@
-Data as of Wed Jul 2 13:58:41 BST 2014 on darwin1
+Data as of Mon Jul 7 20:08:01 BST 2014 on darwin1
 
 Distributor ID:	Ubuntu
 Description:	Ubuntu 13.10
@@ -6,7 +6,7 @@ Release:	13.10
 Codename:	saucy
 
 Filesystem                Size  Used Avail Use% Mounted on
-/dev/mapper/darwin1-root  2.5G  1.7G  636M  74% /
+/dev/mapper/darwin1-root  2.5G  1.7G  639M  73% /
 
 24M	/home/darwin
 33M	/boot
@@ -610,7 +610,7 @@ linux-headers-3.11.0-19                 	   60781	3.11.0-19.33
 linux-headers-3.11.0-19-generic         	   12347	3.11.0-19.33
 linux-image-3.11.0-19-generic           	   30290	3.11.0-19.33
 linux-image-extra-3.11.0-19-generic     	  103301	3.11.0-19.33
-linux-libc-dev                          	    3419	3.11.0-24.41
+linux-libc-dev                          	    3419	3.11.0-24.42
 linux-sound-base                        	      96	1.0.25+dfsg-0ubuntu4
 locales                                 	    9012	2.13+git20120306-9
 lockfile-progs                          	      68	0.1.17

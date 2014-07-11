@@ -71,3 +71,4 @@ These documents explain how to interface with the `boldhumanoid` executable.
 
 * [Useful Links](Links) to miscellaneous relevant resources
 * [Screen Recording](ScreenRecording) to use a screen capture to record the round table
+* [Linux Video Editing](VideoEditing) notes on the editing of video footage

@@ -74,3 +74,22 @@ When working on the Round Table code, it can be convenient to host the site loca
 However it is faster and more reliable to use Round Table on the robot directly, via `nginx`.
 
     http://tor
+
+---
+
+## Drawbridge
+
+During matches we cannot connect to bots via TCP (and therefore not via WebSockets.) However we are allowed to receive UDP packets from robots to our laptops.
+
+Therefore we have a bridging application called _Drawbridge_ which listens for our team's UDP messages, then relays them to the browser via WebSockets.
+
+To use it, run it locally.
+
+    make drawbridge
+    ./drawbridge
+
+Leave it running, then open Round Table. For example:
+
+    http://localhost/?forceload#drawbridge
+
+During development you can just use Round Table as usual (connecting to a bot) and so long as `drawbridge` is running on your local machine, the Drawbridge module will load correctly.

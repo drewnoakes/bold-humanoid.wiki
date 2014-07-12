@@ -34,6 +34,8 @@ If a `dist-upgrade` is done, reboot and uninstall old kernel(s). Use `uname -a` 
 
 We have a login-time bash script for consistent environments on the robots. This script is the `.bash_team` file, which we keep in version control. Append the following text to `~/.bashrc`:
 
+    export BOLD_HUMANOID_DIR=~/
+
     # load team configuration
     if [ -f ~/.bash_team ]; then
         . ~/.bash_team

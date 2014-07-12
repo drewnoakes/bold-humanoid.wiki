@@ -37,8 +37,8 @@ We have a login-time bash script for consistent environments on the robots. This
     export BOLD_HUMANOID_DIR=~/
 
     # load team configuration
-    if [ -f ~/.bash_team ]; then
-        . ~/.bash_team
+    if [ -f $BOLD_HUMANOID_DIR/.bash_team ]; then
+        . $BOLD_HUMANOID_DIR/.bash_team
     fi
 
 It's also nice to turn colour prompts on by uncommenting the line:

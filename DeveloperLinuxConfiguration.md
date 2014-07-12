@@ -188,3 +188,15 @@ To have a coloured prompt, edit your `~./bashrc` file, and uncomment the followi
 To show the current git branch and status on your command line prompt, edit your `~/.bashrc` file and replace the setting of variable `PS1` with:
 
     PS1='${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[0;31m\]$(__git_ps1)\[\033[00m\]\$ '
+
+---
+
+# The `bh` script
+
+If you want to use the `bh` script from the command line, you can configure it to run from any location and with tab key completion by adding the following to your `.bashrc` file.
+
+Change the first line to match your checkout path.
+
+    export BOLD_HUMANOID_DIR=~/bold-humanoid
+    alias bh='$BOLD_HUMANOID_DIR/bh'
+    . $BOLD_HUMANOID_DIR/bh_completion

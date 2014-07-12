@@ -34,6 +34,7 @@ If a `dist-upgrade` is done, reboot and uninstall old kernel(s). Use `uname -a` 
 
 We have a login-time bash script for consistent environments on the robots. This script is the `.bash_team` file, which we keep in version control. Append the following text to `~/.bashrc`:
 
+    #!bash
     export BOLD_HUMANOID_DIR=~/
 
     # load team configuration
@@ -303,6 +304,7 @@ Once installed, modify the script that runs when a conflict is detected:
 
 Append the following content at the end of the file (but before the `exit 0` line):
 
+    #!bash
     # Make audible verbal announcement when a conflict is detected
     espeak -p 0 -s 90 -v english-mb-en1 "IP address conflict detected"
 

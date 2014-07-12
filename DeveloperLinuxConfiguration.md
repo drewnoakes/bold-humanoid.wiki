@@ -197,6 +197,7 @@ If you want to use the `bh` script from the command line, you can configure it t
 
 Change the first line to match your checkout path.
 
+    #!bash
     export BOLD_HUMANOID_DIR=~/bold-humanoid
     alias bh='$BOLD_HUMANOID_DIR/bh'
     . $BOLD_HUMANOID_DIR/bh_completion

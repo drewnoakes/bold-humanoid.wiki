@@ -37,7 +37,7 @@
 |Bors   |19|30|Joints 17 & 19 have v31|
 |Dagonet|19|31|Joint 4 has v36|
 |Ywain  |?|?||
-|Tor    |?|?||
+|Tor    |19|31|Joint 17 has v30|
 
 = Bot MX28 Issues
 
@@ -47,6 +47,8 @@
 |Dagonet|Left Shoulder Roll|Does not move|High|2014-07-14|
 |Dagonet|Right Shoulder Roll|Does not move|High|2014-07-14|
 |Dagonet|Left Shoulder Roll|Version 36|High|2014-07-14|
+|Tor|Left Shoulder Roll|Crunches when in downward position|Medium|2014-07-14|
+|Tor|Left Shoulder Roll|Crunches when in downward position|Low|2014-07-14|
 
 = Per-robot Notes
 

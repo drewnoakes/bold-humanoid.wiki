@@ -34,7 +34,7 @@
 |Nimue  |19|31||
 |Gareth |?|?||
 |Oberon |?|?||
-|Bors   |?|?||
+|Bors   |19|30|Joints 17 & 19 have v31|
 |Dagonet|?|?||
 |Ywain  |?|?||
 |Tor    |?|?||

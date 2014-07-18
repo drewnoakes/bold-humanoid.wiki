@@ -24,6 +24,16 @@ All hardware changes must be performed by two people, carefully checked and reco
 
 ---
 
+## 2014-07-12 — Dagonet (Drew)
+
+* Attempted to downgrade firmware on motor using an old version of RoboPlus.
+* Motor stopped spinning after this, but as soon as the software attempted to drive it, the LED started flashing.
+* Put a new motor in it's place to get the robot working.
+
+**Status:** Bot working again.
+
+---
+
 ## 2014-06-27 — Dagonet (Dan & Masood)
 
 * Pulled arm apart to expose the broken servo whose gears were stuck. Upon inspection there were teeth missing from the large gear, contributing to 'gear spinning'. This is the left shoulder roll joint (id 4)

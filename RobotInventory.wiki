@@ -39,6 +39,12 @@
 |Ywain  |?|?||
 |Tor    |?|?||
 
+= Bot MX28 Issues
+
+|=Bot|=Hardware|=Problem|=Severity|=Date Noticed|
+|Bors|Left Shoulder Roll|Crunches when in downward position|Medium|2014-07-14|
+|Bors|Right Shoulder Roll|Crunches when in downward position|Medium|2014-07-14|
+
 = Per-robot Notes
 
 === Nimue
@@ -58,10 +64,6 @@
 * Camera cable sometimes disconnects when head turned to full extent, causing crash. Seems that the process can restart successfully though. The error message seen is:
 
     [Camera::capture] Error dequeueing buffer: No such device (19)
-
-|=Hardware|=Problem|=Severity|=Fixed?|
-|Left Shoulder Roll|Crunches when in downward position|Medium|N|
-|Right Shoulder Roll|Crunches when in downward position|Medium|N|
 
 === Ywain
 

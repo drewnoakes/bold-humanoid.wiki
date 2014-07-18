@@ -50,7 +50,7 @@
 |Dagonet|Right Shoulder Roll|Does not move|High|2014-07-14|Dan&Masood|
 |Dagonet|Left Shoulder Roll|Version 36|High|2014-07-14|Dan&Masood|
 |Ywain|Left Shoulder Roll|Does not move|High|2014-07-14|Dan&Masood|
-|Ywain|Right Shoulder Roll|Crunches when in downward position|2014-07-14|Dan&Masood|
+|Ywain|Right Shoulder Roll|Crunches when in downward position|Low|2014-07-14|Dan&Masood|
 |Tor|Left Shoulder Roll|Crunches when in downward position|Medium|2014-07-14|Dan&Masood|
 |Tor|Left Shoulder Roll|Crunches when in downward position|Low|2014-07-14|Dan&Masood|
 

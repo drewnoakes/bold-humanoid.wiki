@@ -42,10 +42,10 @@
 = Bot MX28 Issues
 
 |=Bot|=Hardware|=Problem|=Severity|=Date Noticed|=Noted By|
-|Nimue|Left Shoulder Roll|Crunches when in downward position|Low|2014-07-14|
-|Nimue|Right Shoulder Roll|Crunches when in downward position|Low|2014-07-14|
-|Nimue|Left Hip Pitch|Crunches when in downward position|Low|2014-07-14|
-|Nimue|Right Hip Pitch|Crunches when in downward position|Low|2014-07-14|
+|Nimue|Left Shoulder Roll|Crunches when in downward position|Low|2014-07-14|Dan&Masood|
+|Nimue|Right Shoulder Roll|Crunches when in downward position|Low|2014-07-14|Dan&Masood|
+|Nimue|Left Hip Pitch|Crunches when in downward position|Low|2014-07-14|Dan&Masood|
+|Nimue|Right Hip Pitch|Crunches when in downward position|Low|2014-07-14|Dan&Masood|
 |Gareth|Left Shoulder Roll|Does not move|High|2014-07-14|Dan&Masood|
 |Gareth|Right Shoulder Roll|Crunches when in downward position|Low|2014-07-14|Dan&Masood|
 |Oberon|Left Shoulder Roll|Crunches when in downwards position|Low|2014-07-14|Dan&Masood|

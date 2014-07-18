@@ -6,7 +6,7 @@
 |Oberon |Sir Oberon, King of Shadows and Fairies|darwin3.local, oberon |192.168.*.3|-
 |Bors   |Sir Bors the Younger                   |darwin4.local, bors   |192.168.*.4|SNPR130356
 |Dagonet|Sir Dagonet, the Court Jester          |darwin5.local, dagonet|192.168.*.5|SNPR130355
-|Ywain  |Sir Ywain the Adventurous/Bastard      |darwin6.local, ywain  |192.168.*.6|-
+|Ywain  |Sir Ywain the Adventurous/Bastard      |darwin6.local, ywain  |192.168.*.6|SNPR130353
 |Tor    |Sir Tor, Son of Ars                    |darwin7.local, tor    |192.168.*.7|SNPR130357
 
 = Status
@@ -36,21 +36,23 @@
 |Oberon |?|?||
 |Bors   |19|30|Joints 17 & 19 have v31|
 |Dagonet|19|31|Joint 4 has v36|
-|Ywain  |?|?||
+|Ywain  |19|31||
 |Tor    |19|31|Joint 17 has v30|
 
 = Bot MX28 Issues
 
-|=Bot|=Hardware|=Problem|=Severity|=Date Noticed|
-|Gareth|Left Shoulder Roll|Does not move|High|2014-07-14|
-|Gareth|Right Shoulder Roll|Crunches when in downward position|Low|2014-07-14|
-|Bors|Left Shoulder Roll|Crunches when in downward position|Medium|2014-07-14|
-|Bors|Right Shoulder Roll|Crunches when in downward position|Medium|2014-07-14|
-|Dagonet|Left Shoulder Roll|Does not move|High|2014-07-14|
-|Dagonet|Right Shoulder Roll|Does not move|High|2014-07-14|
-|Dagonet|Left Shoulder Roll|Version 36|High|2014-07-14|
-|Tor|Left Shoulder Roll|Crunches when in downward position|Medium|2014-07-14|
-|Tor|Left Shoulder Roll|Crunches when in downward position|Low|2014-07-14|
+|=Bot|=Hardware|=Problem|=Severity|=Date Noticed|=Noted By|
+|Gareth|Left Shoulder Roll|Does not move|High|2014-07-14|Dan&Masood|
+|Gareth|Right Shoulder Roll|Crunches when in downward position|Low|2014-07-14|Dan&Masood|
+|Bors|Left Shoulder Roll|Crunches when in downward position|Medium|2014-07-14|Dan&Masood|
+|Bors|Right Shoulder Roll|Crunches when in downward position|Medium|2014-07-14|Dan&Masood|
+|Dagonet|Left Shoulder Roll|Does not move|High|2014-07-14|Dan&Masood|
+|Dagonet|Right Shoulder Roll|Does not move|High|2014-07-14|Dan&Masood|
+|Dagonet|Left Shoulder Roll|Version 36|High|2014-07-14|Dan&Masood|
+|Ywain|Left Shoulder Roll|Does not move|High|2014-07-14|Dan&Masood|
+|Ywain|Right Shoulder Roll|Crunches when in downward position|2014-07-14|Dan&Masood|
+|Tor|Left Shoulder Roll|Crunches when in downward position|Medium|2014-07-14|Dan&Masood|
+|Tor|Left Shoulder Roll|Crunches when in downward position|Low|2014-07-14|Dan&Masood|
 
 = Per-robot Notes
 

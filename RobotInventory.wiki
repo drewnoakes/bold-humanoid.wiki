@@ -28,6 +28,17 @@
 * USB shield removed from darwin1->7
 * Motherboard screws fastened using loctite on darwin1->7
 
+= Firmware Versions
+
+|=|=CM730 Firmware Version|=MX28 Firmware Version|=Notes|
+|Nimue  |19|31||
+|Gareth |?|?||
+|Oberon |?|?||
+|Bors   |?|?||
+|Dagonet|?|?||
+|Ywain  |?|?||
+|Tor    |?|?||
+
 = Per-robot Notes
 
 === Nimue

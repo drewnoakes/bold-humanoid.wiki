@@ -5,7 +5,7 @@
 |Gareth |Sir Gareth Goodhands                   |darwin2.local, gareth |192.168.*.2|-
 |Oberon |Sir Oberon, King of Shadows and Fairies|darwin3.local, oberon |192.168.*.3|-
 |Bors   |Sir Bors the Younger                   |darwin4.local, bors   |192.168.*.4|SNPR130356
-|Dagonet|Sir Dagonet, the Court Jester          |darwin5.local, dagonet|192.168.*.5|-
+|Dagonet|Sir Dagonet, the Court Jester          |darwin5.local, dagonet|192.168.*.5|SNPR130355
 |Ywain  |Sir Ywain the Adventurous/Bastard      |darwin6.local, ywain  |192.168.*.6|-
 |Tor    |Sir Tor, Son of Ars                    |darwin7.local, tor    |192.168.*.7|SNPR130357
 
@@ -35,7 +35,7 @@
 |Gareth |?|?||
 |Oberon |?|?||
 |Bors   |19|30|Joints 17 & 19 have v31|
-|Dagonet|?|?||
+|Dagonet|19|31|Joint 4 has v36|
 |Ywain  |?|?||
 |Tor    |?|?||
 
@@ -44,6 +44,9 @@
 |=Bot|=Hardware|=Problem|=Severity|=Date Noticed|
 |Bors|Left Shoulder Roll|Crunches when in downward position|Medium|2014-07-14|
 |Bors|Right Shoulder Roll|Crunches when in downward position|Medium|2014-07-14|
+|Dagonet|Left Shoulder Roll|Does not move|High|2014-07-14|
+|Dagonet|Right Shoulder Roll|Does not move|High|2014-07-14|
+|Dagonet|Left Shoulder Roll|Version 36|High|2014-07-14|
 
 = Per-robot Notes
 

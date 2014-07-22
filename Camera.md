@@ -68,3 +68,11 @@ The order of application of these control values is important due to interaction
             exposure_auto_priority (bool)   : default=0 value=0
                       pan_absolute (int)    : min=-36000 max=36000 step=3600 default=0 value=0
                      tilt_absolute (int)    : min=-36000 max=36000 step=3600 default=0 value=0
+
+## Connectors
+
+The cable connector type that inserts into the Logitech camera is called a `jst sm05b-srss-tb(lf)(sn)` and appears to only be sold in bulk. (Buying singular is possible [here](http://www.cdiweb.com/ProductDetail/0--jst/187624/#.U873ad_Hm00)) Robotis do not sell these and when spoken to in person have no idea about what they are. In order to rebuild one of these cables, crimps are required of correct size and ideally all of the cable should be re-wrapped. This is not an easy process.
+
+![Connector](http://media.digikey.com/photos/JST%20Photos/SM05B-SRSS-TB\(LF\)\(SN\).jpg)
+
+Persons to speak about this type of issue would be the [BitBots](http://robocup.informatik.uni-hamburg.de/en/about-us/hamburg-bit-bots/) as they have plenty of experience in dealing with the Darwin hardware and have themselves replaced these cables.

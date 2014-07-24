@@ -31,6 +31,7 @@ We use [Trello](https://trello.com/boldhearts) for collaborative planning. If yo
 * [Disk Space](DiskSpace) tips on freeing up disk space when needed
 * [Un-bootable Darwin fix](Un-bootable Darwin fix) troubleshooting an unbootable Darwin
 * [Audio](Audio) configuring the robot for sound
+* [Linux Package Recovery](LinuxPackageRecovery) for repairing corrupted Linux packages
 
 ## Agent Administration
 

@@ -4,6 +4,34 @@ Dynamixel Wizard is useful for writing firmware to servos and for recalibrating 
 
 ---
 
+# Connecting
+
+Set the switch at the side of the _USB2Dynamixel_ device to _TTL_. Plug the device into one port on the MX28, and plug the other port into the _SMPS2Dynamixel_ (DC power adapter.)
+
+A red LED will light in the USB2Dynamixel.
+
+In _Dynamixel Wizard_ select a COM port and click the _Open Port_ icon.
+
+![Dynamixel Wizard Port Selection](dynamixel-wizard-port-selection.png)
+
+On Drew's laptop, COM4, COM5 and COM6 are shown and only COM6 worked correctly.
+
+If the port opens successfully, you will see the following screen:
+
+![Dynamixel Wizard Device Search](dynamixel-wizard-device-search.png)
+
+Click _Start searching_.
+
+![Dynamixel Wizard Search Progress](dynamixel-wizard-device-search-progress.png)
+
+Select the found device in the treeview.
+
+![Dynamixel Wizard Device Table](dynamixel-wizard-device-table.png)
+
+Disconnect from the MX28 by clicking the _Close Port_ icon.
+
+---
+
 ## Included Firmware Versions
 
 ### AX, DX, EX series

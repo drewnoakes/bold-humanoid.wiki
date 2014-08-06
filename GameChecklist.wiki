@@ -1,3 +1,66 @@
+# Per Event
+
+* Review official rules of event
+* Measure field, goals and ball
+* Test kicks with official competition ball
+* Compare all fields for lighting, uneven surfaces, visible surroundings
+* Set time zone so that log files match wall time
+* Create location config file
+    * Set team number
+    * Reference in each robot's `configuration-agent.json`
+* Determine team subnet
+
+---
+
+# Before Each Game
+
+* Choose which robots to use
+* Assign uniform numbers
+* Consult with other team
+    * Decide who has kick off
+    * Decide which side to start from
+    * Decide team colour & update markings
+    * Observe opponent robots
+        * Check for colours that might interfere with vision
+* Charge batteries
+* Set up camera(s) on tripod(s) in good positions for game
+
+### Per robot
+
+* Screw tightening / replacement
+* Walk testing
+    * Update offsets as required
+
+* Test vision system
+    * Camera settings
+    * Pixel labels
+    * Distance estimates
+* Test game controller comms
+* Test team mate comms
+
+* Configure robot to connect to correct wifi network
+* Deploy binaries & configuration
+* Set max volume on all bots
+
+---
+
+# During Each Game
+
+* Make notes about observed issues (include time and robot name)
+
+---
+
+# After Each Game
+
+* Charge batteries
+* Review log files for noted issues
+* Report result on social media (Facebook and Twitter)
+
+
+
+
+---
+
 ==**Game Checklist**
 
 Below is a checklist for each game to be done prior to any competition to reduce dem competitions stresses. Feel free to change it as we discover our needs change.
@@ -59,7 +122,7 @@ Use this time to fuel up, re-charge batteries and talk about the following:
 
 * Celebrate successes (Say something cool like "I love it when a plan comes together" with a pint in your hand)
 
-* Blame Drew for anything that went wrong.
+* Blame Barry for anything that went wrong.
 
 * Useful steps to be taken to be even better for the next match
 

@@ -58,6 +58,7 @@ These documents explain how to interface with the `boldhumanoid` executable.
 * [Kinematics](Kinematics) dimensions, orientations and relative positions of body parts
 * [Camera](Camera) information about the webcam used for vision
 * [Router](Router) details on router setup
+* [RoboPlus](RoboPlus) and [Dynamixel Wizard](DynamixelWizard) are tools for working with Dynamixel devices
 
 ## Concepts
 

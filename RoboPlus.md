@@ -14,7 +14,35 @@ Of these sub-applications, we only use [Dynamixel Wizard](DynamixelWizard).
 
 RoboPlus is implemented using the .NET framework and only runs on Windows.
 
+---
+
+## Installation
+
 Several versions are available. Generally you will select the version of RoboPlus whose Dynamixel Wizard includes the required firmware version, as newer versions of the Wizard are unable to install old firmwares.
+
+Drew has a copy of every version of RoboPlus on his USB key.
+
+Assuming you have Windows 7 or 8, download the version that does not include the bundled .NET runtime.
+
+Run this installer. Choose English, accept the license agreement.
+
+Install to the default directory `c:\Program Files (x86)\ROBOTIS\RoboPlus`.
+
+---
+
+## Usage
+
+New versions will attempt to download updates automatically. If you are trying to install an old firmware version, you may wish to disconnect from the internet first.
+
+Run RoboPlus.
+
+![RoboPlus main screen](roboplus-main-screen.png)
+
+Click on the _Expert_ tab.
+
+![RoboPlus expert tab](roboplus-expert-tab.png)
+
+Now, launch the [Dynamixel Wizard](DynamixelWizard). It will appear in a new window.
 
 ---
 

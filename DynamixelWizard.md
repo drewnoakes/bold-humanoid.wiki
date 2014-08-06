@@ -1,6 +1,14 @@
 # Dynamixel Wizard
 
-Dynamixel Wizard is useful for writing firmware to servos and for recalibrating after changing gear sets.
+Dynamixel Wizard is a tool bundled with [RoboPlus](RoboPlus).
+
+It is useful for:
+
+* determining a device's baud rate and ID
+* changing values (such as baud, ID, etc)
+* changing firmware versions
+* recalibrating after disassembly, for example to replace gears
+* experimenting with a device's control/data table to learn its function and capabilities
 
 ---
 

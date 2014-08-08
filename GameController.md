@@ -8,11 +8,11 @@ controller.
 
 ## Installation
 
-As of 2014, we use the version from the FUmanoids [GitHub repository](https://github.com/fumanoids/GameController/).
+As of 2014, we use the version from the BHuman [GitHub repository](https://github.com/bhuman/GameController).
 
 From the parent directory you wish to install to:
 
-    git clone git@github.com:fumanoids/GameController.git game-controller
+    git clone git@github.com:bhuman/GameController.git game-controller
     cd game-controller
     ant
 

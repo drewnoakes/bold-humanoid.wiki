@@ -16,7 +16,7 @@ You will need the following packages in order to compile:
 
     sudo apt-get install build-essential cmake cmake-curses-gui gdb valgrind libeigen3-dev libopencv-dev \
     libsigc++-2.0-dev libssl-dev swig git gitk libpython3-dev python3-scipy libespeak-dev \
-    mbrola mbrola-en1 python-numpy avahi-daemon
+    mbrola mbrola-en1 python-numpy avahi-daemon libasound2-dev libfftw3-dev
 
 In `Lubuntu` the package named `libpython3-dev` is `libpython3.3-dev`.
 

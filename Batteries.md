@@ -10,6 +10,21 @@ Keep full/empty batteries in clearly marked containers. For batteries that have 
 
 ---
 
+# Battery Cavity
+
+The housing for batteries on the robot has the following dimensions:
+
+* 44mm width
+* 33mm height
+* 80mm depth
+
+The door that screws onto this cavity adds a little more to the depth, but not at the full width.
+
+* 39mm width
+* 6mm extra depth
+
+---
+
 # LiPo batteries
 
 LiPo (lithium-polymer) batteries are the most common type of batteries for robotics.

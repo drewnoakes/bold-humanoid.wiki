@@ -181,7 +181,7 @@ If you want to use `vim` and have a dark background in your terminal, make sure 
 
     set background=dark
 
-To have a coloured prompt, edit your `~./bashrc` file, and uncomment the following line:
+To have a coloured prompt, edit your `~/.bashrc` file, and uncomment the following line:
 
     force_color_prompt=yes
 

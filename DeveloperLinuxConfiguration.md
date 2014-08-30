@@ -18,6 +18,8 @@ You will need the following packages in order to compile:
     libsigc++-2.0-dev libssl-dev swig git gitk libpython3-dev python3-scipy libespeak-dev \
     mbrola mbrola-en1 python-numpy avahi-daemon libasound2-dev libfftw3-dev
 
+If you wish to build the Robotis `action_editor` tool, you will also need `libncurses-dev`.
+
 In `Lubuntu` the package named `libpython3-dev` is `libpython3.3-dev`.
 
 Please update this list if you discover more.
@@ -28,15 +30,17 @@ In order to build the [Round Table](RoundTable), you must install [TypeScript](h
 
     sudo apt-get install npm
     sudo ln -s /usr/bin/nodejs /usr/bin/node
-    sudo npm install -g typescript
 
-If typescript fails to install, please try the following:
+If `npm` fails to install, please try the following:
 
     sudo add-apt-repository ppa:chris-lea/node.js
     sudo apt-get update
     sudo apt-get install nodejs
 
-If you wish to build the `action_editor` tool on the robot, you will also need the package `libncurses-dev`.
+Once `npm` is installed, you can install relevant node modules:
+
+    sudo npm install -g typescript
+    sudo npm install -g karma-cli
 
 ---
 

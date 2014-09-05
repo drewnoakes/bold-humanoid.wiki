@@ -90,7 +90,7 @@ If after installing audio tools you see errors related to ALSA lib (test via `es
 
 ### Libraries
 
-    sudo apt-get install libopencv-core2.4 libopencv-highgui2.4 libespeak1 python3-numpy libjpeg8 libncurses5
+    sudo apt-get install libopencv-core2.4 libopencv-highgui2.4 libespeak1 python3-numpy libjpeg8 libncurses5 libfftw3-3
 
 Details:
 
@@ -98,6 +98,7 @@ Details:
 * `libespeak1` is used for our agent's voice
 * `python3-numpy` is required for Python scripting
 * `libjpeg8` and `libcurses5` are used by the Robotis tools
+* `libfftw3-3` is used for whistle/sound recognition
 
 ---
 

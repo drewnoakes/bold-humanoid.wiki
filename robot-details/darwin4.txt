@@ -1,4 +1,4 @@
-Data as of Fri Jul 4 12:31:20 BST 2014 on darwin4
+Data as of Tue Jul 22 22:07:27 BST 2014 on darwin4
 
 Distributor ID:	Ubuntu
 Description:	Ubuntu 13.10
@@ -6,9 +6,9 @@ Release:	13.10
 Codename:	saucy
 
 Filesystem                Size  Used Avail Use% Mounted on
-/dev/mapper/darwin4-root  2.5G  1.4G  1.0G  57% /
+/dev/mapper/darwin4-root  2.5G  1.5G  837M  65% /
 
-26M	/home/darwin
+191M	/home/darwin
 20K	/home/sander
 33M	/boot
 
@@ -32,17 +32,24 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 
 {
-  "inherits": "configuration-hatfield.json",
+  "inherits": "configuration-rc2014.json",
 
-  "uniform-number": 2,
-  "team-number": 2,
-  "team-colour": 2,
+  "uniform-number": 5,
   "player-name": "bors",
 
-  "mitecom": {
-    "local-port": 12322,
-    "remote-port": 12322
+  "hardware": {
+    "offsets": {
+      "ankle-pitch-r": -7,
+      "ankle-roll-l": -28,
+      "ankle-roll-r": -20
+    }
+  },
+  "camera": {
+    "calibration": {
+      "tilt-angle-degrees": -39
+    }
   }
+
 }
 
 

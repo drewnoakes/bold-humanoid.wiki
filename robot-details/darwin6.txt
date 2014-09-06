@@ -1,4 +1,4 @@
-Data as of Fri Jan 10 13:07:58 GMT 2014 on darwin6
+Data as of Thu Jul 24 18:08:26 BST 2014 on darwin6
 
 Distributor ID:	Ubuntu
 Description:	Ubuntu 13.10
@@ -6,16 +6,19 @@ Release:	13.10
 Codename:	saucy
 
 Filesystem               Size  Used Avail Use% Mounted on
-/dev/mapper/darwin-root  2.5G  1.3G  1.1G  56% /
+/dev/mapper/darwin-root  2.5G  1.4G  928M  61% /
 
-132M	/home/darwin
+191M	/home/darwin
+33M	/boot
 
 /etc/network/interfaces
 
 auto lo
 iface lo inet loopback
 auto eth0
-iface eth0 inet dhcp
+iface eth0 inet static
+	address 192.168.123.6
+	netmask	255.255.255.0
 
 /etc/hosts
 
@@ -27,6 +30,20 @@ ff00::0 ip6-mcastprefix
 ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 
+{
+  "inherits": "configuration-rc2014.json",
+  
+  "uniform-number": 2,
+  "player-name": "ywain",
+
+  "camera": {
+    "settings": {
+      "exposure-absolute": 1000
+    }
+  }
+}
+
+
 accountsservice                         	     420	0.6.34-0ubuntu6
 acpid                                   	     167	1:2.0.18-1ubuntu2
 adduser                                 	     644	3.113+nmu3ubuntu2
@@ -36,11 +53,11 @@ apparmor                                	    1125	2.8.0-0ubuntu31.1
 apparmor-easyprof                       	     162	2.8.0-0ubuntu31.1
 apport                                  	    1256	2.12.5-0ubuntu2.2
 apport-symptoms                         	      75	0.20
-apt                                     	    3341	0.9.9.1~ubuntu3
+apt                                     	    3345	0.9.9.1~ubuntu3.2
 aptitude                                	    4483	0.6.8.2-1ubuntu2
 aptitude-common                         	    4176	0.6.8.2-1ubuntu2
-apt-transport-https                     	     182	0.9.9.1~ubuntu3
-apt-utils                               	     644	0.9.9.1~ubuntu3
+apt-transport-https                     	     182	0.9.9.1~ubuntu3.2
+apt-utils                               	     644	0.9.9.1~ubuntu3.2
 apt-xapian-index                        	     336	0.45ubuntu3
 at                                      	     175	3.1.13-2ubuntu2
 avahi-daemon                            	     338	0.6.31-2ubuntu4.1
@@ -50,7 +67,7 @@ bash                                    	    1388	4.2-5ubuntu3
 bash-completion                         	     871	1:2.0-1ubuntu3
 bc                                      	     224	1.06.95-8
 beep                                    	      78	1.3-3
-bind9-host                              	     169	1:9.9.3.dfsg.P2-4ubuntu1
+bind9-host                              	     169	1:9.9.3.dfsg.P2-4ubuntu1.1
 binutils                                	   10792	2.23.52.20130913-0ubuntu1
 bsdmainutils                            	     533	9.0.5ubuntu1
 bsdutils                                	     188	1:2.20.1-5.1ubuntu9
@@ -59,7 +76,7 @@ busybox-static                          	    1859	1:1.20.0-8.1ubuntu1
 byobu                                   	     582	5.60-0ubuntu1
 bzip2                                   	     113	1.0.6-4
 bzr                                     	     101	2.6.0-3ubuntu1
-ca-certificates                         	     397	20130610
+ca-certificates                         	     406	20130906ubuntu0.13.10.1
 command-not-found                       	      52	0.3ubuntu8
 command-not-found-data                  	    2592	0.3ubuntu8
 console-setup                           	    1531	1.70ubuntu7
@@ -67,32 +84,34 @@ coreutils                               	    5988	8.20-3ubuntu5
 cpio                                    	     312	2.11+dfsg-1ubuntu1
 crda                                    	      95	1.1.2-1ubuntu2
 cron                                    	     294	3.0pl1-124ubuntu2
-curl                                    	     299	7.32.0-1ubuntu1.2
+curl                                    	     299	7.32.0-1ubuntu1.4
 dash                                    	     203	0.5.7-3ubuntu1
 dbus                                    	    1006	1.6.12-0ubuntu10
+dctrl-tools                             	     328	2.23
 debconf                                 	     613	1.5.50ubuntu1
 debconf-i18n                            	    1100	1.5.50ubuntu1
 debhelper                               	     992	9.20130630ubuntu1
+debian-goodies                          	     190	0.63
 debianutils                             	     273	4.4
 dh-apparmor                             	      85	2.8.0-0ubuntu31.1
 dh-python                               	     303	1.20131003-1
 diffutils                               	     396	1:3.2-8
 dmidecode                               	     155	2.12-2
 dmsetup                                 	     178	2:1.02.77-6ubuntu1
-dnsutils                                	     351	1:9.9.3.dfsg.P2-4ubuntu1
+dnsutils                                	     351	1:9.9.3.dfsg.P2-4ubuntu1.1
 dosfstools                              	     199	3.0.16-2ubuntu2
-dpkg                                    	    6559	1.16.12ubuntu1
-dpkg-dev                                	    1631	1.16.12ubuntu1
+dpkg                                    	    6559	1.16.12ubuntu1.3
+dpkg-dev                                	    1631	1.16.12ubuntu1.3
 e2fslibs                                	     408	1.42.8-1ubuntu1
 e2fsprogs                               	    2368	1.42.8-1ubuntu1
 ed                                      	     117	1.9-2
 eject                                   	     152	2.1.5+deb1+cvs20081104-13
 esound-common                           	      79	0.2.41-11
-espeak                                  	     230	1.47.11-1
-espeak-data                             	    1872	1.47.11-1
+espeak                                  	     230	1.47.11-1ubuntu0.1
+espeak-data                             	    1873	1.47.11-1ubuntu0.1
 ethtool                                 	     316	1:3.9-1
 fakeroot                                	     334	1.20-1
-file                                    	      93	5.11-2ubuntu4
+file                                    	      93	5.11-2ubuntu4.2
 findutils                               	     668	4.4.2-6ubuntu1
 fontconfig                              	     541	2.10.93-0ubuntu1
 fontconfig-config                       	     348	2.10.93-0ubuntu1
@@ -107,8 +126,8 @@ gdb                                     	    5381	7.6.1-0ubuntu3
 gettext                                 	    3308	0.18.1.1-10ubuntu3
 gettext-base                            	     332	0.18.1.1-10ubuntu3
 gir1.2-glib-2.0                         	     605	1.38.0-0ubuntu1
-gnupg                                   	    1680	1.4.14-1ubuntu2.1
-gpgv                                    	     436	1.4.14-1ubuntu2.1
+gnupg                                   	    1680	1.4.14-1ubuntu2.2
+gpgv                                    	     436	1.4.14-1ubuntu2.2
 grep                                    	     668	2.14-3
 groff-base                              	    2742	1.22.2-3
 grub2-common                            	     198	2.00-19ubuntu2.1
@@ -122,7 +141,7 @@ hexedit                                 	     108	1.2.12-4
 hicolor-icon-theme                      	    1413	0.12-1ubuntu2
 hostname                                	      81	3.13ubuntu1
 htop                                    	     185	1.0.2-2
-ifupdown                                	     220	0.7.44ubuntu3
+ifupdown                                	     221	0.7.44ubuntu3.1
 info                                    	     410	5.1.dfsg.1-4ubuntu1
 initramfs-tools                         	     364	0.103ubuntu1.1
 initramfs-tools-bin                     	     119	0.103ubuntu1.1
@@ -136,6 +155,7 @@ iproute                                 	      40	1:3.10.0-1ubuntu1
 iptables                                	    1310	1.4.18-1.1ubuntu1
 iputils-ping                            	     151	3:20121221-1ubuntu1
 iputils-tracepath                       	     100	3:20121221-1ubuntu1
+ipwatchd                                	     128	1.2.1-1
 irqbalance                              	     116	1.0.6-2
 isc-dhcp-client                         	    1938	4.2.4-7ubuntu8
 isc-dhcp-common                         	    1880	4.2.4-7ubuntu8
@@ -158,8 +178,8 @@ libalgorithm-diff-xs-perl               	      86	0.04-2build3
 libalgorithm-merge-perl                 	      80	0.08-2
 libapparmor1                            	     127	2.8.0-0ubuntu31.1
 libapparmor-perl                        	     193	2.8.0-0ubuntu31.1
-libapt-inst1.5                          	     715	0.9.9.1~ubuntu3
-libapt-pkg4.12                          	    2771	0.9.9.1~ubuntu3
+libapt-inst1.5                          	     715	0.9.9.1~ubuntu3.2
+libapt-pkg4.12                          	    2771	0.9.9.1~ubuntu3.2
 libasn1-8-heimdal                       	     793	1.6~git20120403+dfsg1-3ubuntu0.1
 libasound2                              	    1179	1.0.27.2-1ubuntu6
 libasound2-data                         	     336	1.0.27.2-1ubuntu6
@@ -178,10 +198,10 @@ libavahi-client3                        	     136	0.6.31-2ubuntu4.1
 libavahi-common3                        	     121	0.6.31-2ubuntu4.1
 libavahi-common-data                    	     116	0.6.31-2ubuntu4.1
 libavahi-core7                          	     297	0.6.31-2ubuntu4.1
-libavcodec53                            	   13233	6:0.8.9-0ubuntu0.13.10.1
-libavformat53                           	    2522	6:0.8.9-0ubuntu0.13.10.1
-libavutil51                             	     369	6:0.8.9-0ubuntu0.13.10.1
-libbind9-90                             	     102	1:9.9.3.dfsg.P2-4ubuntu1
+libavcodec53                            	   13243	6:0.8.12-0ubuntu0.13.10.1
+libavformat53                           	    2532	6:0.8.12-0ubuntu0.13.10.1
+libavutil51                             	     371	6:0.8.12-0ubuntu0.13.10.1
+libbind9-90                             	     102	1:9.9.3.dfsg.P2-4ubuntu1.1
 libblas3                                	     576	1.2.20110419-5
 libblkid1                               	     253	2.20.1-5.1ubuntu9
 libboost-iostreams1.53.0                	     158	1.53.0-6+exp3ubuntu8
@@ -198,9 +218,9 @@ libclass-accessor-perl                  	     104	0.34-1
 libclass-isa-perl                       	      53	0.36-5
 libcomerr2                              	     100	1.42.8-1ubuntu1
 libcroco3                               	     338	0.6.8-2
-libcups2                                	     576	1.7.0~rc1-0ubuntu5.1
-libcurl3                                	     534	7.32.0-1ubuntu1.2
-libcurl3-gnutls                         	     518	7.32.0-1ubuntu1.2
+libcups2                                	     577	1.7.0~rc1-0ubuntu5.3
+libcurl3                                	     534	7.32.0-1ubuntu1.4
+libcurl3-gnutls                         	     518	7.32.0-1ubuntu1.4
 libcwidget3                             	    1088	0.5.16-3.4ubuntu2
 libdaemon0                              	      58	0.14-2build1
 libdatrie1                              	      83	0.2.6-2
@@ -210,23 +230,23 @@ libdbus-glib-1-2                        	     220	0.100.2-1
 libdc1394-22                            	     256	2.2.1-1ubuntu1
 libdevmapper1.02.1                      	     316	2:1.02.77-6ubuntu1
 libdevmapper-event1.02.1                	      86	2:1.02.77-6ubuntu1
-libdns99                                	    1998	1:9.9.3.dfsg.P2-4ubuntu1
-libdpkg-perl                            	    1444	1.16.12ubuntu1
+libdns99                                	    1999	1:9.9.3.dfsg.P2-4ubuntu1.1
+libdpkg-perl                            	    1444	1.16.12ubuntu1.3
 libdrm2                                 	     104	2.4.46-1ubuntu1
 libdrm-intel1                           	     188	2.4.46-1ubuntu1
 libdrm-radeon1                          	     114	2.4.46-1ubuntu1
 libedit2                                	     223	3.1-20130712-1
-libelf1                                 	     168	0.157-1ubuntu1
+libelf1                                 	     168	0.157-1ubuntu1.1
 libept1.4.12                            	     355	1.0.9
 libesd0                                 	      72	0.2.41-11
-libespeak1                              	     323	1.47.11-1
+libespeak1                              	     323	1.47.11-1ubuntu0.1
 libevent-2.0-5                          	     318	2.0.21-stable-1
 libexpat1                               	     373	2.1.0-4
 libffi6                                 	      65	3.0.13-4
 libfile-fcntllock-perl                  	      86	0.14-2
 libflac8                                	     246	1.3.0-1
 libfontconfig1                          	     488	2.10.93-0ubuntu1
-libfreetype6                            	     851	2.4.12-0ubuntu1
+libfreetype6                            	     852	2.4.12-0ubuntu1.1
 libfribidi0                             	     135	0.19.5-2
 libfuse2                                	     287	2.9.2-4ubuntu3
 libgc1c2                                	     276	1:7.2d-5ubuntu1
@@ -247,8 +267,8 @@ libgirepository-1.0-1                   	     270	1.38.0-0ubuntu1
 libglib2.0-0                            	    4345	2.38.1-0ubuntu1
 libglib2.0-data                         	    1132	2.38.1-0ubuntu1
 libgmp10                                	     572	2:5.1.2+dfsg-2ubuntu1
-libgnutls26                             	    1100	2.12.23-1ubuntu4
-libgnutls-openssl27                     	     274	2.12.23-1ubuntu4
+libgnutls26                             	    1100	2.12.23-1ubuntu4.3
+libgnutls-openssl27                     	     274	2.12.23-1ubuntu4.3
 libgomp1                                	      96	4.8.1-10ubuntu9
 libgpg-error0                           	      88	1.12-0.2
 libgpgme11                              	     467	1.4.2-0.1ubuntu3
@@ -269,18 +289,18 @@ libid3tag0                              	     112	0.15.1b-10build3
 libidn11                                	     362	1.28-1ubuntu1
 libilmbase6                             	     454	1.0.1-6
 libio-string-perl                       	      72	1.08-2
-libisc95                                	     447	1:9.9.3.dfsg.P2-4ubuntu1
-libisccc90                              	      86	1:9.9.3.dfsg.P2-4ubuntu1
-libisccfg90                             	     148	1:9.9.3.dfsg.P2-4ubuntu1
+libisc95                                	     447	1:9.9.3.dfsg.P2-4ubuntu1.1
+libisccc90                              	      86	1:9.9.3.dfsg.P2-4ubuntu1.1
+libisccfg90                             	     148	1:9.9.3.dfsg.P2-4ubuntu1.1
 libiw30                                 	      89	30~pre9-8ubuntu1
 libjack-jackd2-0                        	     558	1.9.9.5+20130622git7de15e7a-1
 libjasper1                              	     348	1.900.1-14
-libjbig0                                	      91	2.0-2ubuntu1
+libjbig0                                	      91	2.0-2ubuntu1.13.10.1
 libjpeg8                                	      26	8c-2ubuntu8
 libjpeg-turbo8                          	     350	1.3.0-0ubuntu1.1
 libjs-jquery                            	     287	1.7.2+dfsg-2ubuntu1
-libjson0                                	      29	0.11-2ubuntu1
-libjson-c2                              	      81	0.11-2ubuntu1
+libjson0                                	      29	0.11-2ubuntu1.2
+libjson-c2                              	      81	0.11-2ubuntu1.2
 libk5crypto3                            	     236	1.10.1+dfsg-6.1ubuntu1
 libkeyutils1                            	      51	1.5.5-7
 libklibc                                	     133	2.0.1-3.1ubuntu2
@@ -293,14 +313,15 @@ libldap-2.4-2                           	     509	2.4.31-1+nmu2ubuntu3
 liblocale-gettext-perl                  	      91	1.05-7build2
 liblockfile1                            	      56	1.09-6
 liblockfile-bin                         	      70	1.09-6
-liblwres90                              	     126	1:9.9.3.dfsg.P2-4ubuntu1
+liblwres90                              	     126	1:9.9.3.dfsg.P2-4ubuntu1.1
 liblzma5                                	     320	5.1.1alpha+20120614-2ubuntu1
 libmad0                                 	     138	0.15.1b-7ubuntu2
-libmagic1                               	    2432	5.11-2ubuntu4
+libmagic1                               	    2432	5.11-2ubuntu4.2
 libmail-sendmail-perl                   	     100	0.79.16-1
 libmount1                               	     248	2.20.1-5.1ubuntu9
 libncurses5                             	     292	5.9+20130608-1ubuntu1
 libncursesw5                            	     374	5.9+20130608-1ubuntu1
+libnet1                                 	     167	1.1.6+dfsg-2
 libnewt0.52                             	     184	0.52.15-2ubuntu1
 libnfnetlink0                           	      60	1.0.1-2
 libnih1                                 	     146	1.0.3-4ubuntu16
@@ -320,7 +341,7 @@ libpam0g                                	     218	1.1.3-8ubuntu3
 libpam-modules                          	     753	1.1.3-8ubuntu3
 libpam-modules-bin                      	     210	1.1.3-8ubuntu3
 libpam-runtime                          	     296	1.1.3-8ubuntu3
-libpam-systemd                          	     118	204-0ubuntu19.1
+libpam-systemd                          	     118	204-0ubuntu19.2
 libpango-1.0-0                          	     505	1.32.5-5ubuntu1
 libpangocairo-1.0-0                     	     234	1.32.5-5ubuntu1
 libpangoft2-1.0-0                       	     273	1.32.5-5ubuntu1
@@ -342,12 +363,12 @@ libpopt0                                	     128	1.16-7ubuntu3
 libportaudio2                           	     218	19+svn20111121-1build1
 libprocps0                              	     126	1:3.3.3-2ubuntu9
 libpulse0                               	     894	1:4.0-0ubuntu6
-libpython2.7                            	    3283	2.7.5-8ubuntu3
-libpython2.7-minimal                    	    2492	2.7.5-8ubuntu3
-libpython2.7-stdlib                     	    8267	2.7.5-8ubuntu3
-libpython3.3                            	    3852	3.3.2-7ubuntu3
-libpython3.3-minimal                    	    2945	3.3.2-7ubuntu3
-libpython3.3-stdlib                     	    8851	3.3.2-7ubuntu3
+libpython2.7                            	    3283	2.7.5-8ubuntu3.1
+libpython2.7-minimal                    	    2492	2.7.5-8ubuntu3.1
+libpython2.7-stdlib                     	    8267	2.7.5-8ubuntu3.1
+libpython3.3                            	    3852	3.3.2-7ubuntu3.1
+libpython3.3-minimal                    	    2945	3.3.2-7ubuntu3.1
+libpython3.3-stdlib                     	    8843	3.3.2-7ubuntu3.1
 libpython3-stdlib                       	      52	3.3.2-14ubuntu1
 libpython-stdlib                        	      57	2.7.5-5ubuntu1
 libquadmath0                            	     517	4.8.1-10ubuntu9
@@ -374,14 +395,14 @@ libsonic0                               	      57	0.1.18-0ubuntu1
 libspeex1                               	     266	1.2~rc1-7ubuntu2
 libsqlite3-0                            	     813	3.7.17-1ubuntu1
 libss2                                  	     109	1.42.8-1ubuntu1
-libssl1.0.0                             	    2694	1.0.1e-3ubuntu1.1
+libssl1.0.0                             	    2695	1.0.1e-3ubuntu1.6
 libstdc++6                              	    1153	4.8.1-10ubuntu9
 libsub-name-perl                        	      71	0.05-1build3
 libswitch-perl                          	      74	2.16-2
-libswscale2                             	     719	6:0.8.9-0ubuntu0.13.10.1
+libswscale2                             	     721	6:0.8.12-0ubuntu0.13.10.1
 libsys-hostname-long-perl               	      84	1.4-2
-libsystemd-daemon0                      	      58	204-0ubuntu19.1
-libsystemd-login0                       	      99	204-0ubuntu19.1
+libsystemd-daemon0                      	      58	204-0ubuntu19.2
+libsystemd-login0                       	      99	204-0ubuntu19.2
 libtasn1-3                              	     135	2.14-3
 libtbb2                                 	     302	4.1~20130613-1.2
 libtext-charwidth-perl                  	      75	0.04-7build2
@@ -390,10 +411,10 @@ libtext-wrapi18n-perl                   	      68	0.06-7
 libthai0                                	     100	0.1.19-2
 libthai-data                            	     604	0.1.19-2
 libtheora0                              	     777	1.1.1+dfsg.1-3.1
-libtiff5                                	     564	4.0.2-4ubuntu3
+libtiff5                                	     564	4.0.2-4ubuntu3.1
 libtimedate-perl                        	     248	1.2000-1
 libtinfo5                               	     429	5.9+20130608-1ubuntu1
-libudev1                                	     121	204-0ubuntu19.1
+libudev1                                	     121	204-0ubuntu19.2
 libunistring0                           	    1134	0.9.3-5ubuntu1
 libusb-0.1-4                            	      73	2:0.1.12-23.2ubuntu1
 libusb-1.0-0                            	     131	2:1.0.16-3
@@ -422,24 +443,24 @@ libxext6                                	     120	2:1.3.2-1
 libxfixes3                              	      57	1:5.0.1-1ubuntu1
 libxi6                                  	     106	2:1.7.1.901-1ubuntu1
 libxinerama1                            	      48	2:1.1.3-1
-libxml2                                 	    1748	2.9.1+dfsg1-3ubuntu2
+libxml2                                 	    1749	2.9.1+dfsg1-3ubuntu2.3
 libxmuu1                                	      64	2:1.1.1-1
 libxpm4                                 	     116	1:3.5.10-1
 libxrandr2                              	      93	2:1.4.0-1ubuntu2
 libxrender1                             	      78	1:0.9.8-1
 libxslt1.1                              	     484	1.1.28-2
 libxtables10                            	      93	1.4.18-1.1ubuntu1
-linux-firmware                          	   47622	1.116
-linux-generic                           	      33	3.11.0.15.16
-linux-generic-pae                       	      33	3.11.0.15.16
-linux-headers-3.11.0-15                 	   60742	3.11.0-15.23
-linux-headers-3.11.0-15-generic         	   12316	3.11.0-15.23
-linux-headers-generic                   	      33	3.11.0.15.16
-linux-headers-generic-pae               	      33	3.11.0.15.16
-linux-image-3.11.0-15-generic           	   30226	3.11.0-15.23
-linux-image-extra-3.11.0-15-generic     	  103214	3.11.0-15.23
-linux-image-generic                     	      33	3.11.0.15.16
-linux-image-generic-pae                 	      33	3.11.0.15.16
+linux-firmware                          	   48928	1.116.2
+linux-generic                           	      33	3.11.0.24.25
+linux-generic-pae                       	      33	3.11.0.24.25
+linux-headers-3.11.0-24                 	   60805	3.11.0-24.41
+linux-headers-3.11.0-24-generic         	   12365	3.11.0-24.41
+linux-headers-generic                   	      33	3.11.0.24.25
+linux-headers-generic-pae               	      33	3.11.0.24.25
+linux-image-3.11.0-24-generic           	   30382	3.11.0-24.41
+linux-image-extra-3.11.0-24-generic     	  103327	3.11.0-24.41
+linux-image-generic                     	      33	3.11.0.24.25
+linux-image-generic-pae                 	      33	3.11.0.24.25
 linux-sound-base                        	      96	1.0.25+dfsg-0ubuntu4
 locales                                 	    9012	2.13+git20120306-9
 lockfile-progs                          	      68	0.1.17
@@ -476,14 +497,14 @@ ncurses-term                            	    2146	5.9+20130608-1ubuntu1
 netbase                                 	      65	5.1
 netcat-openbsd                          	     108	1.105-7ubuntu1
 net-tools                               	     668	1.60-25ubuntu1
-nginx                                   	      90	1.4.1-3ubuntu1.1
-nginx-common                            	     211	1.4.1-3ubuntu1.1
-nginx-full                              	     927	1.4.1-3ubuntu1.1
+nginx                                   	      90	1.4.1-3ubuntu1.3
+nginx-common                            	     212	1.4.1-3ubuntu1.3
+nginx-full                              	     927	1.4.1-3ubuntu1.3
 ntfs-3g                                 	    1521	1:2013.1.13AR.1-2ubuntu1
 ntpdate                                 	     236	1:4.2.6.p5+dfsg-3ubuntu2
-openssh-client                          	    2352	1:6.2p2-6ubuntu0.1
-openssh-server                          	     777	1:6.2p2-6ubuntu0.1
-openssl                                 	     895	1.0.1e-3ubuntu1.1
+openssh-client                          	    2352	1:6.2p2-6ubuntu0.4
+openssh-server                          	     777	1:6.2p2-6ubuntu0.4
+openssl                                 	     895	1.0.1e-3ubuntu1.6
 os-prober                               	     142	1.61ubuntu1
 parted                                  	     182	2.3-16ubuntu1
 passwd                                  	    2250	1:4.1.5.1-1ubuntu6
@@ -504,16 +525,16 @@ pppconfig                               	     220	2.3.19ubuntu1
 pppoeconf                               	     132	1.20ubuntu1
 procps                                  	     571	1:3.3.3-2ubuntu9
 psmisc                                  	     216	22.20-1ubuntu2
-python2.7                               	     338	2.7.5-8ubuntu3
-python2.7-minimal                       	    3211	2.7.5-8ubuntu3
-python3.3                               	     285	3.3.2-7ubuntu3
-python3.3-minimal                       	    3761	3.3.2-7ubuntu3
+python2.7                               	     338	2.7.5-8ubuntu3.1
+python2.7-minimal                       	    3227	2.7.5-8ubuntu3.1
+python3.3                               	     285	3.3.2-7ubuntu3.1
+python3.3-minimal                       	    3749	3.3.2-7ubuntu3.1
 python3                                 	      99	3.3.2-14ubuntu1
 python3-apport                          	     515	2.12.5-0ubuntu2.2
 python3-apt                             	     609	0.8.9.1ubuntu1
 python3-commandnotfound                 	      61	0.3ubuntu8
 python3-dbus                            	     378	1.2.0-2
-python3-distupgrade                     	     631	1:0.205.4
+python3-distupgrade                     	     631	1:0.205.6
 python3-gdbm                            	      70	3.3.1-0ubuntu2
 python3-gi                              	     670	3.10.0-1ubuntu1
 python3-minimal                         	     139	3.3.2-14ubuntu1
@@ -579,8 +600,8 @@ shared-mime-info                        	    2564	1.1-0ubuntu5
 software-properties-common              	     184	0.92.28
 ssh-import-id                           	      91	3.19-0ubuntu1
 strace                                  	     327	4.8-1ubuntu2
-sudo                                    	    1260	1.8.6p3-0ubuntu3
-systemd-services                        	     924	204-0ubuntu19.1
+sudo                                    	    1232	1.8.6p3-0ubuntu3.1
+systemd-services                        	     924	204-0ubuntu19.2
 systemd-shim                            	      82	6-0ubuntu0.13.10
 sysvinit-utils                          	     232	2.88dsf-41ubuntu3
 sysv-rc                                 	     220	2.88dsf-41ubuntu3
@@ -594,13 +615,13 @@ time                                    	     118	1.7-24
 tmux                                    	     536	1.8-4
 tree                                    	     109	1.6.0-1
 ttf-dejavu-core                         	      66	2.33+svn2514-3ubuntu1
-tzdata                                  	    1769	2013g-0ubuntu1
+tzdata                                  	    1733	2014e-0ubuntu0.13.10
 ubuntu-keyring                          	      46	2012.05.19
 ubuntu-minimal                          	      59	1.307
-ubuntu-release-upgrader-core            	     308	1:0.205.4
+ubuntu-release-upgrader-core            	     308	1:0.205.6
 ubuntu-standard                         	      59	1.307
 ucf                                     	     229	3.0027+nmu1
-udev                                    	    5092	204-0ubuntu19.1
+udev                                    	    5093	204-0ubuntu19.2
 ufw                                     	     714	0.33-0ubuntu4
 unattended-upgrades                     	     232	0.79.3ubuntu8
 update-manager-core                     	     156	1:0.194.1

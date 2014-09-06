@@ -1,4 +1,4 @@
-Data as of Mon Jul 7 20:08:01 BST 2014 on darwin1
+Data as of Thu Jul 24 18:07:47 BST 2014 on darwin1
 
 Distributor ID:	Ubuntu
 Description:	Ubuntu 13.10
@@ -6,9 +6,9 @@ Release:	13.10
 Codename:	saucy
 
 Filesystem                Size  Used Avail Use% Mounted on
-/dev/mapper/darwin1-root  2.5G  1.7G  639M  73% /
+/dev/mapper/darwin1-root  2.5G  1.9G  510M  79% /
 
-24M	/home/darwin
+141M	/home/darwin
 33M	/boot
 
 /etc/network/interfaces
@@ -18,8 +18,7 @@ iface lo inet loopback
 auto eth0
 iface eth0 inet static
     address 192.168.123.1
-    netmask 255.255.0.0
-    gateway 192.168.0.1
+    netmask 255.255.255.0
 
 /etc/hosts
 
@@ -32,19 +31,25 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 
 {
-  "inherits": "configuration-drews.json",
-  "uniform-number": 2,
-  "team-number": 2,
-  "team-colour": 2,
+  "inherits": "configuration-rc2014.json",
+  
+  "uniform-number": 4,
   "player-name": "nimue",
 
   "hardware": {
     "offsets": {
-      "hip-pitch-r": -16,
-      "knee-l": 19,
-      "ankle-roll-r": 15,
-      "ankle-roll-l": -7,
-      "elbow-l": -50
+      "ankle-pitch-l": -15,
+      "ankle-roll-r": 10,
+      "elbow-l": -50,
+      "hip-pitch-r": -8,
+      "hip-roll-l": 8,
+      "hip-yaw-r": -10,
+      "shoulder-roll-l": -23
+    }
+  },
+  "camera": {
+    "calibration": {
+      "tilt-angle-degrees": -38
     }
   }
 }

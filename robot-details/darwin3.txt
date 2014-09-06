@@ -1,4 +1,4 @@
-Data as of Fri Jul 4 12:30:45 BST 2014 on darwin3
+Data as of Thu Jul 24 18:08:02 BST 2014 on darwin3
 
 Distributor ID:	Ubuntu
 Description:	Ubuntu 13.10
@@ -6,9 +6,9 @@ Release:	13.10
 Codename:	saucy
 
 Filesystem                    Size  Used Avail Use% Mounted on
-/dev/mapper/darwin3--vg-root  2.5G  1.1G  1.3G  46% /
+/dev/mapper/darwin3--vg-root  2.5G  1.4G  944M  60% /
 
-28M	/home/darwin
+243M	/home/darwin
 31M	/boot
 
 /etc/network/interfaces
@@ -31,12 +31,20 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 
 {
-  "inherits": "configuration-hatfield.json",
+  "inherits": "configuration-rc2014.json",
 
-  "uniform-number": 1,
-  "team-number": 1,
-  "team-colour": 1,
-  "player-name": "oberon"
+  "uniform-number": 3,
+  "player-name": "oberon",
+  "camera": {
+    "calibration": {
+      "tilt-angle-degrees": -38
+    }
+  },
+  "walk-module": {
+    "hip-pitch": {
+      "max-fwd-angle": 19
+    }
+  }
 }
 
 

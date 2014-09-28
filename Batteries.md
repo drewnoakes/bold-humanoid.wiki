@@ -25,6 +25,17 @@ The door that screws onto this cavity adds a little more to the depth, but not a
 
 ---
 
+# Connectors
+
+Each battery has two different connectors.
+
+* **Balance** is a 4-pin plug (JST-XH) which provides access to the potential across each of the three cells within the battery.
+* **Power** is a 2-pin plug (Deans type) which provides high-current access to the potential across all cells within the battery.
+
+Both connectors have the female plug attached to the battery, with the male counterparts on the robot and chargers.
+
+---
+
 # LiPo batteries
 
 LiPo (lithium-polymer) batteries are the most common type of batteries for robotics.

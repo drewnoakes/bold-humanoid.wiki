@@ -62,6 +62,33 @@ If, after saving the file and exiting, you're asked _What now?_ then there was a
 
 ---
 
+# Configure SSH
+
+### Disable reverse DNS lookup
+
+By default, sshd does a reverse DNS lookup on client IPs when they connect. Our bots often don't have internet access, and so this can take around ten seconds to time out. It doesn't add any security, and should be disabled.
+
+    vim /etc/ssh/sshd_config
+
+At the end of the file, add:
+
+    UseDNS no
+
+Save, then run:
+
+    sudo restart ssh
+
+### Disable MOTD banner
+
+    sudo vim /etc/pam.d/sshd
+
+Comment out the lines:
+
+    #session    optional     pam_motd.so  motd=/run/motd.dynamic noupdate
+    #session    optional     pam_motd.so # [1]
+
+---
+
 # Packages
 
 Install some packages on the robot.

@@ -74,10 +74,8 @@ Copy the public key to the clipboard and paste it into your Bitbucket account's 
 
 Then clone the source code to your local disk, and init/update all submodules:
 
-    $ git clone git@bitbucket.org:boldhearts/bold-humanoid.git
+    $ git clone git@bitbucket.org:boldhearts/bold-humanoid.git --recurse-submodules
     $ cd bold-humanoid
-    $ git submodule init
-    $ git submodule update
 
 You should now have all the source code within your `bold-humanoid` folder.
 

@@ -68,7 +68,7 @@ If, after saving the file and exiting, you're asked _What now?_ then there was a
 
 By default, sshd does a reverse DNS lookup on client IPs when they connect. Our bots often don't have internet access, and so this can take around ten seconds to time out. It doesn't add any security, and should be disabled.
 
-    vim /etc/ssh/sshd_config
+    sudo vim /etc/ssh/sshd_config
 
 At the end of the file, add:
 

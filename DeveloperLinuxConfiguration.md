@@ -184,7 +184,12 @@ If on a 32-bit machine:
     npm install --arch=ia32
 
 ...otherwise
+
     npm install
+
+It's more convenient to install `gulp` globally:
+
+    npm install -g gulp
 
 Once the packages are installed, you can run a gulp build:
 
@@ -195,6 +200,25 @@ Where `<target>` is one of:
 * `compile` builds `.ts` and `.scss` in-place for local development
 * `watch` looks for changes in `.ts` and `.scss` files and builds them immediately in-place, useful during local development
 * `dist` runs `compile` and then bundles all resources into the `dist` folder, ready for deployment to robots
+
+## Troubleshooting
+
+Ensure all the relevant paths are owned by your user:
+
+    sudo chown -R `whoami` `npm bin`
+    sudo chgrp -R `whoami` `npm bin`
+    sudo chown -R `whoami` `npm -g bin`
+    sudo chgrp -R `whoami` `npm -g bin`
+
+Ensure you have the latest version of `tsc`:
+
+    npm update -g typescript
+
+Make sure you have the latest version of `nodejs` (v0.10.32 at time of writing, via `node -v`). See above for instructions on installing via a PPA, then use `apt-get update` / `upgrade` to get the latest version.
+
+Make sure you have the latest version of `npm` (2.1.2 at time of writing, via `npm -v`):
+
+    npm update npm -g
 
 ---
 

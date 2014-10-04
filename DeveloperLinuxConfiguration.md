@@ -178,6 +178,12 @@ The build is performed using a [gulp.js](http://gulpjs.com/) script that transpi
 As a first step, you must download the required packages using `npm` (Node Package Manager):
 
     cd www
+
+If on a 32-bit machine:
+
+    npm install --arch=ia32
+
+...otherwise
     npm install
 
 Once the packages are installed, you can run a gulp build:

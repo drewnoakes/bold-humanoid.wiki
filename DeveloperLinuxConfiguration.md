@@ -61,7 +61,7 @@ If you want coloured output from Git in your console:
 
     git config --global color.ui auto
 
-## Clone the respository
+## Configure SSH
 
 You will need a public key in order to pull/push code between your PC and Bitbucket. If you don't already have one (in `~/.ssh/id_rsa.pub`) then you can create one:
 
@@ -69,6 +69,8 @@ You will need a public key in order to pull/push code between your PC and Bitbuc
     $ cat ~/.ssh/id_rsa.pub
 
 Copy the public key to the clipboard and paste it into your Bitbucket account's keys.
+
+## Clone the respository
 
 Then clone the source code to your local disk, and init/update all submodules:
 

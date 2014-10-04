@@ -81,7 +81,7 @@ You should now have all the source code within your `bold-humanoid` folder.
 
 ---
 
-# Compiling
+# Compiling the `boldhumanoid` executable
 
 Use `ccmake` to configure the build:
 
@@ -166,6 +166,29 @@ and do an initial configuration as follows:
     cmake . -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++
 
 You should now be able to `make` as usual, in which Clang is now used.
+
+---
+
+# Compiling Round Table
+
+Round Table is written in languages ([TypeScript](http://www.typescriptlang.org/), [SASS](http://sass-lang.com/)) that require compiling (or more correcly, transpiling) into code that the browser can execute.
+
+The build is performed using a [gulp.js](http://gulpjs.com/) script that transpiles to JavaScript and CSS, and produces a `dist` folder for deployment containing minified, bundled resources.
+
+As a first step, you must download the required packages using `npm` (Node Package Manager):
+
+    cd www
+    npm up
+
+Once the packages are installed, you can run a gulp build:
+
+    gulp <target>
+
+Where `<target>` is one of:
+
+* `compile` builds `.ts` and `.scss` in-place for local development
+* `watch` looks for changes in `.ts` and `.scss` files and builds them immediately in-place, useful during local development
+* `dist` runs `compile` and then bundles all resources into the `dist` folder, ready for deployment to robots
 
 ---
 

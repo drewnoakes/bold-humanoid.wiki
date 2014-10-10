@@ -39,8 +39,7 @@ If `npm` fails to install, please try the following:
 
 Once `npm` is installed, you can install relevant node modules:
 
-    sudo npm install -g typescript
-    sudo npm install -g karma-cli
+    sudo npm install -g typescript karma-cli gulp
 
 ---
 

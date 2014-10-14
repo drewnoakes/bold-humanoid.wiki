@@ -18,7 +18,31 @@ To get working with it follow these steps:
 
   ![Screen Shot 2014-10-14 at 20.04.22.png](https://bitbucket.org/repo/ReKxga/images/40702159-Screen%20Shot%202014-10-14%20at%2020.04.22.png)
 
-Follow the instructions to setup a new VM. Select 'Linux' and 'Ubuntu' in the operating system screen, select recommended RAM size (this can be changed later on). At the final screen, select 'Use an existing virtual hard drive', and click the little folder icon to browse to and select the unpacked virtual hard drive. Press 'Create'.
+Click continue; in the next screen select the amount of memory you want to give to the VM. More can make the VM faster, but too much will slow down your host machine. Stay within the green bounds, and you can always change it later on.
+
+![Screen Shot 2014-10-14 at 20.08.49.png](https://bitbucket.org/repo/ReKxga/images/2882420769-Screen%20Shot%202014-10-14%20at%2020.08.49.png)
+
+Click continue again to go to the final screen. Here, select 'Use an existing virtual hard drive file', and click the folder icon on the right to browse to the `Bold Hearts.vdi` file you unpacked earlier.
+
+![Screen Shot 2014-10-14 at 20.09.18.png](https://bitbucket.org/repo/ReKxga/images/2609838296-Screen%20Shot%202014-10-14%20at%2020.09.18.png)
+
+Click 'Create' and the VM will be prepared and ready to run. However, you will probably want to change some settings first to make it run more smoothly. Select the newly created VM in the left pane of the main VirtualBox window, and click the 'Settings' button at the top. Select the 'System' settings, and under the 'Motherboard' section check the box titled 'Enable I/O APIC'. This is also where you can change the amount of memory allocated to the VM.
+
+![Screen Shot 2014-10-14 at 20.27.33.png](https://bitbucket.org/repo/ReKxga/images/1587572961-Screen%20Shot%202014-10-14%20at%2020.27.33.png)
+
+Note that the 'Chipset' and 'Pointing Device' settings may be different for you; leave them as they are. If you have a multi-core machine, you can next open the 'Processor' section to increase the number of virtual CPUs. This will greatly enhance compilation and execution speed in the VM, but if you choose too many it may hang your host machine. Again, use the green bounds as a guide.
+
+![Screen Shot 2014-10-14 at 20.35.29.png](https://bitbucket.org/repo/ReKxga/images/1660437833-Screen%20Shot%202014-10-14%20at%2020.35.29.png)
+
+Next, go to the 'Display' settings, which opens in the 'Video' section. It is usually a good idea to allocate a bit more video memory here, and turn on 3d and/or 2d acceleration if available. You will get an 'Invalid settings detected' message if they are not available.
+
+![Screen Shot 2014-10-14 at 20.37.00.png](https://bitbucket.org/repo/ReKxga/images/1958388442-Screen%20Shot%202014-10-14%20at%2020.37.00.png)
+
+Finally, open the 'Network' settings. Here, adapter 1 should show as enabled and attached to 'NAT'. Select adapter 2 and enable it as a 'Host-only adapter'. This will make it possible to connect to Round Table from your host machine later on.
+
+![Screen Shot 2014-10-14 at 20.40.12.png](https://bitbucket.org/repo/ReKxga/images/1170323340-Screen%20Shot%202014-10-14%20at%2020.40.12.png)
+
+Click OK to apply all settings.
 
 ## Booting Up and Quick Usage ##
 The VM is now ready and it should be listed in the main Virtual Box window. Select it and press 'Start' in the toolbar. A new window should open and the VM should be starting in it, resulting in a blue desktop being presented with some icons. A quick tour:

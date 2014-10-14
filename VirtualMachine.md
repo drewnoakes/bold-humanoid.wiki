@@ -60,7 +60,11 @@ The VM is now ready and it should be listed in the main Virtual Box window. Sele
 ## Set-Up Git ##
 There is a git clone of the bold-humanoid repository in `~/bold-humanoid`. First do these things before starting to work with it:
 
-* Tell git who you are. This is important, because everybody working in the VM will push to BitBucket under the 'boldie' account, so we need extra details to see who did what. And also git won't let you do some things without giving details anyway. To give your info, give the following commands in a terminal inside the repositiory directory:
+* Open a terminal: click the little mouse head in the top left to open the main menu and click on 'Terminal Emulator'. Change directory to the bold-humanoid working copy:
+
+        cd bold-humanoid
+
+* Tell git who you are. This is important, because everybody working in the VM will work under the 'boldie' account, so we need extra details to see who did what. And also git won't let you do some things without giving details anyway. To give your info, give the following commands in a terminal inside the repository directory:
 
         git config --global user.email "you@example.com"
         git config --global user.name "Your Name"
@@ -69,6 +73,36 @@ There is a git clone of the bold-humanoid repository in `~/bold-humanoid`. First
 
         git pull && git submodule init && submodule update
  
+## Build and Run ##
+
+Now you are ready to build the code and run the executable. To build run:
+
+        make -j2
+
+The `-j2` tells the build system to build on 2 cores at the same time. You can increase the number if you set up the VM to use more cores. Just supplying `-j` without a number will use as many cores as possible, but this may result in the UI of your VM to hang. If nothing weird happens, building should finish without errors (maybe some warnings which can be ignored for now), announcing `[100%]` and that all tests `[  PASSED  ]`. Type `ls` and press enter and you should see a file called `boldhumanoid`, which is the program that was just built.
+
+Before running it, check to see the IP address of your VM: click the two arrows pointing up and down in the top right of the screen, and select 'Information', and the tab with 'Wired connection 2'. You will see an IP address there, most likely something like `192.168.56.102`. Write this down. Alternatively, run the following command in the terminal:
+
+    ifconfig eth1
+
+and you will find the address there, after `inet addr:`.
+
+Now run the program:
+
+    sudo ./boldhumanoid
+
+You will be asked for the `boldie` user's password; give it and press enter (this is needed to give the program administrative access to some resources that it needs). You may get the following error:
+
+    [Camera::open] Failed opening device /dev/video0: No such file or directory (2)
+
+In that case, in the Virtual Box machine's menu, go to 'Devices' -> 'Webcams' and click on your webcam's name. If you don't have one or it is not listed, unfortunately you can't run the program in the VM for now. Removing this requirement is still a work in process. If you did select a camera and run the program again, it should continue, though printing out a bunch of warnings. To hide these you can run the program with the following command instead:
+
+    sudo ./boldhumanoid > /dev/null 2>&1
+
+## Open Round Table ##
+
+If the boldhumanoid program is running successfully, open the [https://www.google.com/chrome/](Chrome) browser on your machine, outside of the VM. Other browsers are currently not fully supported yet. Browse to http://192.168.56.101/ (use the IP address you found earlier), and Round Table should load. Click on the module buttons at the top to have a look around and see what all is available!
+
 ## Common Issues ##
 
 Below are some common issues and solutions as they are discovered:

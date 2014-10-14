@@ -101,7 +101,7 @@ In that case, in the Virtual Box machine's menu, go to 'Devices' -> 'Webcams' an
 
 ## Open Round Table ##
 
-If the boldhumanoid program is running successfully, open the [https://www.google.com/chrome/](Chrome) browser on your machine, outside of the VM. Other browsers are currently not fully supported yet. Browse to http://192.168.56.101/ (use the IP address you found earlier), and Round Table should load. Click on the module buttons at the top to have a look around and see what all is available!
+If the boldhumanoid program is running successfully, open the [Chrome](https://www.google.com/chrome/) browser on your machine, outside of the VM. Other browsers are currently not fully supported yet. Browse to http://192.168.56.101/ (use the IP address you found earlier), and Round Table should load. Click on the module buttons at the top to have a look around and see what all is available!
 
 ## Common Issues ##
 

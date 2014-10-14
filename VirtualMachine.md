@@ -12,11 +12,11 @@ To get working with it follow these steps:
 
 * If you have a modern machine, you want to enable your processor's/chipset's virtualization options. To do so, reboot your machine and enter the BIOS configuration (usually by bashing F2 or F10 at the beginning of booting). Now look for the correct setting and enable it. Some used names include VT, Vanderpool Technology, Virtualization Technology, VMX, or Virtual Machine Extensions. Often, you find this setting under a Security screen in the BIOS. The location of this setting varies depending on the system vendor. After enabling, save and exit and reboot.
 
-* Now download the [virtual hard drive](https://www.dropbox.com/s/s5rp4zf38sk88yd/boldheartsvm.tar.gz), and unpack it. This will give you afile called `Bold Hearts.vdi`. Move it to whatever directory you want it in.
+* Now download the [virtual hard drive](https://www.dropbox.com/s/s5rp4zf38sk88yd/boldheartsvm.tar.gz), and unpack it. This will give you a file called `Bold Hearts.vdi`. Move it to whatever directory you want it in.
 
 * Start Virtual Box, and click 'New' in the toolbar. First, choose 'Linux' and 'Ubuntu (32 bit)' as OS type and version for the VM
 
-![Screen Shot 2014-10-14 at 20.04.22.png](https://bitbucket.org/repo/ReKxga/images/3402948148-Screen%20Shot%202014-10-14%20at%2020.04.22.png)
+  ![Screen Shot 2014-10-14 at 20.04.22.png](https://bitbucket.org/repo/ReKxga/images/40702159-Screen%20Shot%202014-10-14%20at%2020.04.22.png)
 
 Follow the instructions to setup a new VM. Select 'Linux' and 'Ubuntu' in the operating system screen, select recommended RAM size (this can be changed later on). At the final screen, select 'Use an existing virtual hard drive', and click the little folder icon to browse to and select the unpacked virtual hard drive. Press 'Create'.
 

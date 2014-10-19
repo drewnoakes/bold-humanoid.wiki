@@ -24,22 +24,23 @@ In `Lubuntu` the package named `libpython3-dev` is `libpython3.3-dev`.
 
 Please update this list if you discover more.
 
-We use g++ 4.8.1. You can verify this version is installed via: `g++ --version`. If this fails, please refer to [this](http://ubuntuhandbook.org/index.php/2013/08/install-gcc-4-8-via-ppa-in-ubuntu-12-04-13-04/) site for information on how to install 4.8.1.
+If you're on Ubuntu 14.04 (which is what the Bold Hearts VM uses), only binaries compiled with Clang work correctly on the robots; see further down for instructions on how to set it up (the VM is already set up like this). On older versions such as 13.10, you can use g++ with minimum version of 4.8.1. You can verify this version is installed via: `g++ --version`. If this fails, please refer to [this](http://ubuntuhandbook.org/index.php/2013/08/install-gcc-4-8-via-ppa-in-ubuntu-12-04-13-04/) site for information on how to install 4.8.1.
 
-In order to build the [Round Table](RoundTable), you must install [TypeScript](http://www.typescriptlang.org/).
-
-    sudo apt-get install npm
-    sudo ln -s /usr/bin/nodejs /usr/bin/node
-
-If `npm` fails to install, please try the following:
+In order to build the [Round Table](RoundTable), you must install [Node.js](http://nodejs.org/) and several Node packages. Do this as follows:
 
     sudo add-apt-repository ppa:chris-lea/node.js
     sudo apt-get update
     sudo apt-get install nodejs
 
-Once `npm` is installed, you can install relevant node modules:
+Now do the following to be able to install 'global' packages without needing root access:
 
-    sudo npm install -g typescript karma-cli gulp
+    npm config set prefix ~/npm
+    echo 'export PATH=$PATH:$HOME/npm/bin' >> ~/.bashrc
+    . ~/.bashrc
+
+Finally, install relevant node modules:
+
+    npm install -g typescript karma-cli gulp
 
 ---
 
@@ -109,11 +110,15 @@ That's it! Make sure however there is no `CMakeFiles` directory and no `CMakeCac
 
 ## Parallel builds
 
-When compiling on the Darwin, use `make -j 2` to use both cores. There's a mesage saying `jobserver unavailable` which you can ignore. On your own computer use a higher number if you have more than two cores.
+The `make` program can perform compilation on multiple files in parallel, using th `-j` flag. If used as-is, it will eat up as many cores as your machine has. It may be safer to use less cores though, to prevent grinding down your machine. You can add the number of cores you want to add to the flag:
 
-Set the default via:
+    make -j2
 
-    setenv MAKEFLAGS '-j2'
+If you always want to use this amount, you can set the default via:
+
+    export MAKEFLAGS='-j2'
+
+Add this line to `~/.bashrc` to make it persistent.
 
 ## In-memory compile
 
@@ -186,10 +191,6 @@ If on a 32-bit machine:
 
     npm install
 
-It's more convenient to install `gulp` globally:
-
-    npm install -g gulp
-
 Once the packages are installed, you can run a gulp build:
 
     gulp <target>
@@ -202,14 +203,7 @@ Where `<target>` is one of:
 
 ## Troubleshooting
 
-Ensure all the relevant paths are owned by your user:
-
-    sudo chown -R `whoami` `npm bin`
-    sudo chgrp -R `whoami` `npm bin`
-    sudo chown -R `whoami` `npm -g bin`
-    sudo chgrp -R `whoami` `npm -g bin`
-
-Ensure you have the latest version of `tsc`:
+Ensure you have the latest version of `tsc` (1.1.0.1 at time of writing, via `tsc -v`):
 
     npm update -g typescript
 
@@ -217,7 +211,7 @@ Make sure you have the latest version of `nodejs` (v0.10.32 at time of writing, 
 
 Make sure you have the latest version of `npm` (2.1.2 at time of writing, via `npm -v`):
 
-    npm update npm -g
+    npm update -g npm
 
 ---
 

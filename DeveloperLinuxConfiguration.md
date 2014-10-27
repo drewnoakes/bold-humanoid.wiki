@@ -45,8 +45,8 @@ Finally, install relevant node modules:
 If you still get error messages trying to run this command, run the following and try again:
 
     sudo npm update -gf
-    sudo chown `whoami`:`whoami` ~/.npm
-    sudo chown `whoami`:`whoami` ~/npm
+    sudo chown `whoami`:`whoami` ~/.npm -R
+    sudo chown `whoami`:`whoami` ~/npm -R
 
     
 ---

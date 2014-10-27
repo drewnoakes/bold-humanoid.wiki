@@ -42,6 +42,13 @@ Finally, install relevant node modules:
 
     npm install -g typescript karma-cli gulp
 
+If you still get error messages trying to run this command, run the following and try again:
+
+    sudo npm update -gf
+    sudo chown `whoami`:`whoami` ~/.npm
+    sudo chown `whoami`:`whoami` ~/npm
+
+    
 ---
 
 # Accessing the code

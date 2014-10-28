@@ -34,6 +34,28 @@ During competitions, it is important to turn off the `Bold Hearts` wifi so that 
 
 ---
 
+# Interfaces File
+
+The contents of `/etc/network/interfaces` should equal:
+
+    auto lo
+    iface lo inet loopback
+
+    auto eth0
+    iface eth0 inet static
+        address 192.168.123.x
+        netmask 255.255.0.0
+
+Correct the `x` IP address suffix according to the table above.
+
+If the robot is unable to connect to the internet via this means, it may be necessary to use `netmask 255.255.255.0`, however this can cause other problems. **TODO** Need more detail here
+
+After changing this file you must restart the `networking` service for changes to take effect:
+
+    sudo service networking restart
+
+---
+
 # MACs
 
 |Robot   |Ethernet         |Wireless         |

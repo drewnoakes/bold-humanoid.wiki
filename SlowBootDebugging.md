@@ -24,7 +24,9 @@ Notice the numbers in `[]` brackets. These are the number of seconds since boot.
 
 ### Services
 
-Check which services are installed and what their status is:
+#### sysvinit
+
+Check which `sysvinit` services are installed and what their status is:
 
     service --status-all
 
@@ -71,7 +73,7 @@ For example, ran on `darwin6` (but should be the same on all bots):
      [ + ]  wicd
      [ - ]  x11-common
 
-### Upstart
+#### Upstart
 
 You can interact with the Upstart `init` daemon using the `initctl` tool.
 

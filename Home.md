@@ -21,7 +21,7 @@ We use [Trello](https://trello.com/boldhearts) for collaborative planning. If yo
 * [Debugging](Debugging) some common debugging techniques
 * [KDevelop](KDevelop) some tips on using the KDevelop IDE
 
-## Robot Linux Administration
+## System Administration
 
 * [Connecting to a robot](Connectivity)
 * [Robot Linux Configuration](RobotLinuxConfiguration) explains operating environment configuration
@@ -30,6 +30,7 @@ We use [Trello](https://trello.com/boldhearts) for collaborative planning. If yo
 * [Network Configuration](NetworkConfiguration)
 * [Disk Space](DiskSpace) tips on freeing up disk space when needed
 * [Un-bootable Darwin fix](Un-bootable Darwin fix) troubleshooting an unbootable Darwin
+* [Slow Boot Debugging](SlowBootDebugging) for when the startup time of a robot seems excessively long
 * [Audio](Audio) configuring the robot for sound
 * [Linux Package Recovery](LinuxPackageRecovery) for repairing corrupted Linux packages
 

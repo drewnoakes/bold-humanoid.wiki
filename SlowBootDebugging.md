@@ -26,7 +26,7 @@ Notice the numbers in `[]` brackets. These are the number of seconds since boot.
 
 ### DHCP
 
-We run the server edition of Ubuntu on the robots which is configured to come up slowly, waiting for all services (such as network) to come online properly before running any applications.
+We run the server edition of Ubuntu on the robots which is configured for reliability over speed, and as such it waits for all services (such as the network) to come online properly before running certain systems.
 
 For this reason, using DHCP on `eth1` is a bad idea. The system will wait around two minutes for a DHCP server to assign an IP address. When the bot is in a competition there won't be a LAN cable connected, and certainly not a DHCP server. This is the reason we use static IP address assignment in the [interfaces file](NetworkConfiguration#markdown-header-interfaces-file).
 

@@ -5,7 +5,9 @@ Slow boots are a problem:
 
 The robot may be booting slowly for a variety of reasons. Here are some tips to debug the situation.
 
-# syslog
+# Tools
+
+### syslog
 
 When a Linux machine boots, it writes a lot of detail to the syslog.
 
@@ -19,6 +21,78 @@ The file may be long. Scroll down to see the most recent boot.
     Oct 28 10:43:41 darwin6 kernel: [    1.235837] Freeing initrd memory: 17408K (f5df0000 - f6ef0000)
 
 Notice the numbers in `[]` brackets. These are the number of seconds since boot. From these consecutive lines we can surmise that the kernel took about 0.8 seconds to unpack the rootfs image into RAM. This is an unavoidable delay, however other cases may be more significant and avoidable.
+
+### Services
+
+Check which services are installed and what their status is:
+
+    service --status-all
+
+For example, ran on `darwin6` (but should be the same on all bots):
+
+     [ + ]  acpid
+     [ - ]  apparmor
+     [ ? ]  apport
+     [ + ]  atd
+     [ + ]  avahi-daemon
+     [ ? ]  binfmt-support
+     [ + ]  console-font
+     [ + ]  console-setup
+     [ + ]  cron
+     [ - ]  dbus
+     [ ? ]  dns-clean
+     [ + ]  friendly-recovery
+     [ - ]  grub-common
+     [ + ]  ipwatchd
+     [ ? ]  irqbalance
+     [ ? ]  killprocs
+     [ + ]  kmod
+     [ ? ]  networking
+     [ + ]  nginx
+     [ ? ]  ondemand
+     [ ? ]  pppd-dns
+     [ - ]  procps
+     [ ? ]  rc.local
+     [ + ]  resolvconf
+     [ + ]  rfkill-restore
+     [ + ]  rfkill-store
+     [ - ]  rsync
+     [ + ]  rsyslog
+     [ ? ]  sendsigs
+     [ + ]  setvtrgb
+     [ - ]  ssh
+     [ - ]  sudo
+     [ - ]  udev
+     [ ? ]  umountfs
+     [ ? ]  umountnfs.sh
+     [ ? ]  umountroot
+     [ - ]  unattended-upgrades
+     [ - ]  urandom
+     [ + ]  wicd
+     [ - ]  x11-common
+
+### Upstart
+
+You can interact with the Upstart `init` daemon using the `initctl` tool.
+
+To see the status of all upstart services:
+
+    initctl list
+
+For example, ran on `darwin6` (but should be the same on all bots):
+
+    $ initctl list
+    avahi-cups-reload stop/waiting
+    avahi-daemon start/running, process 833
+    mountall-net stop/waiting
+    mountnfs-bootclean.sh start/running
+    passwd stop/waiting
+    rc stop/waiting
+    rsyslog start/running, process 777
+    screen-cleanup stop/waiting
+    ...
+
+There were 98 items listed, the first eight of which are shown here.
 
 ---
 

@@ -47,3 +47,7 @@ For this reason, using DHCP on `eth1` is a bad idea. The system will wait around
     Oct 25 13:13:11 darwin6 dhclient: DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 14 (xid=0x4072b239)
     Oct 25 13:13:25 darwin6 dhclient: DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 19 (xid=0x4072b239)
     Oct 25 13:13:35 darwin6 kernel: [  131.787286] type=1400 audit(1414239215.849:8): apparmor="STATUS" operation="profile_replace" parent=811 profile="unconfined" name="/sbin/dhclient" pid=816 comm="apparmor_parser"
+
+### DNS
+
+Ensure that the network has [the documented configuration](NetworkConfiguration#markdown-header-interfaces-file) to ensure that no DNS settings can cause a slow boot.

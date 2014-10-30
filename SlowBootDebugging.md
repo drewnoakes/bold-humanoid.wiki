@@ -20,8 +20,30 @@ The file may be long. Scroll down to see the most recent boot.
 
 Notice the numbers in `[]` brackets. These are the number of seconds since boot. From these consecutive lines we can surmise that the kernel took about 0.8 seconds to unpack the rootfs image into RAM. This is an unavoidable delay, however other cases may be more significant and avoidable.
 
-# DHCP
+---
+
+# Observed problems
+
+### DHCP
 
 We run the server edition of Ubuntu on the robots which is configured to come up slowly, waiting for all services (such as network) to come online properly before running any applications.
 
 For this reason, using DHCP on `eth1` is a bad idea. The system will wait around two minutes for a DHCP server to assign an IP address. When the bot is in a competition there won't be a LAN cable connected, and certainly not a DHCP server. This is the reason we use static IP address assignment in the [interfaces file](NetworkConfiguration#markdown-header-interfaces-file).
+
+`/var/log/syslog` file showed:
+
+    Oct 25 13:11:36 darwin6 kernel: [   12.720146] kvm: disabled by bios
+    Oct 25 13:11:37 darwin6 dhclient: DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 3 (xid=0x4072b239)
+    Oct 25 13:11:38 darwin6 ntpdate[746]: Can't find host ntp.ubuntu.com: Name or service not known (-2)
+    Oct 25 13:11:38 darwin6 ntpdate[746]: no servers can be used, exiting
+    Oct 25 13:11:40 darwin6 dhclient: DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 4 (xid=0x4072b239)
+    Oct 25 13:11:44 darwin6 dhclient: DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 7 (xid=0x4072b239)
+    Oct 25 13:11:51 darwin6 dhclient: DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 9 (xid=0x4072b239)
+    Oct 25 13:12:01 darwin6 dhclient: DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 14 (xid=0x4072b239)
+    Oct 25 13:12:15 darwin6 dhclient: DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 14 (xid=0x4072b239)
+    Oct 25 13:12:29 darwin6 dhclient: DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 13 (xid=0x4072b239)
+    Oct 25 13:12:42 darwin6 dhclient: DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 19 (xid=0x4072b239)
+    Oct 25 13:13:01 darwin6 dhclient: DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 10 (xid=0x4072b239)
+    Oct 25 13:13:11 darwin6 dhclient: DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 14 (xid=0x4072b239)
+    Oct 25 13:13:25 darwin6 dhclient: DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 19 (xid=0x4072b239)
+    Oct 25 13:13:35 darwin6 kernel: [  131.787286] type=1400 audit(1414239215.849:8): apparmor="STATUS" operation="profile_replace" parent=811 profile="unconfined" name="/sbin/dhclient" pid=816 comm="apparmor_parser"

@@ -20,6 +20,14 @@ When debugging the Python script:
     $ sudo gdb python3
     (gdb) r ./boldhumanoid.py
 
+## Ignore `SIGPIPE`
+
+The `SIGPIPE` signal can sometimes occur within libwebsockets when a client disconnects. During normal process execution, this signal is ignored. However if gdb is attached, it'll break by default.
+
+You can disable this behaviour via:
+
+    handle SIGPIPE nostop noprint pass
+
 ## Useful GDB commands
 
 * `help` for more GDB commands

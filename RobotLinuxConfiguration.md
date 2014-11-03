@@ -212,19 +212,11 @@ Create the file `configuration-agent.json` in darwin's home directory. Modify th
 
 # The boldhumanoid service
 
-Create the file `/etc/init/boldhumanoid.conf` containing:
+We run the `boldhumanoid` executable as an upstart service on the robots. The configuration for this is under source control, and is pushed when a full deploy (`bh deploy N`) is done.
 
-    # boldhumanoid - the bold hearts kid-size league agent
-    description "Bold Hearts kid-size league agent"
-    start on runlevel [2345]
-    stop on runlevel [!2345]
-    respawn
-    chdir /home/darwin
-    exec ./boldhumanoid >> log-$(date "+%Y-%m-%d") 2>&1
+The following symlink must be made:
 
-After creating this file, run this command to reload config (or reboot the robot):
-
-    sudo initctl reload-configuration
+    sudo ln -s /home/darwin/upstart.conf /etc/init/boldhumanoid.conf
 
 The service will now automatically start when the robot boots, and may be manually controlled via commands such as:
 

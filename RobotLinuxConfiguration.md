@@ -167,9 +167,7 @@ These settings will be applied at the next boot.
 
 ---
 
-# Kernel Parameters
-
-### Disable IPv6
+# Disable IPv6
 
 The rationale for disabling IPv6 is twofold:
 
@@ -186,6 +184,14 @@ Add at end of file:
     net.ipv6.conf.all.disable_ipv6 = 1
     net.ipv6.conf.default.disable_ipv6 = 1
     net.ipv6.conf.lo.disable_ipv6 = 1
+
+To reload these parameters, run `sudo sysctl -p`.
+
+Now edit the hosts file:
+
+    sudo vim /etc/hosts
+
+And comment out all the `ip6-*` lines at the bottom.
 
 ---
 

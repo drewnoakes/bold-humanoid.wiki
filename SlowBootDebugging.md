@@ -127,3 +127,15 @@ For this reason, using DHCP on `eth1` is a bad idea. The system will wait around
 ### DNS
 
 Ensure that the network has [the documented configuration](NetworkConfiguration#markdown-header-interfaces-file) to ensure that no DNS settings can cause a slow boot.
+
+---
+
+# Timeline
+
+Here's a breakdown of what happened during a boot of `darwin6` on 4 Nov 2014.
+
+`boldhumanoid` starts at around 12.5 seconds, running in the bar titled 'Think Loop' towards the bottom (with lots of blue vertical stripes).
+
+Boot is primarily CPU constrained. The highest sustained disk throughput seems to occur when we start up boldhumanoid (this was binary was not stripped, weight 126MB) 
+
+![bootchart image of darwin6](bootchart-darwin6-saucy-20141104-1.png)

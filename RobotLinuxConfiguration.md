@@ -141,37 +141,51 @@ For more information, see the [audio page](Audio).
 
 ---
 
-# Video
-
-By default the robots seem to have trouble with HDMI output with some screens. The following adds a kernel parameter that seems to help.
-
-With an editor open `/etc/default/grub`, and set the option `GRUB_CMDLINE_LINUX_DEFAULT` option to include `video=LVDS-1:d`. The line will probably end up looking like this:
-
-    GRUB_CMDLINE_LINUX_DEFAULT="video=LVDS-1:d"
-
-Save the file and regenerate the Grub configuration by running:
-
-    sudo update-grub
-
----
-
 # GRUB configuration
 
-We modify two default settings in the grub configuration to prevent waiting after a failed boot (usually this is just accidental power cycling) and to make a beep sound when booting.
+We modify a few settings in the grub configuration to:
+
+* prevent waiting after a failed boot (usually this is just accidental power cycling)
+* make a beep sound when booting (this doesn't seem to work -- no speaker?)
+* increase compatibility with some HDMI screens
+
+Open the file:
 
     sudo vim /etc/default/grub
 
-Add the line:
+Edit/uncomment the lines within so that the following parameters are set (other lines omitted and should be left unchanged in the file):
 
+    GRUB_CMDLINE_LINUX_DEFAULT="video=LVDS-1:d"
     GRUB_RECORDFAIL_TIMEOUT=5
-
-Uncomment the line:
-
     GRUB_INIT_TUNE="480 440 1"
 
 Save the file and regenerate the Grub configuration by running:
 
     sudo update-grub
+
+These settings will be applied at the next boot.
+
+---
+
+# Kernel Parameters
+
+### Disable IPv6
+
+The rationale for disabling IPv6 is twofold:
+
+* Potentially slightly faster startup
+* Few networks implement IPv6 well and attempting to negotiate on this protocol gives no benefit and the potential for problems (we spend a lot of time messing around on strange networks)
+
+Be very careful editing this file!
+
+    sudo vim /etc/sysctl.conf
+
+Add at end of file:
+
+    # IPv6 disabled
+    net.ipv6.conf.all.disable_ipv6 = 1
+    net.ipv6.conf.default.disable_ipv6 = 1
+    net.ipv6.conf.lo.disable_ipv6 = 1
 
 ---
 

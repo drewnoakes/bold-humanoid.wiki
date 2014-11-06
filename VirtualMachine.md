@@ -10,6 +10,8 @@ To get working with it follow these steps:
         sudo apt-get install virtualbox
   For different platforms check the downloads on the [VirtualBox website](https://www.virtualbox.org/).
 
+* To be able to use a webcam in the VM, you will most likely need to install the VirtualBox extension pack, which you can [download here](https://www.virtualbox.org/wiki/Downloads)
+
 * If you have a modern machine, you want to enable your processor's/chipset's virtualization options. To do so, reboot your machine and enter the BIOS configuration (usually by bashing F2 or F10 at the beginning of booting). Now look for the correct setting and enable it. Some used names include VT, Vanderpool Technology, Virtualization Technology, VMX, or Virtual Machine Extensions. Often, you find this setting under a Security screen in the BIOS. The location of this setting varies depending on the system vendor. After enabling, save and exit and reboot.
 
 * Now download the [virtual hard drive](https://www.dropbox.com/s/72y1dyb151a5ngg/Bold%20Hearts.vdi.zip?dl=0), and unpack it. This will give you a file called `Bold Hearts.vdi`. Move it to whatever directory you want it in.
@@ -95,7 +97,7 @@ You will be asked for the `boldie` user's password; give it and press enter (thi
 
     [Camera::open] Failed opening device /dev/video0: No such file or directory (2)
 
-In that case, in the Virtual Box machine's menu, go to 'Devices' -> 'Webcams' and click on your webcam's name. If you don't have one or it is not listed, unfortunately you can't run the program in the VM for now. Removing this requirement is still a work in process. If you did select a camera and run the program again, it should continue, though printing out a bunch of warnings. To hide these you can run the program with the following command instead:
+In that case, in the Virtual Box machine's menu, go to 'Devices' -> 'Webcams' and click on your webcam's name. Again, if this does not work, make sure to download and install [the VirtualBox extension pack](https://www.virtualbox.org/wiki/Downloads). If after this you still don't have one or it is not listed, unfortunately you can't run the program in the VM for now. Removing this requirement is still a work in process. If you did select a camera and run the program again, it should continue, though printing out a bunch of warnings. To hide these you can run the program with the following command instead:
 
     sudo ./boldhumanoid > /dev/null 2>&1
 
@@ -103,12 +105,28 @@ In that case, in the Virtual Box machine's menu, go to 'Devices' -> 'Webcams' an
 
 If the boldhumanoid program is running successfully, open the [Chrome](https://www.google.com/chrome/) browser on your machine, outside of the VM. Other browsers are currently not fully supported yet. Browse to http://192.168.56.101/ (use the IP address you found earlier), and Round Table should load. Click on the module buttons at the top to have a look around and see what all is available!
 
+## Static Image Feed
+
+It may be that the virtual webcam driver does not provide the proper output format, and you see a garbled image or noise in the Round Table `camera` view. You can use a static image as a fake camera feed instead by running `boldhumanoid` as:
+
+    sudo boldhumanoid -i tools/test.png
+
+Note that with this it still opens your camera, as it still uses it for realistic video feed timing.
+
 ## Common Issues ##
 
 Below are some common issues and solutions as they are discovered:
 
 * Problems with installing the operating system can sometimes be attributed to video memory available. The current recommended amount is about 128Mb or more. Try increasing video memory to maximum initially to find out whether this is attributing to the issue. It may also be useful to enable all virtualization technologies to better the performance of the VM. These can often be enabled in the BIOS of the system and can help with virtualization layers. There appears to be great benefit with AMD architectures in particular.
 
-Related article: https://wiki.ubuntu.com/DemystifyingUnityGraphicsHardwareRequirements
+    Related article: https://wiki.ubuntu.com/DemystifyingUnityGraphicsHardwareRequirements
+
+* If Round Table opens, but you get a message saying `script warning`, do the following in the VM:
+
+        cd www
+        gulp compile
+        cd ..
+
+    Now run `boldhumanoid` again and refresh Round Table
 
 * Other issues? Feel free to add them and the solutions!

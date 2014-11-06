@@ -24,3 +24,9 @@ Feel free to add any additional links to this page that you find useful.
 
 * [Matrix Transformations](http://www.youtube.com/watch?v=vQ60rFwh2ig) (YouTube)
 * [Quaternions for rotation](https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation) (Wikipedia)
+
+### Basics
+
+* [Terminal tutorial](http://linuxcommand.org/lc3_learning_the_shell.php)
+* [Xubuntu docs](http://docs.xubuntu.org/1404/) and [apt-get HowTo](https://help.ubuntu.com/community/AptGet/Howto)
+* [Git manual](http://git-scm.com/documentation)

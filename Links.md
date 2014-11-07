@@ -30,3 +30,4 @@ Feel free to add any additional links to this page that you find useful.
 * [Terminal tutorial](http://linuxcommand.org/lc3_learning_the_shell.php)
 * [Xubuntu docs](http://docs.xubuntu.org/1404/) and [apt-get HowTo](https://help.ubuntu.com/community/AptGet/Howto)
 * [Git manual](http://git-scm.com/documentation)
+* [Git tutorial](atlassian.com/git/tutorial/git-basics)

@@ -60,6 +60,11 @@
 |Tor    |Left Shoulder Roll |Crunches when in downward position |Medium   |2014-07-14   |Dan&Masood|
 |Tor    |Left Shoulder Roll |Crunches when in downward position |Low      |2014-07-14   |Dan&Masood|
 
+= Other Bot Issues
+
+|=Bot	|=Hardware		|=Problem							|=Severity	|=Date Noticed	|=Noted By	|
+|Bors	|Camera Cable	|Occasionally disconnects losing `video0`	|High		|2014-11-08	|Dan			|
+
 = Per-robot Notes
 
 === Nimue

@@ -40,7 +40,7 @@ Now do the following to be able to install 'global' packages without needing roo
 
 Finally, install relevant node modules:
 
-    npm install -g typescript karma-cli gulp del
+    npm install -g typescript karma-cli gulp
 
 If you still get error messages trying to run this command, run the following and try again:
 

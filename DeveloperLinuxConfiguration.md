@@ -14,9 +14,11 @@ The notes in this document refer to your build environment.
 
 You will need the following packages in order to compile:
 
-    sudo apt-get install build-essential cmake cmake-curses-gui gdb valgrind libeigen3-dev libopencv-dev \
-    libsigc++-2.0-dev libssl-dev swig git gitk libpython3-dev python3-scipy libespeak-dev \
-    mbrola mbrola-en1 python-numpy avahi-daemon libasound2-dev libfftw3-dev
+    sudo apt-get install \
+        build-essential cmake cmake-curses-gui gdb valgrind parallel git gitk \
+        avahi-daemon mbrola mbrola-en1 swig python3-scipy python-numpy \
+        libeigen3-dev libopencv-dev libsigc++-2.0-dev libssl-dev \
+        libpython3-dev libespeak-dev libasound2-dev libfftw3-dev
 
 If you wish to build the Robotis `action_editor` tool, you will also need `libncurses-dev`.
 
@@ -47,7 +49,6 @@ If you still get error messages trying to run this command, run the following an
     sudo npm update -gf
     sudo chown `whoami`:`whoami` ~/.npm -R
     sudo chown `whoami`:`whoami` ~/npm -R
-
     
 ---
 

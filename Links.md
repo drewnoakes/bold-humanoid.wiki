@@ -22,6 +22,10 @@ Feel free to add any additional links to this page that you find useful.
 
 ### Mathematics
 
+By far most of the math that we use falls under Linear Algebra. Most notably, there is a lot of vector and matrix algebra and manipulation going on, including (mostly) 3D transformations described by rotation matrices or quaternions. A good understanding of these principles is an important base, the following links are good resources for building this base.
+
+* [Linear Algebra course](https://www.khanacademy.org/math/linear-algebra) (Khan Academy, great tutorial video collection)
+* [Linear Algebra textbook](http://joshua.smcvt.edu/linearalgebra/book.pdf)
 * [Matrix Transformations](http://www.youtube.com/watch?v=vQ60rFwh2ig) (YouTube)
 * [Quaternions for rotation](https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation) (Wikipedia)
 

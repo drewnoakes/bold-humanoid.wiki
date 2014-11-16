@@ -219,7 +219,13 @@ Make sure you have the latest version of `nodejs` (v0.10.32 at time of writing, 
 
 Make sure you have the latest version of `npm` (2.1.2 at time of writing, via `npm -v`):
 
-    npm update -g npm
+    npm update -g npm@latest
+
+If you get warnings about some dependencies, try removing the local modules and run `gulp install` again (again with `--arch=ia32` if needed):
+
+    cd www
+    rm -r node_modules
+    gulp install
 
 ---
 

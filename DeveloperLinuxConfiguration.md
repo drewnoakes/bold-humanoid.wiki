@@ -37,12 +37,12 @@ In order to build the [Round Table](RoundTable), you must install [Node.js](http
 Now do the following to be able to install 'global' packages without needing root access:
 
     npm config set prefix ~/npm
-    echo 'export PATH=$PATH:$HOME/npm/bin' >> ~/.bashrc
+    echo 'export PATH=$HOME/npm/bin:$PATH' >> ~/.bashrc
     . ~/.bashrc
 
 Finally, install relevant node modules:
 
-    npm install -g typescript karma-cli gulp
+    npm install -g npm@latest typescript karma-cli gulp
 
 If you still get error messages trying to run this command, run the following and try again:
 

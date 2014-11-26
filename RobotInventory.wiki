@@ -85,6 +85,8 @@
 
     [Camera::capture] Error dequeueing buffer: No such device (19)
 
+* Sometimes wifi device not found. Together with previous issue may point to faulty USB bus
+
 === Ywain
 
 

@@ -53,6 +53,7 @@ These documents explain how to interface with the `boldhumanoid` executable.
 ## Hardware
 
 * [Change Log](HardwareChangeLog) all hardware modifications and repairs must be recorded here
+* [CPU](CPU) information about the robots' CPUs
 * [CM730](CM730) the interface to the robot's sensors and actuators
 * [MX28](MX28) information about the servo motors, such as how to change them and assign IDs
 * [IMU](IMU) the inertial measurement hardware

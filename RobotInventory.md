@@ -14,13 +14,13 @@
 
 |-|Ubuntu Server|Kernel|[Packages](Packages)|
 |-|-|-|-|
-|Nimue  |13.10|3.11.0-19-generic|[[robot-details/darwin1.txt|packages]]|
-|Gareth |13.10|3.11.0-24-generic|[[robot-details/darwin2.txt|packages]]|
-|Oberon |13.10|3.11.0-24-generic|[[robot-details/darwin3.txt|packages]]|
-|Bors   |13.10|3.11.0-24-generic|[[robot-details/darwin4.txt|packages]]|
-|Dagonet|13.10|3.11.0-24-generic|[[robot-details/darwin5.txt|packages]]|
-|Ywain  |13.10|3.11.0-15-generic|[[robot-details/darwin6.txt|packages]]|
-|Tor    |13.10|3.11.0-24-generic|[[robot-details/darwin7.txt|packages]]|
+|Nimue  |13.10|3.11.0-19-generic|[packages](robot-details/darwin1.txt)|
+|Gareth |13.10|3.11.0-24-generic|[packages](robot-details/darwin2.txt)|
+|Oberon |13.10|3.11.0-24-generic|[packages](robot-details/darwin3.txt)|
+|Bors   |13.10|3.11.0-24-generic|[packages](robot-details/darwin4.txt)|
+|Dagonet|13.10|3.11.0-24-generic|[packages](robot-details/darwin5.txt)|
+|Ywain  |13.10|3.11.0-15-generic|[packages](robot-details/darwin6.txt)|
+|Tor    |13.10|3.11.0-24-generic|[packages](robot-details/darwin7.txt)|
 
 **NOTE** There appears to be a problem with our agent running on Ubuntu 14.04. Hold off on upgrading other agents until this is resolved.
 

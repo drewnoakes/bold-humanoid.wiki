@@ -1,7 +1,5 @@
 The easiest way to get started with the boldhumanoid code is to download and run our prepared virtual machine (VM). It runs the correct version of Ubuntu that matches what runs on the robots (actually it runs Xubuntu, which has a lighter desktop manager than regular Ubuntu), has all the needed packages pre-installed, and comes with KDevelop and Emacs.
 
-[TOC]
-
 ## Installation ##
 To get working with it follow these steps:
 

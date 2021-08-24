@@ -8,14 +8,14 @@ For the robot to reliably recognize everything, its vision must be calibrated co
 
 We created a point-and-click training tool in Round Table to help with colour calibration. It is under the 'Camera' tab.
 
-![Screen Shot 2015-02-25 at 21.33.44.png](https://bitbucket.org/repo/ReKxga/images/1868989746-Screen%20Shot%202015-02-25%20at%2021.33.44.png)
+![screenshot-teacher-1.png](screenshot-teacher-1.png)
 
 With the camera tab open:
 
 1. Select the 'Teacher' mode. You will see the current camera in RGB colour space, and the teacher controls appear underneath the camera feed.
 2. Select which colour class you want to train.
 
-![Screen Shot 2015-02-25 at 21.34.08.png](https://bitbucket.org/repo/ReKxga/images/3600655250-Screen%20Shot%202015-02-25%20at%2021.34.08.png)
+![screenshot-teacher-2.png](screenshot-teacher-2.png)
 
 Next:
 

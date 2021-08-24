@@ -38,11 +38,11 @@ To move the currently checked out branch to some other position in the history t
 
     git reset --hard <branch-or-sha>
 
-## Working with remote repositories such as Bitbucket
+## Working with remote repositories such as GitHub
 
-To clone a remote repository (you should have your SSH key set up on Bitbucket correctly):
+To clone a remote repository (you should have your SSH key set up on GitHub correctly):
 
-    git clone git@bitbucket.org:boldhearts/bold-humanoid.git
+    git clone git@github.com:drewnoakes/bold-humanoid.git
 
 To retrieve changes from a remote repository (in this case, called `origin`, which is the default name when cloning):
 
@@ -58,7 +58,7 @@ If you can do a fast-forward merge (for example, your local `master` can fast fo
 
     git merge origin/master --ff-only
 
-If you wish to push a branch back up to Bitbucket:
+If you wish to push a branch back up to GitHub:
 
     git push origin <branch>
 
@@ -66,7 +66,7 @@ If you wish to push a branch back up to Bitbucket:
 
 If you are unable to ssh into git, there are several things that may cause this.
 
-### Adding your `ssh` key to BitBucket
+### Adding your `ssh` key to GitHub
 
 Make sure under 'Manage Account' (probably in the top right corner menu), make sure your key has been added to your account. Follow the instructions provided in this section on the site as they are the most up-to-date.
 
@@ -84,8 +84,6 @@ To add another back in, use:
 
     git remote add origin xxxx
 
-Where `xxxx` is the text below from the BitBucket Bold Hearts home page.
-
-![2014-08-09-14:48:43.png](https://bitbucket.org/repo/ReKxga/images/1882580999-2014-08-09-14%3A48%3A43.png)
+Where `xxxx` is the clone URL.
 
 More information can be found [here](http://stackoverflow.com/questions/7259535/setting-up-a-remote-origin).

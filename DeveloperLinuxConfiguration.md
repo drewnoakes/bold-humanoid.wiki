@@ -71,18 +71,18 @@ If you want coloured output from Git in your console:
 
 ## Configure SSH
 
-You will need a public key in order to pull/push code between your PC and Bitbucket. If you don't already have one (in `~/.ssh/id_rsa.pub`) then you can create one:
+You will need a public key in order to pull/push code between your PC and GitHub. If you don't already have one (in `~/.ssh/id_rsa.pub`) then you can create one:
 
     $ ssh-keygen
     $ cat ~/.ssh/id_rsa.pub
 
-Copy the public key to the clipboard and paste it into your Bitbucket account's keys.
+Copy the public key to the clipboard and paste it into your GitHub account's keys.
 
 ## Clone the respository
 
 Then clone the source code to your local disk, and init/update all submodules:
 
-    $ git clone git@bitbucket.org:boldhearts/bold-humanoid.git --recurse-submodules
+    $ git clone git@github.com:drewnoakes/bold-humanoid.git --recurse-submodules
     $ cd bold-humanoid
 
 You should now have all the source code within your `bold-humanoid` folder.

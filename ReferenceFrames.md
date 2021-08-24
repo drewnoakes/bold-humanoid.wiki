@@ -70,17 +70,23 @@ this matrix can be seen describing the *agent frame* (fixed to the center of the
 
 For all transformations we use the `[http://eigen.tuxfamily.org/dox/group__Geometry__Module.html](Eigen Geometry)` module, which makes it easy to build transformations without handcrafting the matrices as described above. Most notably the `Eigen::Affine3d` class is used to hold 3D (the `d` in `Affine3d` stands for `double`, the type of its elements, not 'dimensional') affine transformations. To prevent confusion, the name of an object of this type should always follow the following convention: 
 
-    Affine3d barFooTr;
+```c++
+Affine3d barFooTr;
+```
 
 where `foo` and `bar` are the names of two reference frames, such that the transform describes frame `foo` with respect to frame `bar`. So, such a name can be read from right to left, as 'frame `foo` w.r.t frame `bar`', or equivalently 'transform points in frame `foo` to coordinates in frame `bar`'. For instance, in the following:
 
-    Vector3d point1;
-    Affine3d worldAgentTr;
-    Vector3d point2 = worldAgentTr * point1;
+```c++
+Vector3d point1;
+Affine3d worldAgentTr;
+Vector3d point2 = worldAgentTr * point1;
+```
 
 `point1` should be w.r.t the agent frame, and `point2` is then measured in the world frame. The right-to-left convention is chosen to match the right-to-left ordering of chained transformations:
 
-    Vector3d pa;
-    Affine3d BATr, CAtr;
-    // Transform point in frame A first to point in frame B, and finally in frame C
-    Vector3d pc = CBTr * BATr * pa; 
+```c++
+Vector3d pa;
+Affine3d BATr, CAtr;
+// Transform point in frame A first to point in frame B, and finally in frame C
+Vector3d pc = CBTr * BATr * pa;
+```

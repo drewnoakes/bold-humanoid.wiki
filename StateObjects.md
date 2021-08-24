@@ -4,11 +4,15 @@ The `State` class is a single place for state to be shared between all of the th
 
 For example:
 
-    auto hardwareState = State::get<HardwareState>();
+```c++
+auto hardwareState = State::get<HardwareState>();
+```
 
 Code is free to subscribe to updates when a particular type of `StateObject` is updated. This is what `StateObserver` subclasses do, and many simple activities can simply be modelled using observers.
 
-    State::registerObserver<HardwareState>(myObserver);
+```c++
+State::registerObserver<HardwareState>(myObserver);
+```
 
 ---
 

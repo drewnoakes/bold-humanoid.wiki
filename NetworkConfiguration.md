@@ -91,7 +91,7 @@ This scans all hosts on the subnet of the provided adapter and lists those that 
 
 This requires you to have installed the package `arp-scan`.
 
-Note the decoded host names (eg `Nimue (WLAN)`). This occurs via the file [`mac-addresses.txt`](https://bitbucket.org/boldhearts/bold-humanoid/src/0e31b6fcfd9b4b066c06fb394e35f43f10cd4f04/mac-addresses.txt?at=master) in our repo.
+Note the decoded host names (eg `Nimue (WLAN)`). This occurs via the file [`mac-addresses.txt`](https://github.com/drewnoakes/bold-humanoid/blob/8fff9b814a8eef09b00e00e6e398963bb98455bd/mac-addresses.txt) in our repo.
 
 ---
 

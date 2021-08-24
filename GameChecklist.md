@@ -56,18 +56,15 @@
 * Review log files for noted issues
 * Report result on social media (Facebook and Twitter)
 
-
-
-
 ---
 
-==**Game Checklist**
+# Game Checklist
 
 Below is a checklist for each game to be done prior to any competition to reduce dem competitions stresses. Feel free to change it as we discover our needs change.
 
 It's probably a good idea to print this if possible and try to stick to it so that we can usefully change it to be better for us.
 
-==**On arrival (setup time)**
+## On arrival (setup time)
 
 If we don't bother to do the following then any other efforts made are potentially pointless as the bots will not be in a state to show the hard work that has been put into them!
 
@@ -78,10 +75,10 @@ If we don't bother to do the following then any other efforts made are potential
 * Make sure the bot walks okay, including the hip-pitch. There is nothing more depressing tan the bot high-fiving the ground with it's face repeatedly until the match is over.
 
 * Make sure bots ca be connected to both via the router and directly via laptops. There is nothing more frustrating than not being able to connect to a bot! Figure out what IP's they are supposed to have and have a little trial with the game controller to make sure they all connect.
-  # Make sure wifi is working and auto connects.
-  # Make sure the subnet is correct.
-  # Game controller needs testing on the bots. The bots should have a blue light to indicate their connection.
-  # Ensure inter-team comms work. This can be done via round-table.
+  - Make sure wifi is working and auto connects.
+  - Make sure the subnet is correct.
+  - Game controller needs testing on the bots. The bots should have a blue light to indicate their connection.
+  - Ensure inter-team comms work. This can be done via round-table.
 
 * Push a working version of the binaries onto the bots. If we make some changes that break them or suddenly some of the bots are taken ill, we don't want our efforts to be represented by old code!
 
@@ -89,14 +86,14 @@ If we don't bother to do the following then any other efforts made are potential
 
 * Chin chin. As a Bold Hearts tradition, much chinning must occur on order to achieve high results.
 
-==**1 hour and a half before competition**
+## 1 hour and a half before competition
 
 Probably the time when most bugs/mistakes are introduced.
 
 * Get useful information about the match
-  # Team number
-  # Uniform numbers
-  # Apply these values in the bots config files
+  - Team number
+  - Uniform numbers
+  - Apply these values in the bots config files
 
 * Check vision. Hear no evil, see no evil. What you're trying to hack lat minute is pointless unless the bot can actually see.
 
@@ -108,11 +105,11 @@ Probably the time when most bugs/mistakes are introduced.
 
 * Realize you have a bug and seriously weigh up the risks of potentially just having the bots stand there and crash. The chances are it doesn't seem that bad now.
 
-==**During game**
+## During game
 
 * Take notes, they're might be something useful that you'll forget later
 
-==**After game**
+## After game
 
 Use this time to fuel up, re-charge batteries and talk about the following:
 
